@@ -1,0 +1,3981 @@
+[
+  {
+    "id": "home",
+    "location": "home",
+    "nodes": [
+      {
+        "id": "0",
+        "text": "Саламатсызбы! Менин атым Айжан.",
+        "translation": {
+          "ru": "Здравствуйте! Меня зовут Айжан.",
+          "en": "Hello! My name is Aizhan.",
+          "ky": "Саламатсызбы! Менин атым Айжан."
+        },
+        "options": [
+          {
+            "text": "Саламатсызбы!",
+            "correct": true,
+            "next": "1"
+          },
+          {
+            "text": "Кош болуңуз!",
+            "correct": false,
+            "next": "0"
+          }
+        ],
+        "explanation": {
+          "ru": "При знакомстве сначала здороваются.",
+          "en": "Start a conversation with a greeting.",
+          "ky": "Адегенде саламдашабыз."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Саламатсызбы!",
+        "accepted_answers": [
+          "Саламатсызбы!"
+        ],
+        "answer_translation": {
+          "ru": "Здравствуйте!",
+          "en": "Hello!",
+          "ky": "Сылык саламдашыңыз."
+        },
+        "word_bank": [
+          "Саламатсызбы!"
+        ],
+        "distractors": [
+          "Кош",
+          "болуңуз!",
+          "көчөгө"
+        ],
+        "next": "1",
+        "audio": null
+      },
+      {
+        "id": "1",
+        "text": "Атыңыз ким?",
+        "translation": {
+          "ru": "Как вас зовут?",
+          "en": "What is your name?",
+          "ky": "Атыңыз ким?"
+        },
+        "options": [
+          {
+            "text": "Менин атым {name}.",
+            "correct": true,
+            "next": "2"
+          },
+          {
+            "text": "Менде суу бар.",
+            "correct": false,
+            "next": "1"
+          }
+        ],
+        "explanation": {
+          "ru": "Назовите своё имя: «Менин атым…».",
+          "en": "Introduce yourself with “Менин атым…”.",
+          "ky": "«Менин атым…» деп жооп бериңиз."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Менин атым {name}.",
+        "accepted_answers": [
+          "Менин атым {name}."
+        ],
+        "answer_translation": {
+          "ru": "Меня зовут {name}.",
+          "en": "My name is {name}.",
+          "ky": "Өз атыңызды айтыңыз."
+        },
+        "word_bank": [
+          "Менин",
+          "атым",
+          "{name}."
+        ],
+        "distractors": [
+          "Менде",
+          "суу",
+          "бар."
+        ],
+        "next": "2",
+        "audio": null
+      },
+      {
+        "id": "2",
+        "text": "Таанышканыма кубанычтамын!",
+        "translation": {
+          "ru": "Рада знакомству!",
+          "en": "Nice to meet you!",
+          "ky": "Таанышканыма кубанычтамын!"
+        },
+        "options": [
+          {
+            "text": "Мен дагы! Рахмат.",
+            "correct": true,
+            "next": null
+          },
+          {
+            "text": "Канча турат?",
+            "correct": false,
+            "next": "2"
+          }
+        ],
+        "explanation": {
+          "ru": "«Мен дагы» означает «Я тоже».",
+          "en": "“Мен дагы” means “Me too”.",
+          "ky": "«Мен дагы» деп жооп берсеңиз болот."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Мен дагы! Рахмат.",
+        "accepted_answers": [
+          "Мен дагы! Рахмат."
+        ],
+        "answer_translation": {
+          "ru": "Мне тоже! Спасибо.",
+          "en": "Me too! Thank you.",
+          "ky": "Сиз да таанышканыңызга кубанганыңызды айтыңыз."
+        },
+        "word_bank": [
+          "Мен",
+          "дагы!",
+          "Рахмат."
+        ],
+        "distractors": [
+          "Канча",
+          "турат?",
+          "көчөгө"
+        ],
+        "next": null,
+        "audio": null
+      }
+    ],
+    "level": "A1",
+    "title": {
+      "ru": "Первое знакомство",
+      "en": "First introductions",
+      "ky": "Алгачкы таанышуу"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "market",
+    "location": "market",
+    "nodes": [
+      {
+        "id": "0",
+        "text": "Саламатсызбы! Эмне аласыз?",
+        "translation": {
+          "ru": "Здравствуйте! Что возьмёте?",
+          "en": "Hello! What would you like?",
+          "ky": "Саламатсызбы! Эмне аласыз?"
+        },
+        "options": [
+          {
+            "text": "Суу бериңизчи.",
+            "correct": true,
+            "next": "1"
+          },
+          {
+            "text": "Мен мектепке барам.",
+            "correct": false,
+            "next": "0"
+          }
+        ],
+        "explanation": {
+          "ru": "«Бериңизчи» — вежливая просьба дать что-либо.",
+          "en": "“Бериңизчи” is a polite request for something.",
+          "ky": "«Бериңизчи» — сылык өтүнүч."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Суу бериңизчи.",
+        "accepted_answers": [
+          "Суу бериңизчи."
+        ],
+        "answer_translation": {
+          "ru": "Дайте воды, пожалуйста.",
+          "en": "Some water, please.",
+          "ky": "Суу сураңыз."
+        },
+        "word_bank": [
+          "Суу",
+          "бериңизчи."
+        ],
+        "distractors": [
+          "Мен",
+          "мектепке",
+          "барам."
+        ],
+        "next": "1",
+        "audio": null
+      },
+      {
+        "id": "1",
+        "text": "Мына суу.",
+        "translation": {
+          "ru": "Вот вода.",
+          "en": "Here is the water.",
+          "ky": "Мына суу."
+        },
+        "options": [
+          {
+            "text": "Канча турат?",
+            "correct": true,
+            "next": "2"
+          },
+          {
+            "text": "Атыңыз ким?",
+            "correct": false,
+            "next": "1"
+          }
+        ],
+        "explanation": {
+          "ru": "Теперь спросите цену: «Канча турат?»",
+          "en": "Ask the price with “Канча турат?”",
+          "ky": "Баасын «Канча турат?» деп сураңыз."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Канча турат?",
+        "accepted_answers": [
+          "Канча турат?"
+        ],
+        "answer_translation": {
+          "ru": "Сколько стоит?",
+          "en": "How much does it cost?",
+          "ky": "Баасын сураңыз."
+        },
+        "word_bank": [
+          "Канча",
+          "турат?"
+        ],
+        "distractors": [
+          "Атыңыз",
+          "ким?",
+          "көчөгө"
+        ],
+        "next": "2",
+        "audio": null
+      },
+      {
+        "id": "2",
+        "text": "Жыйырма сом.",
+        "translation": {
+          "ru": "Двадцать сомов.",
+          "en": "Twenty som.",
+          "ky": "Жыйырма сом."
+        },
+        "options": [
+          {
+            "text": "Рахмат!",
+            "correct": true,
+            "next": null
+          },
+          {
+            "text": "Кайда?",
+            "correct": false,
+            "next": "2"
+          }
+        ],
+        "explanation": {
+          "ru": "Завершите покупку благодарностью.",
+          "en": "Thank the seller to finish the purchase.",
+          "ky": "Сатуучуга ыраазычылык билдириңиз."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Рахмат!",
+        "accepted_answers": [
+          "Рахмат!"
+        ],
+        "answer_translation": {
+          "ru": "Спасибо!",
+          "en": "Thank you!",
+          "ky": "Сатуучуга ыраазычылык айтыңыз."
+        },
+        "word_bank": [
+          "Рахмат!"
+        ],
+        "distractors": [
+          "Кайда?",
+          "көчөгө",
+          "эртеңки"
+        ],
+        "next": null,
+        "audio": null
+      }
+    ],
+    "level": "A1",
+    "title": {
+      "ru": "Вода и цена",
+      "en": "Water and price",
+      "ky": "Суу жана баа"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "cafe",
+    "location": "cafe",
+    "nodes": [
+      {
+        "id": "0",
+        "text": "Саламатсызбы! Эмне ичесиз?",
+        "translation": {
+          "ru": "Здравствуйте! Что будете пить?",
+          "en": "Hello! What would you like to drink?",
+          "ky": "Саламатсызбы! Эмне ичесиз?"
+        },
+        "options": [
+          {
+            "text": "Чай бериңизчи.",
+            "correct": true,
+            "next": "1"
+          },
+          {
+            "text": "Бул китеп.",
+            "correct": false,
+            "next": "0"
+          }
+        ],
+        "explanation": {
+          "ru": "Чай — напиток; попросите его вежливо.",
+          "en": "Чай means tea. Ask for it politely.",
+          "ky": "Чайды сылык сураңыз."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Чай бериңизчи.",
+        "accepted_answers": [
+          "Чай бериңизчи."
+        ],
+        "answer_translation": {
+          "ru": "Дайте чай, пожалуйста.",
+          "en": "Tea, please.",
+          "ky": "Чай сураңыз."
+        },
+        "word_bank": [
+          "Чай",
+          "бериңизчи."
+        ],
+        "distractors": [
+          "Бул",
+          "китеп.",
+          "көчөгө"
+        ],
+        "next": "1",
+        "audio": null
+      },
+      {
+        "id": "1",
+        "text": "Тамак аласызбы?",
+        "translation": {
+          "ru": "Будете что-нибудь есть?",
+          "en": "Would you like something to eat?",
+          "ky": "Тамак аласызбы?"
+        },
+        "options": [
+          {
+            "text": "Ооба, боорсок бериңизчи.",
+            "correct": true,
+            "next": "2"
+          },
+          {
+            "text": "Мен окуучумун.",
+            "correct": false,
+            "next": "1"
+          }
+        ],
+        "explanation": {
+          "ru": "Боорсок — уместный заказ к чаю.",
+          "en": "Boorsok is a suitable food order with tea.",
+          "ky": "Чайга боорсок заказ берсеңиз болот."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Ооба, боорсок бериңизчи.",
+        "accepted_answers": [
+          "Ооба, боорсок бериңизчи."
+        ],
+        "answer_translation": {
+          "ru": "Да, дайте боорсок, пожалуйста.",
+          "en": "Yes, some boorsok, please.",
+          "ky": "Боорсок да сураңыз."
+        },
+        "word_bank": [
+          "Ооба,",
+          "боорсок",
+          "бериңизчи."
+        ],
+        "distractors": [
+          "Мен",
+          "окуучумун.",
+          "көчөгө"
+        ],
+        "next": "2",
+        "audio": null
+      },
+      {
+        "id": "2",
+        "text": "Тамагыңыз даяр. Тамагыңыз таттуу болсун!",
+        "translation": {
+          "ru": "Ваш заказ готов. Приятного аппетита!",
+          "en": "Your order is ready. Enjoy your meal!",
+          "ky": "Тамагыңыз даяр. Тамагыңыз таттуу болсун!"
+        },
+        "options": [
+          {
+            "text": "Рахмат!",
+            "correct": true,
+            "next": null
+          },
+          {
+            "text": "Бул кайсы көчө?",
+            "correct": false,
+            "next": "2"
+          }
+        ],
+        "explanation": {
+          "ru": "Поблагодарите за пожелание.",
+          "en": "Thank the server for the kind wish.",
+          "ky": "Жакшы каалоого рахмат айтыңыз."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Рахмат!",
+        "accepted_answers": [
+          "Рахмат!"
+        ],
+        "answer_translation": {
+          "ru": "Спасибо!",
+          "en": "Thank you!",
+          "ky": "Кызматкерге ыраазычылык айтыңыз."
+        },
+        "word_bank": [
+          "Рахмат!"
+        ],
+        "distractors": [
+          "Бул",
+          "кайсы",
+          "көчө?"
+        ],
+        "next": null,
+        "audio": null
+      }
+    ],
+    "level": "A1",
+    "title": {
+      "ru": "Чай с боорсоком",
+      "en": "Tea and boorsok",
+      "ky": "Чай жана боорсок"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "school",
+    "location": "school",
+    "nodes": [
+      {
+        "id": "0",
+        "text": "Саламатсызбы! Сиз окуучусузбу?",
+        "translation": {
+          "ru": "Здравствуйте! Вы ученик?",
+          "en": "Hello! Are you a pupil?",
+          "ky": "Саламатсызбы! Сиз окуучусузбу?"
+        },
+        "options": [
+          {
+            "text": "Ооба, мен окуучумун.",
+            "correct": true,
+            "next": "1"
+          },
+          {
+            "text": "Бул канча турат?",
+            "correct": false,
+            "next": "0"
+          }
+        ],
+        "explanation": {
+          "ru": "«Окуучумун» означает «Я ученик».",
+          "en": "“Окуучумун” means “I am a pupil”.",
+          "ky": "«Окуучумун» деп жооп бериңиз."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Ооба, мен окуучумун.",
+        "accepted_answers": [
+          "Ооба, мен окуучумун.",
+          "Мен окуучумун, ооба."
+        ],
+        "answer_translation": {
+          "ru": "Да, я ученик.",
+          "en": "Yes, I am a pupil.",
+          "ky": "Окуучу экениңизди айтыңыз."
+        },
+        "word_bank": [
+          "Ооба,",
+          "мен",
+          "окуучумун."
+        ],
+        "distractors": [
+          "Бул",
+          "канча",
+          "турат?"
+        ],
+        "next": "1",
+        "audio": null
+      },
+      {
+        "id": "1",
+        "text": "Сизде китеп барбы?",
+        "translation": {
+          "ru": "У вас есть книга?",
+          "en": "Do you have a book?",
+          "ky": "Сизде китеп барбы?"
+        },
+        "options": [
+          {
+            "text": "Ооба, менде китеп бар.",
+            "correct": true,
+            "next": "2"
+          },
+          {
+            "text": "Эртең жамгыр.",
+            "correct": false,
+            "next": "1"
+          }
+        ],
+        "explanation": {
+          "ru": "«Менде … бар» — «У меня есть …».",
+          "en": "“Менде … бар” means “I have …”.",
+          "ky": "«Менде … бар» деп жооп бериңиз."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Ооба, менде китеп бар.",
+        "accepted_answers": [
+          "Ооба, менде китеп бар."
+        ],
+        "answer_translation": {
+          "ru": "Да, у меня есть книга.",
+          "en": "Yes, I have a book.",
+          "ky": "Китебиңиз бар экенин айтыңыз."
+        },
+        "word_bank": [
+          "Ооба,",
+          "менде",
+          "китеп",
+          "бар."
+        ],
+        "distractors": [
+          "Эртең",
+          "жамгыр.",
+          "көчөгө"
+        ],
+        "next": "2",
+        "audio": null
+      },
+      {
+        "id": "2",
+        "text": "Сурооңуз барбы?",
+        "translation": {
+          "ru": "У вас есть вопрос?",
+          "en": "Do you have a question?",
+          "ky": "Сурооңуз барбы?"
+        },
+        "options": [
+          {
+            "text": "Жок, рахмат. Түшүндүм.",
+            "correct": true,
+            "next": null
+          },
+          {
+            "text": "Суу кымбат.",
+            "correct": false,
+            "next": "2"
+          }
+        ],
+        "explanation": {
+          "ru": "Ответьте на вопрос и сообщите, что поняли.",
+          "en": "Answer the question and say you understood.",
+          "ky": "Түшүнгөнүңүздү айтыңыз."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Жок, рахмат. Түшүндүм.",
+        "accepted_answers": [
+          "Жок, рахмат. Түшүндүм."
+        ],
+        "answer_translation": {
+          "ru": "Нет, спасибо. Я понял.",
+          "en": "No, thank you. I understand.",
+          "ky": "Сурооңуз жок экенин жана түшүнгөнүңүздү айтыңыз."
+        },
+        "word_bank": [
+          "Жок,",
+          "рахмат.",
+          "Түшүндүм."
+        ],
+        "distractors": [
+          "Суу",
+          "кымбат.",
+          "көчөгө"
+        ],
+        "next": null,
+        "audio": null
+      }
+    ],
+    "level": "A1",
+    "title": {
+      "ru": "Первый разговор в лицее",
+      "en": "First talk at the lyceum",
+      "ky": "Лицейдеги биринчи маек"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "clinic",
+    "location": "clinic",
+    "nodes": [
+      {
+        "id": "0",
+        "text": "Саламатсызбы! Эмне болду?",
+        "translation": {
+          "ru": "Здравствуйте! Что случилось?",
+          "en": "Hello! What happened?",
+          "ky": "Саламатсызбы! Эмне болду?"
+        },
+        "options": [
+          {
+            "text": "Башым ооруп жатат.",
+            "correct": true,
+            "next": "1"
+          },
+          {
+            "text": "Нан бериңизчи.",
+            "correct": false,
+            "next": "0"
+          }
+        ],
+        "explanation": {
+          "ru": "«Башым» — «моя голова»; опишите симптом.",
+          "en": "“Башым” means “my head”; describe your symptom.",
+          "ky": "Белгиңизди айтыңыз: «Башым ооруп жатат»."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Башым ооруп жатат.",
+        "accepted_answers": [
+          "Башым ооруп жатат."
+        ],
+        "answer_translation": {
+          "ru": "У меня болит голова.",
+          "en": "My head hurts.",
+          "ky": "Башыңыз ооруп жатканын айтыңыз."
+        },
+        "word_bank": [
+          "Башым",
+          "ооруп",
+          "жатат."
+        ],
+        "distractors": [
+          "Нан",
+          "бериңизчи.",
+          "көчөгө"
+        ],
+        "next": "1",
+        "audio": null
+      },
+      {
+        "id": "1",
+        "text": "Качантан бери?",
+        "translation": {
+          "ru": "С каких пор?",
+          "en": "Since when?",
+          "ky": "Качантан бери?"
+        },
+        "options": [
+          {
+            "text": "Бүгүн эртең мененден бери.",
+            "correct": true,
+            "next": "2"
+          },
+          {
+            "text": "Менин атым Бакыт.",
+            "correct": false,
+            "next": "1"
+          }
+        ],
+        "explanation": {
+          "ru": "Ответьте о времени: «С сегодняшнего утра».",
+          "en": "Give a time: “Since this morning”.",
+          "ky": "Убакытты айтыңыз: «Бүгүн эртең мененден бери»."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Бүгүн эртең мененден бери.",
+        "accepted_answers": [
+          "Бүгүн эртең мененден бери."
+        ],
+        "answer_translation": {
+          "ru": "С сегодняшнего утра.",
+          "en": "Since this morning.",
+          "ky": "Качантан бери ооруп жатканын айтыңыз."
+        },
+        "word_bank": [
+          "Бүгүн",
+          "эртең",
+          "мененден",
+          "бери."
+        ],
+        "distractors": [
+          "Менин",
+          "атым",
+          "Бакыт."
+        ],
+        "next": "2",
+        "audio": null
+      },
+      {
+        "id": "2",
+        "text": "Келиңиз, текшерип көрөлү.",
+        "translation": {
+          "ru": "Давайте вас осмотрим.",
+          "en": "Let’s examine you.",
+          "ky": "Келиңиз, текшерип көрөлү."
+        },
+        "options": [
+          {
+            "text": "Макул, рахмат.",
+            "correct": true,
+            "next": null
+          },
+          {
+            "text": "Кош бол, автобус!",
+            "correct": false,
+            "next": "2"
+          }
+        ],
+        "explanation": {
+          "ru": "«Макул» означает «Хорошо / согласен».",
+          "en": "“Макул” means “Okay / agreed”.",
+          "ky": "«Макул» деп макулдугуңузду билдириңиз."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Макул, рахмат.",
+        "accepted_answers": [
+          "Макул, рахмат."
+        ],
+        "answer_translation": {
+          "ru": "Хорошо, спасибо.",
+          "en": "All right, thank you.",
+          "ky": "Макул болуп, ыраазычылык айтыңыз."
+        },
+        "word_bank": [
+          "Макул,",
+          "рахмат."
+        ],
+        "distractors": [
+          "Кош",
+          "бол,",
+          "автобус!"
+        ],
+        "next": null,
+        "audio": null
+      }
+    ],
+    "level": "A1",
+    "title": {
+      "ru": "Короткий разговор с врачом",
+      "en": "A short visit to the doctor",
+      "ky": "Дарыгер менен маек"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "library",
+    "location": "library",
+    "nodes": [
+      {
+        "id": "0",
+        "text": "Кандай китеп издеп жатасыз?",
+        "translation": {
+          "ru": "Какую книгу вы ищете?",
+          "en": "What kind of book are you looking for?",
+          "ky": "Кандай китеп издеп жатасыз?"
+        },
+        "options": [
+          {
+            "text": "Кыргыз тили боюнча китеп керек.",
+            "correct": true,
+            "next": "1"
+          },
+          {
+            "text": "Сүт ичем.",
+            "correct": false,
+            "next": "0"
+          }
+        ],
+        "explanation": {
+          "ru": "Попросите книгу по кыргызскому языку.",
+          "en": "Ask for a book about the Kyrgyz language.",
+          "ky": "Кыргыз тили боюнча китеп сураңыз."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Кыргыз тили боюнча китеп керек.",
+        "accepted_answers": [
+          "Кыргыз тили боюнча китеп керек."
+        ],
+        "answer_translation": {
+          "ru": "Мне нужна книга по кыргызскому языку.",
+          "en": "I need a book on the Kyrgyz language.",
+          "ky": "Кыргыз тили боюнча китеп сураңыз."
+        },
+        "word_bank": [
+          "Кыргыз",
+          "тили",
+          "боюнча",
+          "китеп",
+          "керек."
+        ],
+        "distractors": [
+          "Сүт",
+          "ичем.",
+          "көчөгө"
+        ],
+        "next": "1",
+        "audio": null
+      },
+      {
+        "id": "1",
+        "text": "Мына, бул китепти караңыз.",
+        "translation": {
+          "ru": "Вот, посмотрите эту книгу.",
+          "en": "Here, take a look at this book.",
+          "ky": "Мына, бул китепти караңыз."
+        },
+        "options": [
+          {
+            "text": "Бул китепти алсам болобу?",
+            "correct": true,
+            "next": "2"
+          },
+          {
+            "text": "Күн ысык.",
+            "correct": false,
+            "next": "1"
+          }
+        ],
+        "explanation": {
+          "ru": "«Алсам болобу?» — вежливое «Можно взять?».",
+          "en": "“Алсам болобу?” politely asks “May I take it?”.",
+          "ky": "«Алсам болобу?» — сылык суроо."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Бул китепти алсам болобу?",
+        "accepted_answers": [
+          "Бул китепти алсам болобу?"
+        ],
+        "answer_translation": {
+          "ru": "Можно мне взять эту книгу?",
+          "en": "May I borrow this book?",
+          "ky": "Бул китепти алууга уруксат сураңыз."
+        },
+        "word_bank": [
+          "Бул",
+          "китепти",
+          "алсам",
+          "болобу?"
+        ],
+        "distractors": [
+          "Күн",
+          "ысык.",
+          "көчөгө"
+        ],
+        "next": "2",
+        "audio": null
+      },
+      {
+        "id": "2",
+        "text": "Ооба, болот.",
+        "translation": {
+          "ru": "Да, можно.",
+          "en": "Yes, you may.",
+          "ky": "Ооба, болот."
+        },
+        "options": [
+          {
+            "text": "Чоң рахмат!",
+            "correct": true,
+            "next": null
+          },
+          {
+            "text": "Сол жакка.",
+            "correct": false,
+            "next": "2"
+          }
+        ],
+        "explanation": {
+          "ru": "Поблагодарите за помощь.",
+          "en": "Thank the librarian for helping.",
+          "ky": "Жардамы үчүн рахмат айтыңыз."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Чоң рахмат!",
+        "accepted_answers": [
+          "Чоң рахмат!"
+        ],
+        "answer_translation": {
+          "ru": "Большое спасибо!",
+          "en": "Thank you very much!",
+          "ky": "Китепканачыга ыраазычылык айтыңыз."
+        },
+        "word_bank": [
+          "Чоң",
+          "рахмат!"
+        ],
+        "distractors": [
+          "Сол",
+          "жакка.",
+          "көчөгө"
+        ],
+        "next": null,
+        "audio": null
+      }
+    ],
+    "level": "A1",
+    "title": {
+      "ru": "Книга по кыргызскому",
+      "en": "A book about Kyrgyz",
+      "ky": "Кыргыз тили боюнча китеп"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "park",
+    "location": "park",
+    "nodes": [
+      {
+        "id": "0",
+        "text": "Бүгүн аба ырайы жакшы экен!",
+        "translation": {
+          "ru": "Сегодня хорошая погода!",
+          "en": "The weather is lovely today!",
+          "ky": "Бүгүн аба ырайы жакшы экен!"
+        },
+        "options": [
+          {
+            "text": "Ооба, күн ачык.",
+            "correct": true,
+            "next": "1"
+          },
+          {
+            "text": "Бул калем.",
+            "correct": false,
+            "next": "0"
+          }
+        ],
+        "explanation": {
+          "ru": "«Күн ачык» — «Ясно / солнечно».",
+          "en": "“Күн ачык” means “It is sunny / clear”.",
+          "ky": "«Күн ачык» деп аба ырайын сүрөттөңүз."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Ооба, күн ачык.",
+        "accepted_answers": [
+          "Ооба, күн ачык."
+        ],
+        "answer_translation": {
+          "ru": "Да, ясно.",
+          "en": "Yes, it’s sunny.",
+          "ky": "Асман ачык экенин айтыңыз."
+        },
+        "word_bank": [
+          "Ооба,",
+          "күн",
+          "ачык."
+        ],
+        "distractors": [
+          "Бул",
+          "калем.",
+          "көчөгө"
+        ],
+        "next": "1",
+        "audio": null
+      },
+      {
+        "id": "1",
+        "text": "Бул жер сизге жагабы?",
+        "translation": {
+          "ru": "Вам нравится это место?",
+          "en": "Do you like this place?",
+          "ky": "Бул жер сизге жагабы?"
+        },
+        "options": [
+          {
+            "text": "Ооба, парк кооз экен.",
+            "correct": true,
+            "next": "2"
+          },
+          {
+            "text": "Башым ооруйт.",
+            "correct": false,
+            "next": "1"
+          }
+        ],
+        "explanation": {
+          "ru": "«Кооз» означает «красивый».",
+          "en": "“Кооз” means “beautiful”.",
+          "ky": "«Кооз» деген сөздү колдонуңуз."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Ооба, парк кооз экен.",
+        "accepted_answers": [
+          "Ооба, парк кооз экен."
+        ],
+        "answer_translation": {
+          "ru": "Да, парк красивый.",
+          "en": "Yes, the park is lovely.",
+          "ky": "Парктын кооз экенине кошулуңуз."
+        },
+        "word_bank": [
+          "Ооба,",
+          "парк",
+          "кооз",
+          "экен."
+        ],
+        "distractors": [
+          "Башым",
+          "ооруйт.",
+          "көчөгө"
+        ],
+        "next": "2",
+        "audio": null
+      },
+      {
+        "id": "2",
+        "text": "Жакшы эс алыңыз!",
+        "translation": {
+          "ru": "Хорошего отдыха!",
+          "en": "Enjoy your rest!",
+          "ky": "Жакшы эс алыңыз!"
+        },
+        "options": [
+          {
+            "text": "Рахмат, сиз дагы!",
+            "correct": true,
+            "next": null
+          },
+          {
+            "text": "Канча сом?",
+            "correct": false,
+            "next": "2"
+          }
+        ],
+        "explanation": {
+          "ru": "Ответное пожелание: «Спасибо, и вам!».",
+          "en": "Return the wish: “Thank you, you too!”.",
+          "ky": "«Рахмат, сиз дагы!» деп жооп бериңиз."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Рахмат, сиз дагы!",
+        "accepted_answers": [
+          "Рахмат, сиз дагы!"
+        ],
+        "answer_translation": {
+          "ru": "Спасибо, и вам тоже!",
+          "en": "Thank you, you too!",
+          "ky": "Жакшы каалоого ошондой жооп кайтарыңыз."
+        },
+        "word_bank": [
+          "Рахмат,",
+          "сиз",
+          "дагы!"
+        ],
+        "distractors": [
+          "Канча",
+          "сом?",
+          "көчөгө"
+        ],
+        "next": null,
+        "audio": null
+      }
+    ],
+    "level": "A1",
+    "title": {
+      "ru": "Прогулка в парке",
+      "en": "A walk in the park",
+      "ky": "Паркта сейилдөө"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "bus",
+    "location": "bus",
+    "nodes": [
+      {
+        "id": "0",
+        "text": "Саламатсызбы! Кайда барасыз?",
+        "translation": {
+          "ru": "Здравствуйте! Куда едете?",
+          "en": "Hello! Where are you going?",
+          "ky": "Саламатсызбы! Кайда барасыз?"
+        },
+        "options": [
+          {
+            "text": "Мектепке барам.",
+            "correct": true,
+            "next": "1"
+          },
+          {
+            "text": "Менде алма бар.",
+            "correct": false,
+            "next": "0"
+          }
+        ],
+        "explanation": {
+          "ru": "«Мектепке» означает «в школу».",
+          "en": "“Мектепке” means “to school”.",
+          "ky": "«Мектепке барам» деп багытыңызды айтыңыз."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Мектепке барам.",
+        "accepted_answers": [
+          "Мектепке барам."
+        ],
+        "answer_translation": {
+          "ru": "Я еду в школу.",
+          "en": "I’m going to school.",
+          "ky": "Мектепке баратканыңызды айтыңыз."
+        },
+        "word_bank": [
+          "Мектепке",
+          "барам."
+        ],
+        "distractors": [
+          "Менде",
+          "алма",
+          "бар."
+        ],
+        "next": "1",
+        "audio": null
+      },
+      {
+        "id": "1",
+        "text": "Бул автобус мектепке барат.",
+        "translation": {
+          "ru": "Этот автобус идёт к школе.",
+          "en": "This bus goes to the school.",
+          "ky": "Бул автобус мектепке барат."
+        },
+        "options": [
+          {
+            "text": "Жол кире канча?",
+            "correct": true,
+            "next": "2"
+          },
+          {
+            "text": "Атыңыз ким?",
+            "correct": false,
+            "next": "1"
+          }
+        ],
+        "explanation": {
+          "ru": "«Жол кире» — стоимость проезда.",
+          "en": "“Жол кире” means “fare”.",
+          "ky": "Жол киренин баасын сураңыз."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Жол кире канча?",
+        "accepted_answers": [
+          "Жол кире канча?"
+        ],
+        "answer_translation": {
+          "ru": "Сколько стоит проезд?",
+          "en": "How much is the fare?",
+          "ky": "Жол киренин баасын сураңыз."
+        },
+        "word_bank": [
+          "Жол",
+          "кире",
+          "канча?"
+        ],
+        "distractors": [
+          "Атыңыз",
+          "ким?",
+          "көчөгө"
+        ],
+        "next": "2",
+        "audio": null
+      },
+      {
+        "id": "2",
+        "text": "Жыйырма сом. Отуруңуз.",
+        "translation": {
+          "ru": "Двадцать сомов. Садитесь.",
+          "en": "Twenty som. Please get in.",
+          "ky": "Жыйырма сом. Отуруңуз."
+        },
+        "options": [
+          {
+            "text": "Рахмат!",
+            "correct": true,
+            "next": null
+          },
+          {
+            "text": "Мен китеп окуйм.",
+            "correct": false,
+            "next": "2"
+          }
+        ],
+        "explanation": {
+          "ru": "Поблагодарите водителя.",
+          "en": "Thank the driver.",
+          "ky": "Айдоочуга рахмат айтыңыз."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Рахмат!",
+        "accepted_answers": [
+          "Рахмат!"
+        ],
+        "answer_translation": {
+          "ru": "Спасибо!",
+          "en": "Thank you!",
+          "ky": "Айдоочуга ыраазычылык айтыңыз."
+        },
+        "word_bank": [
+          "Рахмат!"
+        ],
+        "distractors": [
+          "Мен",
+          "китеп",
+          "окуйм."
+        ],
+        "next": null,
+        "audio": null
+      }
+    ],
+    "level": "A1",
+    "title": {
+      "ru": "Едем в школу",
+      "en": "Going to school",
+      "ky": "Мектепке баруу"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "bank",
+    "location": "bank",
+    "nodes": [
+      {
+        "id": "0",
+        "text": "Саламатсызбы! Кандай жардам керек?",
+        "translation": {
+          "ru": "Здравствуйте! Чем помочь?",
+          "en": "Hello! How can I help?",
+          "ky": "Саламатсызбы! Кандай жардам керек?"
+        },
+        "options": [
+          {
+            "text": "Акча алмаштыргым келет.",
+            "correct": true,
+            "next": "1"
+          },
+          {
+            "text": "Бир чай бериңизчи.",
+            "correct": false,
+            "next": "0"
+          }
+        ],
+        "explanation": {
+          "ru": "«Акча алмаштыруу» — обмен денег.",
+          "en": "“Акча алмаштыруу” means “to exchange money”.",
+          "ky": "Акча алмаштырууну сураңыз."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Акча алмаштыргым келет.",
+        "accepted_answers": [
+          "Акча алмаштыргым келет."
+        ],
+        "answer_translation": {
+          "ru": "Я хочу обменять деньги.",
+          "en": "I would like to exchange money.",
+          "ky": "Акча алмаштырууну каалаганыңызды айтыңыз."
+        },
+        "word_bank": [
+          "Акча",
+          "алмаштыргым",
+          "келет."
+        ],
+        "distractors": [
+          "Бир",
+          "чай",
+          "бериңизчи."
+        ],
+        "next": "1",
+        "audio": null
+      },
+      {
+        "id": "1",
+        "text": "Паспортуңуз барбы?",
+        "translation": {
+          "ru": "У вас есть паспорт?",
+          "en": "Do you have your passport?",
+          "ky": "Паспортуңуз барбы?"
+        },
+        "options": [
+          {
+            "text": "Ооба, мына паспортум.",
+            "correct": true,
+            "next": "2"
+          },
+          {
+            "text": "Күн суук.",
+            "correct": false,
+            "next": "1"
+          }
+        ],
+        "explanation": {
+          "ru": "Ответьте о документе. Настоящие данные не нужны.",
+          "en": "Answer about the document. No real details are needed.",
+          "ky": "Документ тууралуу жооп бериңиз. Чыныгы маалымат керек эмес."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Ооба, мына паспортум.",
+        "accepted_answers": [
+          "Ооба, мына паспортум."
+        ],
+        "answer_translation": {
+          "ru": "Да, вот мой паспорт.",
+          "en": "Yes, here is my passport.",
+          "ky": "Паспортуңузду сунуңуз."
+        },
+        "word_bank": [
+          "Ооба,",
+          "мына",
+          "паспортум."
+        ],
+        "distractors": [
+          "Күн",
+          "суук.",
+          "көчөгө"
+        ],
+        "next": "2",
+        "audio": null
+      },
+      {
+        "id": "2",
+        "text": "Күтө туруңузчу.",
+        "translation": {
+          "ru": "Подождите, пожалуйста.",
+          "en": "Please wait a moment.",
+          "ky": "Күтө туруңузчу."
+        },
+        "options": [
+          {
+            "text": "Макул, рахмат.",
+            "correct": true,
+            "next": null
+          },
+          {
+            "text": "Сүт канча турат?",
+            "correct": false,
+            "next": "2"
+          }
+        ],
+        "explanation": {
+          "ru": "Подтвердите, что подождёте.",
+          "en": "Confirm that you will wait.",
+          "ky": "Күтүүгө макул болуңуз."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Макул, рахмат.",
+        "accepted_answers": [
+          "Макул, рахмат."
+        ],
+        "answer_translation": {
+          "ru": "Хорошо, спасибо.",
+          "en": "All right, thank you.",
+          "ky": "Макул болуп, ыраазычылык айтыңыз."
+        },
+        "word_bank": [
+          "Макул,",
+          "рахмат."
+        ],
+        "distractors": [
+          "Сүт",
+          "канча",
+          "турат?"
+        ],
+        "next": null,
+        "audio": null
+      }
+    ],
+    "level": "A1",
+    "title": {
+      "ru": "Обмен валюты",
+      "en": "Currency exchange",
+      "ky": "Акча алмаштыруу"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "hotel",
+    "location": "hotel",
+    "nodes": [
+      {
+        "id": "0",
+        "text": "Кош келиңиз! Бөлмө керекпи?",
+        "translation": {
+          "ru": "Добро пожаловать! Нужен номер?",
+          "en": "Welcome! Do you need a room?",
+          "ky": "Кош келиңиз! Бөлмө керекпи?"
+        },
+        "options": [
+          {
+            "text": "Ооба, бир бөлмө керек.",
+            "correct": true,
+            "next": "1"
+          },
+          {
+            "text": "Бул менин мектебим.",
+            "correct": false,
+            "next": "0"
+          }
+        ],
+        "explanation": {
+          "ru": "«Бир бөлмө керек» — «Нужна одна комната».",
+          "en": "“Бир бөлмө керек” means “I need one room”.",
+          "ky": "Бир бөлмө керек экенин айтыңыз."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Ооба, бир бөлмө керек.",
+        "accepted_answers": [
+          "Ооба, бир бөлмө керек."
+        ],
+        "answer_translation": {
+          "ru": "Да, нужен один номер.",
+          "en": "Yes, I need one room.",
+          "ky": "Бир бөлмө сураңыз."
+        },
+        "word_bank": [
+          "Ооба,",
+          "бир",
+          "бөлмө",
+          "керек."
+        ],
+        "distractors": [
+          "Бул",
+          "менин",
+          "мектебим."
+        ],
+        "next": "1",
+        "audio": null
+      },
+      {
+        "id": "1",
+        "text": "Канча күнгө?",
+        "translation": {
+          "ru": "На сколько дней?",
+          "en": "For how many days?",
+          "ky": "Канча күнгө?"
+        },
+        "options": [
+          {
+            "text": "Эки күнгө.",
+            "correct": true,
+            "next": "2"
+          },
+          {
+            "text": "Мен окуучумун.",
+            "correct": false,
+            "next": "1"
+          }
+        ],
+        "explanation": {
+          "ru": "«Эки күнгө» — «На два дня».",
+          "en": "“Эки күнгө” means “For two days”.",
+          "ky": "«Эки күнгө» деп убакытты айтыңыз."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Эки күнгө.",
+        "accepted_answers": [
+          "Эки күнгө."
+        ],
+        "answer_translation": {
+          "ru": "На два дня.",
+          "en": "For two days.",
+          "ky": "Канча күнгө каларыңызды айтыңыз."
+        },
+        "word_bank": [
+          "Эки",
+          "күнгө."
+        ],
+        "distractors": [
+          "Мен",
+          "окуучумун.",
+          "көчөгө"
+        ],
+        "next": "2",
+        "audio": null
+      },
+      {
+        "id": "2",
+        "text": "Мына ачкычыңыз. Жакшы эс алыңыз!",
+        "translation": {
+          "ru": "Вот ваш ключ. Хорошего отдыха!",
+          "en": "Here is your key. Enjoy your stay!",
+          "ky": "Мына ачкычыңыз. Жакшы эс алыңыз!"
+        },
+        "options": [
+          {
+            "text": "Рахмат!",
+            "correct": true,
+            "next": null
+          },
+          {
+            "text": "Түз жүрүңүз.",
+            "correct": false,
+            "next": "2"
+          }
+        ],
+        "explanation": {
+          "ru": "Поблагодарите администратора.",
+          "en": "Thank the receptionist.",
+          "ky": "Администраторго рахмат айтыңыз."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Рахмат!",
+        "accepted_answers": [
+          "Рахмат!"
+        ],
+        "answer_translation": {
+          "ru": "Спасибо!",
+          "en": "Thank you!",
+          "ky": "Кызматкерге ыраазычылык айтыңыз."
+        },
+        "word_bank": [
+          "Рахмат!"
+        ],
+        "distractors": [
+          "Түз",
+          "жүрүңүз.",
+          "көчөгө"
+        ],
+        "next": null,
+        "audio": null
+      }
+    ],
+    "level": "A1",
+    "title": {
+      "ru": "Номер на двоих суток",
+      "en": "A room for two days",
+      "ky": "Эки күнгө бөлмө"
+    },
+    "review_status": "draft"
+  },
+  {
+    "id": "plus-neighbors",
+    "location": "home",
+    "level": "A1",
+    "title": {
+      "ru": "Знакомство с соседом",
+      "en": "Meeting a neighbor",
+      "ky": "Коңшу менен таанышуу"
+    },
+    "nodes": [
+      {
+        "id": "0",
+        "text": "Саламатсызбы! Атыңыз ким?",
+        "translation": {
+          "ru": "Здравствуйте! Как вас зовут?",
+          "en": "Hello! What’s your name?",
+          "ky": "Саламатсызбы! Атыңыз ким?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Менин атым {name}.",
+        "accepted_answers": [
+          "Менин атым {name}."
+        ],
+        "answer_translation": {
+          "ru": "Меня зовут {name}.",
+          "en": "My name is {name}.",
+          "ky": "Өз атыңызды айтыңыз."
+        },
+        "word_bank": [
+          "Менин",
+          "атым",
+          "{name}."
+        ],
+        "distractors": [
+          "жол",
+          "чоң"
+        ],
+        "explanation": {
+          "ru": "«Менин атым» значит «моё имя».",
+          "en": "Менин атым means “my name”.",
+          "ky": "Адегенде «менин атым» деп, анан атыңызды айтыңыз."
+        },
+        "audio": null,
+        "next": "1"
+      },
+      {
+        "id": "1",
+        "text": "Таанышканыма кубанычтамын!",
+        "translation": {
+          "ru": "Приятно познакомиться!",
+          "en": "Nice to meet you!",
+          "ky": "Таанышканыма кубанычтамын!"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Мен дагы кубанычтамын.",
+        "accepted_answers": [
+          "Мен дагы кубанычтамын."
+        ],
+        "answer_translation": {
+          "ru": "Мне тоже приятно.",
+          "en": "I’m happy to meet you, too.",
+          "ky": "Сиз да кубанганыңызды айтыңыз."
+        },
+        "word_bank": [
+          "Мен",
+          "дагы",
+          "кубанычтамын."
+        ],
+        "distractors": [
+          "бүгүн",
+          "турду"
+        ],
+        "explanation": {
+          "ru": "«Дагы» здесь означает «тоже».",
+          "en": "Дагы means “too” here.",
+          "ky": "«Дагы» бул жерде өз ара кубанычты билдирет."
+        },
+        "audio": null,
+        "next": null
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "plus-family-visit",
+    "location": "home",
+    "level": "A1",
+    "title": {
+      "ru": "Кто у тебя в семье",
+      "en": "Who’s in your family?",
+      "ky": "Үй-бүлөңдө кимдер бар"
+    },
+    "nodes": [
+      {
+        "id": "0",
+        "text": "Иниң барбы?",
+        "translation": {
+          "ru": "У тебя есть младший брат?",
+          "en": "Do you have a younger brother?",
+          "ky": "Иниң барбы?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Ооба, менин иним бар.",
+        "accepted_answers": [
+          "Ооба, менин иним бар."
+        ],
+        "answer_translation": {
+          "ru": "Да, у меня есть младший брат.",
+          "en": "Yes, I have a younger brother.",
+          "ky": "Иниңиз бар экенин айтыңыз."
+        },
+        "word_bank": [
+          "Ооба,",
+          "менин",
+          "иним",
+          "бар."
+        ],
+        "distractors": [
+          "сиз",
+          "кыз"
+        ],
+        "explanation": {
+          "ru": "Притяжательное окончание в «иним» передаёт «мой».",
+          "en": "The ending in иним gives the meaning “my younger brother”.",
+          "ky": "«Иним» деген сөздөгү «-м» мүчөсү таандыкты билдирет."
+        },
+        "audio": null,
+        "next": "1"
+      },
+      {
+        "id": "1",
+        "text": "Иниң үйдөбү?",
+        "translation": {
+          "ru": "Твой младший брат дома?",
+          "en": "Is your brother at home?",
+          "ky": "Иниң үйдөбү?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Ооба, ал үйдө.",
+        "accepted_answers": [
+          "Ооба, ал үйдө."
+        ],
+        "answer_translation": {
+          "ru": "Да, он дома.",
+          "en": "Yes, he’s at home.",
+          "ky": "Иниңиз үйдө экенин айтыңыз."
+        },
+        "word_bank": [
+          "Ооба,",
+          "ал",
+          "үйдө."
+        ],
+        "distractors": [
+          "качан",
+          "мен"
+        ],
+        "explanation": {
+          "ru": "«Үйдө» отвечает на вопрос «где?».",
+          "en": "Үйдө answers “where?”.",
+          "ky": "«Үйдө» «кайда?» деген суроого жооп берет."
+        },
+        "audio": null,
+        "next": null
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "plus-guest-tea",
+    "location": "home",
+    "level": "A2",
+    "title": {
+      "ru": "Принимаем гостей",
+      "en": "Welcoming a guest",
+      "ky": "Конок тосуу"
+    },
+    "nodes": [
+      {
+        "id": "0",
+        "text": "Кайда отурсам болот?",
+        "translation": {
+          "ru": "Где можно сесть?",
+          "en": "Where can I sit?",
+          "ky": "Кайда отурсам болот?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Төргө өтүп, отуруңуз.",
+        "accepted_answers": [
+          "Төргө өтүп, отуруңуз."
+        ],
+        "answer_translation": {
+          "ru": "Проходите и садитесь на почётное место.",
+          "en": "Please come in and take the seat of honor.",
+          "ky": "Конокту төргө чакырыңыз."
+        },
+        "word_bank": [
+          "Төргө",
+          "өтүп,",
+          "отуруңуз."
+        ],
+        "distractors": [
+          "коёлу",
+          "эшик",
+          "шамал"
+        ],
+        "explanation": {
+          "ru": "«Төргө» обозначает направление к почётному месту.",
+          "en": "Төргө indicates movement toward the seat of honor.",
+          "ky": "«Төргө» деген сөз багытты көрсөтөт."
+        },
+        "audio": null,
+        "next": "1"
+      },
+      {
+        "id": "1",
+        "text": "Чай жакшы экен.",
+        "translation": {
+          "ru": "Хороший чай.",
+          "en": "The tea is lovely.",
+          "ky": "Чай жакшы экен."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Боорсоктон да ооз тийиңиз.",
+        "accepted_answers": [
+          "Боорсоктон да ооз тийиңиз."
+        ],
+        "answer_translation": {
+          "ru": "Попробуйте ещё боорсок.",
+          "en": "Have a taste of the boorsok, too.",
+          "ky": "Конокко боорсок сунуштаңыз."
+        },
+        "word_bank": [
+          "Боорсоктон",
+          "да",
+          "ооз",
+          "тийиңиз."
+        ],
+        "distractors": [
+          "кайда",
+          "үчүн",
+          "жол"
+        ],
+        "explanation": {
+          "ru": "«Ооз тийиңиз» — вежливое предложение попробовать.",
+          "en": "Ооз тийиңиз politely invites someone to try food.",
+          "ky": "«Ооз тийиңиз» деп сылык сунуш кылабыз."
+        },
+        "audio": null,
+        "next": null
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "plus-encouraging",
+    "location": "home",
+    "level": "B1",
+    "title": {
+      "ru": "Поддерживаем друга",
+      "en": "Supporting a friend",
+      "ky": "Доско колдоо көрсөтүү"
+    },
+    "nodes": [
+      {
+        "id": "0",
+        "text": "Эртең сынак. Бир аз коркуп жатам.",
+        "translation": {
+          "ru": "Завтра экзамен. Я немного боюсь.",
+          "en": "The exam is tomorrow. I’m a little worried.",
+          "ky": "Эртең сынак. Бир аз коркуп жатам."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Кааласаң, чогуу даярданалы.",
+        "accepted_answers": [
+          "Кааласаң, чогуу даярданалы."
+        ],
+        "answer_translation": {
+          "ru": "Если хочешь, давай подготовимся вместе.",
+          "en": "If you’d like, let’s prepare together.",
+          "ky": "Бирге даярданууну сунуштаңыз."
+        },
+        "word_bank": [
+          "Кааласаң,",
+          "чогуу",
+          "даярданалы."
+        ],
+        "distractors": [
+          "уйку",
+          "кечээки",
+          "карап",
+          "жараша"
+        ],
+        "explanation": {
+          "ru": "«Кааласаң» оставляет выбор собеседнику.",
+          "en": "Кааласаң leaves the choice with your friend.",
+          "ky": "«Кааласаң» чечимди досуңузга калтырат."
+        },
+        "audio": null,
+        "next": "1"
+      },
+      {
+        "id": "1",
+        "text": "Эрежелерди кайталап чыкпасамчы?",
+        "translation": {
+          "ru": "А вдруг не успею повторить правила?",
+          "en": "What if I don’t manage to review the rules?",
+          "ky": "Эрежелерди кайталап чыкпасамчы?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Кыйын эрежелерден баштасак болот.",
+        "accepted_answers": [
+          "Кыйын эрежелерден баштасак болот."
+        ],
+        "answer_translation": {
+          "ru": "Можно начать со сложных правил.",
+          "en": "We can start with the difficult rules.",
+          "ky": "Татаал эрежелерден баштоону сунуштаңыз."
+        },
+        "word_bank": [
+          "Кыйын",
+          "эрежелерден",
+          "баштасак",
+          "болот."
+        ],
+        "distractors": [
+          "тамак",
+          "келечекте",
+          "ананкы",
+          "боорсок"
+        ],
+        "explanation": {
+          "ru": "Сочетание «баштасак болот» выражает возможный способ действия.",
+          "en": "Баштасак болот presents a possible approach.",
+          "ky": "«Баштасак болот» мүмкүн болгон жолду сунуштайт."
+        },
+        "audio": null,
+        "next": null
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "plus-lyceum-first",
+    "location": "school",
+    "level": "A1",
+    "title": {
+      "ru": "Знакомимся с учителем",
+      "en": "Meeting the teacher",
+      "ky": "Мугалим менен таанышуу"
+    },
+    "nodes": [
+      {
+        "id": "0",
+        "text": "Саламатсыңбы! Сенин атың ким?",
+        "translation": {
+          "ru": "Здравствуй! Как тебя зовут?",
+          "en": "Hello! What’s your name?",
+          "ky": "Саламатсыңбы! Сенин атың ким?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Саламатсызбы, менин атым {name}.",
+        "accepted_answers": [
+          "Саламатсызбы, менин атым {name}."
+        ],
+        "answer_translation": {
+          "ru": "Здравствуйте, меня зовут {name}.",
+          "en": "Hello, my name is {name}.",
+          "ky": "Саламдашып, өзүңүздү тааныштырыңыз."
+        },
+        "word_bank": [
+          "Саламатсызбы,",
+          "менин",
+          "атым",
+          "{name}."
+        ],
+        "distractors": [
+          "ала",
+          "таара"
+        ],
+        "explanation": {
+          "ru": "С учителем уместно вежливое «Саламатсызбы».",
+          "en": "Саламатсызбы is the polite greeting to a teacher.",
+          "ky": "Мугалим менен сылык түрдө «Саламатсызбы» деп саламдашыңыз."
+        },
+        "audio": null,
+        "next": "1"
+      },
+      {
+        "id": "1",
+        "text": "Дептериң барбы?",
+        "translation": {
+          "ru": "У тебя есть тетрадь?",
+          "en": "Do you have a notebook?",
+          "ky": "Дептериң барбы?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Ооба, менде дептер бар.",
+        "accepted_answers": [
+          "Ооба, менде дептер бар."
+        ],
+        "answer_translation": {
+          "ru": "Да, у меня есть тетрадь.",
+          "en": "Yes, I have a notebook.",
+          "ky": "Дептериңиз бар экенин айтыңыз."
+        },
+        "word_bank": [
+          "Ооба,",
+          "менде",
+          "дептер",
+          "бар."
+        ],
+        "distractors": [
+          "кашка",
+          "килем"
+        ],
+        "explanation": {
+          "ru": "«Менде ... бар» описывает, что у вас есть.",
+          "en": "Менде … бар describes what you have.",
+          "ky": "Өзүңүздө бир буюм бар экенин «менде ... бар» деп айтыңыз."
+        },
+        "audio": null,
+        "next": null
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "plus-lyceum-schedule",
+    "location": "school",
+    "level": "A2",
+    "title": {
+      "ru": "Спросить расписание",
+      "en": "Asking about the timetable",
+      "ky": "Жадыбал тууралуу суроо"
+    },
+    "nodes": [
+      {
+        "id": "0",
+        "text": "Бүгүнкү жадыбалды карадыңбы?",
+        "translation": {
+          "ru": "Ты посмотрел сегодняшнее расписание?",
+          "en": "Did you check today’s timetable?",
+          "ky": "Бүгүнкү жадыбалды карадыңбы?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Тарых сабагы качан башталат?",
+        "accepted_answers": [
+          "Тарых сабагы качан башталат?"
+        ],
+        "answer_translation": {
+          "ru": "Когда начинается урок истории?",
+          "en": "When does history class start?",
+          "ky": "Тарых сабагынын баштала турган убактысын сураңыз."
+        },
+        "word_bank": [
+          "Тарых",
+          "сабагы",
+          "качан",
+          "башталат?"
+        ],
+        "distractors": [
+          "кабат",
+          "салды",
+          "кече"
+        ],
+        "explanation": {
+          "ru": "«Качан» задаёт вопрос о времени.",
+          "en": "Качан asks about time.",
+          "ky": "Убакытты билүү үчүн «качан» деп сураңыз."
+        },
+        "audio": null,
+        "next": "1"
+      },
+      {
+        "id": "1",
+        "text": "Үчүнчү сабак — тарых. Ага чейин танапис болот.",
+        "translation": {
+          "ru": "Третий урок — история. Перед ним будет перемена.",
+          "en": "History is third, with a break before it.",
+          "ky": "Үчүнчү сабак — тарых. Ага чейин танапис болот."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Танапис канча мүнөткө созулат?",
+        "accepted_answers": [
+          "Танапис канча мүнөткө созулат?"
+        ],
+        "answer_translation": {
+          "ru": "Сколько минут длится перемена?",
+          "en": "How many minutes is the break?",
+          "ky": "Танапистин канчага созуларын сураңыз."
+        },
+        "word_bank": [
+          "Танапис",
+          "канча",
+          "мүнөткө",
+          "созулат?"
+        ],
+        "distractors": [
+          "күтүп",
+          "кичине",
+          "боштук"
+        ],
+        "explanation": {
+          "ru": "«Канча мүнөткө» спрашивает о длительности в минутах.",
+          "en": "Канча мүнөткө asks for the duration in minutes.",
+          "ky": "Убакыттын узактыгын «канча мүнөткө» деп сураса болот."
+        },
+        "audio": null,
+        "next": null
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "plus-lyceum-homework",
+    "location": "school",
+    "level": "A2",
+    "title": {
+      "ru": "Уточняем домашнее задание",
+      "en": "Checking the homework",
+      "ky": "Үй тапшырмасын тактоо"
+    },
+    "nodes": [
+      {
+        "id": "0",
+        "text": "Экинчи тапшырма түшүнүктүүбү?",
+        "translation": {
+          "ru": "Понятно второе задание?",
+          "en": "Is the second assignment clear?",
+          "ky": "Экинчи тапшырма түшүнүктүүбү?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Мисал келтирип бересизби?",
+        "accepted_answers": [
+          "Мисал келтирип бересизби?"
+        ],
+        "answer_translation": {
+          "ru": "Можете привести пример?",
+          "en": "Could you give an example?",
+          "ky": "Мугалимден мисал сураңыз."
+        },
+        "word_bank": [
+          "Мисал",
+          "келтирип",
+          "бересизби?"
+        ],
+        "distractors": [
+          "бутак",
+          "теңге",
+          "бөлмө"
+        ],
+        "explanation": {
+          "ru": "«Келтирип бересизби?» вежливо просит привести пример.",
+          "en": "Келтирип бересизби? is a polite request to give an example.",
+          "ky": "«Келтирип бересизби?» деген суроо сылык өтүнүчтү билдирет."
+        },
+        "audio": null,
+        "next": "1"
+      },
+      {
+        "id": "1",
+        "text": "Үлгүнү тактага жазам.",
+        "translation": {
+          "ru": "Я напишу образец на доске.",
+          "en": "I’ll write the example on the board.",
+          "ky": "Үлгүнү тактага жазам."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Үй тапшырмасын эртең тапшырабызбы?",
+        "accepted_answers": [
+          "Үй тапшырмасын эртең тапшырабызбы?"
+        ],
+        "answer_translation": {
+          "ru": "Мы сдаём домашнее задание завтра?",
+          "en": "Are we handing the homework in tomorrow?",
+          "ky": "Үй тапшырмасын эртең тапшыруу керекпи деп сураңыз."
+        },
+        "word_bank": [
+          "Үй",
+          "тапшырмасын",
+          "эртең",
+          "тапшырабызбы?"
+        ],
+        "distractors": [
+          "түндө",
+          "көйнөк",
+          "жабылды"
+        ],
+        "explanation": {
+          "ru": "«Тапшырабызбы?» спрашивает, сдаём ли мы работу.",
+          "en": "Тапшырабызбы? asks whether we are handing in the work.",
+          "ky": "«Тапшырабызбы?» деп ишти качан өткөрөрүбүздү тактайбыз."
+        },
+        "audio": null,
+        "next": null
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "plus-lyceum-career",
+    "location": "school",
+    "level": "B1",
+    "title": {
+      "ru": "Планы после лицея",
+      "en": "Plans after the lyceum",
+      "ky": "Лицейден кийинки пландар"
+    },
+    "nodes": [
+      {
+        "id": "0",
+        "text": "Келечекте ким болгуң келет?",
+        "translation": {
+          "ru": "Кем ты хочешь стать в будущем?",
+          "en": "What do you want to be in the future?",
+          "ky": "Келечекте ким болгуң келет?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Мен келечекте дарыгер болгум келет.",
+        "accepted_answers": [
+          "Мен келечекте дарыгер болгум келет.",
+          "Келечекте мен дарыгер болгум келет."
+        ],
+        "answer_translation": {
+          "ru": "В будущем я хочу стать врачом.",
+          "en": "I want to become a doctor in the future.",
+          "ky": "Келечектеги кесибиңизди айтыңыз."
+        },
+        "word_bank": [
+          "Мен",
+          "келечекте",
+          "дарыгер",
+          "болгум",
+          "келет."
+        ],
+        "distractors": [
+          "атка",
+          "чыны",
+          "күлөт",
+          "адегенде"
+        ],
+        "explanation": {
+          "ru": "«Болгум келет» выражает желание стать кем-то.",
+          "en": "Болгум келет expresses wanting to become something.",
+          "ky": "«Болгум келет» деген калып каалоону билдирет."
+        },
+        "audio": null,
+        "next": "1"
+      },
+      {
+        "id": "1",
+        "text": "Эмне үчүн бул кесипти тандадың?",
+        "translation": {
+          "ru": "Почему ты выбрал эту профессию?",
+          "en": "Why did you choose this profession?",
+          "ky": "Эмне үчүн бул кесипти тандадың?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Анткени адамдарга жардам бергим келет.",
+        "accepted_answers": [
+          "Анткени адамдарга жардам бергим келет."
+        ],
+        "answer_translation": {
+          "ru": "Потому что хочу помогать людям.",
+          "en": "Because I want to help people.",
+          "ky": "Адамдарга жардам берүүнү каалаганыңызды себеп катары айтыңыз."
+        },
+        "word_bank": [
+          "Анткени",
+          "адамдарга",
+          "жардам",
+          "бергим",
+          "келет."
+        ],
+        "distractors": [
+          "сулуу",
+          "эртеңки",
+          "оюн",
+          "кийим"
+        ],
+        "explanation": {
+          "ru": "«Анткени» вводит причину.",
+          "en": "Анткени introduces a reason.",
+          "ky": "«Анткени» сүйлөмдүн себебин билдирет."
+        },
+        "audio": null,
+        "next": null
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "plus-market-apples",
+    "location": "market",
+    "level": "A1",
+    "title": {
+      "ru": "Покупаем яблоки",
+      "en": "Buying apples",
+      "ky": "Алма сатып алуу"
+    },
+    "nodes": [
+      {
+        "id": "0",
+        "text": "Эмне аласыз?",
+        "translation": {
+          "ru": "Что возьмёте?",
+          "en": "What would you like?",
+          "ky": "Эмне аласыз?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Алма сатып алгым келет.",
+        "accepted_answers": [
+          "Алма сатып алгым келет."
+        ],
+        "answer_translation": {
+          "ru": "Я хочу купить яблоки.",
+          "en": "I’d like to buy some apples.",
+          "ky": "Алма сатып алууну каалаганыңызды айтыңыз."
+        },
+        "word_bank": [
+          "Алма",
+          "сатып",
+          "алгым",
+          "келет."
+        ],
+        "distractors": [
+          "китепте",
+          "эртеңки"
+        ],
+        "explanation": {
+          "ru": "«Алгым келет» означает «хочу взять или купить».",
+          "en": "Алгым келет means “I’d like to get or buy”.",
+          "ky": "«Алгым келет» каалоону билдирет."
+        },
+        "audio": null,
+        "next": "1"
+      },
+      {
+        "id": "1",
+        "text": "Канча даана керек?",
+        "translation": {
+          "ru": "Сколько штук вам нужно?",
+          "en": "How many would you like?",
+          "ky": "Канча даана керек?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Эки алма бериңизчи.",
+        "accepted_answers": [
+          "Эки алма бериңизчи."
+        ],
+        "answer_translation": {
+          "ru": "Дайте два яблока, пожалуйста.",
+          "en": "Two apples, please.",
+          "ky": "Эки алма сураңыз."
+        },
+        "word_bank": [
+          "Эки",
+          "алма",
+          "бериңизчи."
+        ],
+        "distractors": [
+          "жайында",
+          "көл"
+        ],
+        "explanation": {
+          "ru": "После числительного «эки» слово «алма» остаётся в единственном числе.",
+          "en": "After эки the noun алма remains singular.",
+          "ky": "Сандан кийин «алма» сөзүнө көптүк мүчө кошулбайт."
+        },
+        "audio": null,
+        "next": null
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "plus-market-weight",
+    "location": "market",
+    "level": "A2",
+    "title": {
+      "ru": "Килограмм овощей",
+      "en": "A kilo of vegetables",
+      "ky": "Бир килограмм жашылча"
+    },
+    "nodes": [
+      {
+        "id": "0",
+        "text": "Сабиз жаңы. Канча керек?",
+        "translation": {
+          "ru": "Морковь свежая. Сколько нужно?",
+          "en": "The carrots are fresh. How much do you need?",
+          "ky": "Сабиз жаңы. Канча керек?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Бир килограмм сабиз бериңизчи.",
+        "accepted_answers": [
+          "Бир килограмм сабиз бериңизчи."
+        ],
+        "answer_translation": {
+          "ru": "Дайте килограмм моркови, пожалуйста.",
+          "en": "A kilo of carrots, please.",
+          "ky": "Бир килограмм сабиз сураңыз."
+        },
+        "word_bank": [
+          "Бир",
+          "килограмм",
+          "сабиз",
+          "бериңизчи."
+        ],
+        "distractors": [
+          "короодо",
+          "билет",
+          "унуттум"
+        ],
+        "explanation": {
+          "ru": "Сначала назовите количество, затем продукт.",
+          "en": "Say the quantity before the item.",
+          "ky": "Адегенде өлчөмдү, анан азыкты атаңыз."
+        },
+        "audio": null,
+        "next": "1"
+      },
+      {
+        "id": "1",
+        "text": "Дагы бир нерсе аласызбы?",
+        "translation": {
+          "ru": "Возьмёте что-нибудь ещё?",
+          "en": "Anything else?",
+          "ky": "Дагы бир нерсе аласызбы?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Пияз барбы?",
+        "accepted_answers": [
+          "Пияз барбы?"
+        ],
+        "answer_translation": {
+          "ru": "Есть лук?",
+          "en": "Do you have onions?",
+          "ky": "Пияз бар же жок экенин сураңыз."
+        },
+        "word_bank": [
+          "Пияз",
+          "барбы?"
+        ],
+        "distractors": [
+          "кездеме",
+          "үйдө",
+          "төр"
+        ],
+        "explanation": {
+          "ru": "«Барбы?» спрашивает, имеется ли товар.",
+          "en": "Барбы? asks if something is available.",
+          "ky": "«Барбы?» деп азыктын бар-жогун сураңыз."
+        },
+        "audio": null,
+        "next": null
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "plus-market-fabric",
+    "location": "market",
+    "level": "A2",
+    "title": {
+      "ru": "Цвет и размер рубашки",
+      "en": "Shirt colour and size",
+      "ky": "Көйнөктүн түсү жана өлчөмү"
+    },
+    "nodes": [
+      {
+        "id": "0",
+        "text": "Кандай көйнөк издеп жатасыз?",
+        "translation": {
+          "ru": "Какую рубашку вы ищете?",
+          "en": "What kind of shirt are you looking for?",
+          "ky": "Кандай көйнөк издеп жатасыз?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Мага көк көйнөк керек.",
+        "accepted_answers": [
+          "Мага көк көйнөк керек.",
+          "Көк көйнөк мага керек."
+        ],
+        "answer_translation": {
+          "ru": "Мне нужна синяя рубашка.",
+          "en": "I need a blue shirt.",
+          "ky": "Көк көйнөк издеп жатканыңызды айтыңыз."
+        },
+        "word_bank": [
+          "Мага",
+          "көк",
+          "көйнөк",
+          "керек."
+        ],
+        "distractors": [
+          "шире",
+          "баскыч",
+          "далил"
+        ],
+        "explanation": {
+          "ru": "«Мага … керек» означает «мне нужно».",
+          "en": "Мага … керек means “I need”.",
+          "ky": "«Мага … керек» муктаждыкты билдирет."
+        },
+        "audio": null,
+        "next": "1"
+      },
+      {
+        "id": "1",
+        "text": "Мына, көк көйнөк. Өлчөмү туура келеби?",
+        "translation": {
+          "ru": "Вот синяя рубашка. Размер подходит?",
+          "en": "Here’s a blue shirt. Is the size right?",
+          "ky": "Мына, көк көйнөк. Өлчөмү туура келеби?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Кийип көрсөм болобу?",
+        "accepted_answers": [
+          "Кийип көрсөм болобу?"
+        ],
+        "answer_translation": {
+          "ru": "Можно примерить?",
+          "en": "Can I try it on?",
+          "ky": "Көйнөктү кийип көрүүгө уруксат сураңыз."
+        },
+        "word_bank": [
+          "Кийип",
+          "көрсөм",
+          "болобу?"
+        ],
+        "distractors": [
+          "күттүм",
+          "табак",
+          "салдым"
+        ],
+        "explanation": {
+          "ru": "«… көрсөм болобу?» вежливо просит разрешения попробовать.",
+          "en": "… көрсөм болобу? asks permission to try something.",
+          "ky": "«Кийип көрсөм болобу?» уруксат суроонун сылык жолу."
+        },
+        "audio": null,
+        "next": null
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "plus-market-return",
+    "location": "market",
+    "level": "B1",
+    "title": {
+      "ru": "Обмен покупки",
+      "en": "Exchanging a purchase",
+      "ky": "Сатып алган буюмду алмаштыруу"
+    },
+    "nodes": [
+      {
+        "id": "0",
+        "text": "Кандай жардам керек?",
+        "translation": {
+          "ru": "Чем помочь?",
+          "en": "How can I help?",
+          "ky": "Кандай жардам керек?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Бул көйнөктү алмаштырып бериңизчи.",
+        "accepted_answers": [
+          "Бул көйнөктү алмаштырып бериңизчи."
+        ],
+        "answer_translation": {
+          "ru": "Обменяйте эту рубашку, пожалуйста.",
+          "en": "Could you exchange this shirt?",
+          "ky": "Бул көйнөктү алмаштырууну сураңыз."
+        },
+        "word_bank": [
+          "Бул",
+          "көйнөктү",
+          "алмаштырып",
+          "бериңизчи."
+        ],
+        "distractors": [
+          "жоолукка",
+          "таңкы",
+          "аралаш",
+          "учурда"
+        ],
+        "explanation": {
+          "ru": "«Алмаштырып бериңизчи» — просьба обменять предмет.",
+          "en": "Алмаштырып бериңизчи politely asks for an exchange.",
+          "ky": "«Алмаштырып бериңизчи» сылык өтүнүч болот."
+        },
+        "audio": null,
+        "next": "1"
+      },
+      {
+        "id": "1",
+        "text": "Эмне үчүн алмаштырасыз?",
+        "translation": {
+          "ru": "Зачем вы меняете её?",
+          "en": "Why are you exchanging it?",
+          "ky": "Эмне үчүн алмаштырасыз?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Өлчөмү мага туура келбей калды.",
+        "accepted_answers": [
+          "Өлчөмү мага туура келбей калды."
+        ],
+        "answer_translation": {
+          "ru": "Размер мне не подошёл.",
+          "en": "The size didn’t fit me.",
+          "ky": "Өлчөмү туура келбегенин айтыңыз."
+        },
+        "word_bank": [
+          "Өлчөмү",
+          "мага",
+          "туура",
+          "келбей",
+          "калды."
+        ],
+        "distractors": [
+          "сатып",
+          "жылуу",
+          "оорукана",
+          "кызылча"
+        ],
+        "explanation": {
+          "ru": "«Туура келбей калды» описывает, что вещь не подошла.",
+          "en": "Туура келбей калды explains that it did not fit.",
+          "ky": "Бул сөз айкашы өлчөмдүн дал келбегенин билдирет."
+        },
+        "audio": null,
+        "next": null
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "plus-cafe-order",
+    "location": "cafe",
+    "level": "A1",
+    "title": {
+      "ru": "Заказываем обед",
+      "en": "Ordering lunch",
+      "ky": "Түшкү тамакка буюртма"
+    },
+    "nodes": [
+      {
+        "id": "0",
+        "text": "Эмне жейсиз?",
+        "translation": {
+          "ru": "Что будете есть?",
+          "en": "What would you like to eat?",
+          "ky": "Эмне жейсиз?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Шорпо бериңизчи.",
+        "accepted_answers": [
+          "Шорпо бериңизчи."
+        ],
+        "answer_translation": {
+          "ru": "Дайте суп, пожалуйста.",
+          "en": "Soup, please.",
+          "ky": "Шорпо сураңыз."
+        },
+        "word_bank": [
+          "Шорпо",
+          "бериңизчи."
+        ],
+        "distractors": [
+          "калем",
+          "жооп"
+        ],
+        "explanation": {
+          "ru": "Для вежливой просьбы подходит «бериңизчи».",
+          "en": "Бериңизчи makes the request polite.",
+          "ky": "«Бериңизчи» сылык өтүнүчтү билдирет."
+        },
+        "audio": null,
+        "next": "1"
+      },
+      {
+        "id": "1",
+        "text": "Эмне ичесиз?",
+        "translation": {
+          "ru": "Что будете пить?",
+          "en": "What would you like to drink?",
+          "ky": "Эмне ичесиз?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Бир чыны чай бериңизчи.",
+        "accepted_answers": [
+          "Бир чыны чай бериңизчи."
+        ],
+        "answer_translation": {
+          "ru": "Дайте чашку чая, пожалуйста.",
+          "en": "A cup of tea, please.",
+          "ky": "Бир чыны чай сураңыз."
+        },
+        "word_bank": [
+          "Бир",
+          "чыны",
+          "чай",
+          "бериңизчи."
+        ],
+        "distractors": [
+          "сүрөт",
+          "кезек"
+        ],
+        "explanation": {
+          "ru": "«Чыны» обозначает чашку или пиалу.",
+          "en": "Чыны means a cup or tea bowl.",
+          "ky": "«Чыны» чай ичүүчү буюм."
+        },
+        "audio": null,
+        "next": null
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "plus-cafe-bill",
+    "location": "cafe",
+    "level": "A2",
+    "title": {
+      "ru": "Просим счёт",
+      "en": "Asking for the bill",
+      "ky": "Эсеп суроо"
+    },
+    "nodes": [
+      {
+        "id": "0",
+        "text": "Дагы бир нерсе керекпи?",
+        "translation": {
+          "ru": "Нужно что-нибудь ещё?",
+          "en": "Would you like anything else?",
+          "ky": "Дагы бир нерсе керекпи?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Эсепти алып келиңизчи.",
+        "accepted_answers": [
+          "Эсепти алып келиңизчи."
+        ],
+        "answer_translation": {
+          "ru": "Принесите счёт, пожалуйста.",
+          "en": "Could you bring the bill?",
+          "ky": "Кызматкерден эсепти сураңыз."
+        },
+        "word_bank": [
+          "Эсепти",
+          "алып",
+          "келиңизчи."
+        ],
+        "distractors": [
+          "түндүк",
+          "бурулуп",
+          "бутак"
+        ],
+        "explanation": {
+          "ru": "«Алып келиңизчи» означает «принесите, пожалуйста».",
+          "en": "Алып келиңизчи means “please bring”.",
+          "ky": "«Алып келиңизчи» дегенде бир нерсе алып келүүнү сурайбыз."
+        },
+        "audio": null,
+        "next": "1"
+      },
+      {
+        "id": "1",
+        "text": "Карта менен төлөйсүзбү?",
+        "translation": {
+          "ru": "Заплатите картой?",
+          "en": "Will you pay by card?",
+          "ky": "Карта менен төлөйсүзбү?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Ооба, карта менен төлөйм.",
+        "accepted_answers": [
+          "Ооба, карта менен төлөйм."
+        ],
+        "answer_translation": {
+          "ru": "Да, заплачу картой.",
+          "en": "Yes, I’ll pay by card.",
+          "ky": "Карта менен төлөрүңүздү айтыңыз."
+        },
+        "word_bank": [
+          "Ооба,",
+          "карта",
+          "менен",
+          "төлөйм."
+        ],
+        "distractors": [
+          "тешик",
+          "башталат",
+          "жаан"
+        ],
+        "explanation": {
+          "ru": "«Менен» указывает на способ оплаты.",
+          "en": "Менен gives the means of payment.",
+          "ky": "«Менен» төлөө жолун көрсөтөт."
+        },
+        "audio": null,
+        "next": null
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "plus-cafe-meal-change",
+    "location": "cafe",
+    "level": "B1",
+    "title": {
+      "ru": "Меняем заказ",
+      "en": "Changing an order",
+      "ky": "Буюртманы өзгөртүү"
+    },
+    "nodes": [
+      {
+        "id": "0",
+        "text": "Эмне үчүн буюртманы өзгөрткүңүз келет?",
+        "translation": {
+          "ru": "Почему вы хотите изменить заказ?",
+          "en": "Why would you like to change the order?",
+          "ky": "Эмне үчүн буюртманы өзгөрткүңүз келет?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Мен эт жебейм, ошондуктан салат алам.",
+        "accepted_answers": [
+          "Мен эт жебейм, ошондуктан салат алам."
+        ],
+        "answer_translation": {
+          "ru": "Я не ем мясо, поэтому возьму салат.",
+          "en": "I don’t eat meat, so I’ll have a salad.",
+          "ky": "Эт жебегениңизди айтып, салат сураңыз."
+        },
+        "word_bank": [
+          "Мен",
+          "эт",
+          "жебейм,",
+          "ошондуктан",
+          "салат",
+          "алам."
+        ],
+        "distractors": [
+          "сугардым",
+          "мөөнөт",
+          "көпүрө",
+          "түз"
+        ],
+        "explanation": {
+          "ru": "«Ошондуктан» связывает причину со следствием.",
+          "en": "Ошондуктан connects the reason and result.",
+          "ky": "«Ошондуктан» себеп менен натыйжаны байланыштырат."
+        },
+        "audio": null,
+        "next": "1"
+      },
+      {
+        "id": "1",
+        "text": "Салатка жаңгак кошобузбу?",
+        "translation": {
+          "ru": "Добавить орехи в салат?",
+          "en": "Shall we add nuts to the salad?",
+          "ky": "Салатка жаңгак кошобузбу?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Мүмкүн болсо, жаңгак кошпоңузчу.",
+        "accepted_answers": [
+          "Мүмкүн болсо, жаңгак кошпоңузчу."
+        ],
+        "answer_translation": {
+          "ru": "Если можно, не добавляйте орехи.",
+          "en": "Please leave the nuts out, if possible.",
+          "ky": "Жаңгак кошпоону сылык сураңыз."
+        },
+        "word_bank": [
+          "Мүмкүн",
+          "болсо,",
+          "жаңгак",
+          "кошпоңузчу."
+        ],
+        "distractors": [
+          "белги",
+          "тастык",
+          "кошом",
+          "паркта"
+        ],
+        "explanation": {
+          "ru": "«Кошпоңузчу» выражает вежливую просьбу не добавлять.",
+          "en": "Кошпоңузчу is a polite request not to add something.",
+          "ky": "«Кошпоңузчу» сылык түрдө тыюу салууну билдирет."
+        },
+        "audio": null,
+        "next": null
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "plus-library-card",
+    "location": "library",
+    "level": "A1",
+    "title": {
+      "ru": "Просим словарь",
+      "en": "Asking for a dictionary",
+      "ky": "Сөздүк суроо"
+    },
+    "nodes": [
+      {
+        "id": "0",
+        "text": "Кайсы китепти издеп жатасыз?",
+        "translation": {
+          "ru": "Какую книгу вы ищете?",
+          "en": "Which book are you looking for?",
+          "ky": "Кайсы китепти издеп жатасыз?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Мага сөздүк керек.",
+        "accepted_answers": [
+          "Мага сөздүк керек."
+        ],
+        "answer_translation": {
+          "ru": "Мне нужен словарь.",
+          "en": "I need a dictionary.",
+          "ky": "Сөздүк керек экенин айтыңыз."
+        },
+        "word_bank": [
+          "Мага",
+          "сөздүк",
+          "керек."
+        ],
+        "distractors": [
+          "бадыраң",
+          "оймо"
+        ],
+        "explanation": {
+          "ru": "«Сөздүк» — словарь.",
+          "en": "Сөздүк means “dictionary”.",
+          "ky": "Сөздүн маанисин сөздүктөн карайбыз."
+        },
+        "audio": null,
+        "next": "1"
+      },
+      {
+        "id": "1",
+        "text": "Сөздүк тигил текчеде.",
+        "translation": {
+          "ru": "Словарь на той полке.",
+          "en": "The dictionary is on that shelf.",
+          "ky": "Сөздүк тигил текчеде."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Чоң рахмат!",
+        "accepted_answers": [
+          "Чоң рахмат!"
+        ],
+        "answer_translation": {
+          "ru": "Большое спасибо!",
+          "en": "Thank you very much!",
+          "ky": "Китепканачыга ыраазычылык айтыңыз."
+        },
+        "word_bank": [
+          "Чоң",
+          "рахмат!"
+        ],
+        "distractors": [
+          "көк",
+          "билет"
+        ],
+        "explanation": {
+          "ru": "«Чоң рахмат» усиливает благодарность.",
+          "en": "Чоң рахмат emphasises gratitude.",
+          "ky": "«Чоң рахмат» күчөтүлгөн ыраазычылык."
+        },
+        "audio": null,
+        "next": null
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "plus-library-deadline",
+    "location": "library",
+    "level": "A2",
+    "title": {
+      "ru": "Срок возврата книги",
+      "en": "Returning a book",
+      "ky": "Китепти кайтаруу мөөнөтү"
+    },
+    "nodes": [
+      {
+        "id": "0",
+        "text": "Китепти алдыңыз. Дагы сурооңуз барбы?",
+        "translation": {
+          "ru": "Вы взяли книгу. Есть ещё вопросы?",
+          "en": "You have the book. Any questions?",
+          "ky": "Китепти алдыңыз. Дагы сурооңуз барбы?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Китепти качан кайтарам?",
+        "accepted_answers": [
+          "Китепти качан кайтарам?"
+        ],
+        "answer_translation": {
+          "ru": "Когда мне вернуть книгу?",
+          "en": "When should I return the book?",
+          "ky": "Китепти качан кайтаруу керектигин сураңыз."
+        },
+        "word_bank": [
+          "Китепти",
+          "качан",
+          "кайтарам?"
+        ],
+        "distractors": [
+          "кабатта",
+          "кубат",
+          "ашкана"
+        ],
+        "explanation": {
+          "ru": "«Кайтарам» — форма от «кайтаруу», вернуть.",
+          "en": "Кайтарам is from кайтаруу, “to return something”.",
+          "ky": "«Кайтарам» «кайтаруу» деген этиштен жасалган."
+        },
+        "audio": null,
+        "next": "1"
+      },
+      {
+        "id": "1",
+        "text": "Дүйшөмбү күнү кайтарыңыз.",
+        "translation": {
+          "ru": "Верните в понедельник.",
+          "en": "Bring it back on Monday.",
+          "ky": "Дүйшөмбү күнү кайтарыңыз."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Мөөнөтүн узартсам болобу?",
+        "accepted_answers": [
+          "Мөөнөтүн узартсам болобу?"
+        ],
+        "answer_translation": {
+          "ru": "Можно продлить срок?",
+          "en": "Can I extend the loan?",
+          "ky": "Китепти көбүрөөк убакытка калтырууга уруксат сураңыз."
+        },
+        "word_bank": [
+          "Мөөнөтүн",
+          "узартсам",
+          "болобу?"
+        ],
+        "distractors": [
+          "жолдон",
+          "базарга",
+          "өскөн"
+        ],
+        "explanation": {
+          "ru": "«Мөөнөтүн узартуу» означает продлить срок выданной книги.",
+          "en": "Мөөнөтүн узартуу means to extend the loan period.",
+          "ky": "«Мөөнөтүн узартуу» китепти колдонуу убактысын узартуу болот."
+        },
+        "audio": null,
+        "next": null
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "plus-library-opinion",
+    "location": "library",
+    "level": "B1",
+    "title": {
+      "ru": "Советуем книгу",
+      "en": "Recommending a book",
+      "ky": "Китеп сунуштоо"
+    },
+    "nodes": [
+      {
+        "id": "0",
+        "text": "Кайсы китепти сунуштайсыз?",
+        "translation": {
+          "ru": "Какую книгу порекомендуете?",
+          "en": "Which book would you recommend?",
+          "ky": "Кайсы китепти сунуштайсыз?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Мен бул аңгемени сунуштайм.",
+        "accepted_answers": [
+          "Мен бул аңгемени сунуштайм."
+        ],
+        "answer_translation": {
+          "ru": "Я рекомендую этот рассказ.",
+          "en": "I recommend this short story.",
+          "ky": "Окуган кыска чыгармаңызды сунуштаңыз."
+        },
+        "word_bank": [
+          "Мен",
+          "бул",
+          "аңгемени",
+          "сунуштайм."
+        ],
+        "distractors": [
+          "жаанга",
+          "алыскы",
+          "көлөкө",
+          "өлчөм"
+        ],
+        "explanation": {
+          "ru": "«Сунуштайм» помогает дать рекомендацию.",
+          "en": "Сунуштайм gives a recommendation.",
+          "ky": "«Сунуштайм» деп бир нерсени окууга кеңеш беребиз."
+        },
+        "audio": null,
+        "next": "1"
+      },
+      {
+        "id": "1",
+        "text": "Эмне үчүн?",
+        "translation": {
+          "ru": "Почему?",
+          "en": "Why?",
+          "ky": "Эмне үчүн?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Анткени каармандын чечими күтүүсүз болду.",
+        "accepted_answers": [
+          "Анткени каармандын чечими күтүүсүз болду."
+        ],
+        "answer_translation": {
+          "ru": "Потому что решение героя было неожиданным.",
+          "en": "Because the character’s decision was unexpected.",
+          "ky": "Каармандын чечими күтүлбөгөнүн себеп катары айтыңыз."
+        },
+        "word_bank": [
+          "Анткени",
+          "каармандын",
+          "чечими",
+          "күтүүсүз",
+          "болду."
+        ],
+        "distractors": [
+          "кесип",
+          "уйку",
+          "жумуртка",
+          "таенем"
+        ],
+        "explanation": {
+          "ru": "Речь о решении персонажа, поэтому «каармандын чечими».",
+          "en": "Каармандын чечими means “the character’s decision”.",
+          "ky": "«Каармандын чечими» анын кабыл алган чечимин билдирет."
+        },
+        "audio": null,
+        "next": null
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "plus-bus-directions",
+    "location": "bus",
+    "level": "A1",
+    "title": {
+      "ru": "Как добраться до парка",
+      "en": "Finding the park",
+      "ky": "Паркка кантип барабыз"
+    },
+    "nodes": [
+      {
+        "id": "0",
+        "text": "Сизге жардам керекпи?",
+        "translation": {
+          "ru": "Вам помочь?",
+          "en": "Can I help?",
+          "ky": "Сизге жардам керекпи?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Парк кайда?",
+        "accepted_answers": [
+          "Парк кайда?"
+        ],
+        "answer_translation": {
+          "ru": "Где парк?",
+          "en": "Where is the park?",
+          "ky": "Парктын кайда экенин сураңыз."
+        },
+        "word_bank": [
+          "Парк",
+          "кайда?"
+        ],
+        "distractors": [
+          "канча",
+          "түн"
+        ],
+        "explanation": {
+          "ru": "«Кайда?» спрашивает, где находится место.",
+          "en": "Кайда? asks where a place is.",
+          "ky": "«Кайда?» деген суроо жерди тактайт."
+        },
+        "audio": null,
+        "next": "1"
+      },
+      {
+        "id": "1",
+        "text": "Парк жакын. Бул көчө менен түз барыңыз.",
+        "translation": {
+          "ru": "Парк рядом. Идите прямо по этой улице.",
+          "en": "The park is close. Go straight down this street.",
+          "ky": "Парк жакын. Бул көчө менен түз барыңыз."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Чоң рахмат!",
+        "accepted_answers": [
+          "Чоң рахмат!"
+        ],
+        "answer_translation": {
+          "ru": "Большое спасибо!",
+          "en": "Thank you very much!",
+          "ky": "Жардам үчүн ыраазычылык айтыңыз."
+        },
+        "word_bank": [
+          "Чоң",
+          "рахмат!"
+        ],
+        "distractors": [
+          "оң",
+          "кагаз"
+        ],
+        "explanation": {
+          "ru": "«Чоң рахмат» подходит после полученной помощи.",
+          "en": "Чоң рахмат works after receiving help.",
+          "ky": "Жардам берген кишиге «чоң рахмат» десеңиз болот."
+        },
+        "audio": null,
+        "next": null
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "plus-bus-stop",
+    "location": "bus",
+    "level": "A2",
+    "title": {
+      "ru": "Выйти на нужной остановке",
+      "en": "Getting off at the right stop",
+      "ky": "Керектүү аялдамадан түшүү"
+    },
+    "nodes": [
+      {
+        "id": "0",
+        "text": "Сиз кайда түшөсүз?",
+        "translation": {
+          "ru": "Где вы выходите?",
+          "en": "Where are you getting off?",
+          "ky": "Сиз кайда түшөсүз?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Кийинки аялдамадан түшөм.",
+        "accepted_answers": [
+          "Кийинки аялдамадан түшөм."
+        ],
+        "answer_translation": {
+          "ru": "Я выйду на следующей остановке.",
+          "en": "I’ll get off at the next stop.",
+          "ky": "Кийинки аялдамадан түшөрүңүздү айтыңыз."
+        },
+        "word_bank": [
+          "Кийинки",
+          "аялдамадан",
+          "түшөм."
+        ],
+        "distractors": [
+          "күлүп",
+          "майрам",
+          "күтүлөт"
+        ],
+        "explanation": {
+          "ru": "Окончание «-дан» здесь указывает на место выхода.",
+          "en": "The ending -дан marks the stop you’re getting off at.",
+          "ky": "«Аялдамадан» чыгуу жерин билдирет."
+        },
+        "audio": null,
+        "next": "1"
+      },
+      {
+        "id": "1",
+        "text": "Макул. Аялдама жакындап калды.",
+        "translation": {
+          "ru": "Хорошо. Мы подъезжаем к остановке.",
+          "en": "All right. We’re approaching the stop.",
+          "ky": "Макул. Аялдама жакындап калды."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Мага айтып коюңузчу.",
+        "accepted_answers": [
+          "Мага айтып коюңузчу."
+        ],
+        "answer_translation": {
+          "ru": "Скажите мне, пожалуйста.",
+          "en": "Please let me know.",
+          "ky": "Аялдамага жеткенде эскертүүсүн өтүнүңүз."
+        },
+        "word_bank": [
+          "Мага",
+          "айтып",
+          "коюңузчу."
+        ],
+        "distractors": [
+          "басып",
+          "айырма",
+          "эртең"
+        ],
+        "explanation": {
+          "ru": "«Айтып коюңузчу» вежливо просит сообщить.",
+          "en": "Айтып коюңузчу politely asks to be told.",
+          "ky": "«Айтып коюңузчу» — сылык өтүнүч."
+        },
+        "audio": null,
+        "next": null
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "plus-bus-detour",
+    "location": "bus",
+    "level": "B1",
+    "title": {
+      "ru": "Маршрут изменился",
+      "en": "The route has changed",
+      "ky": "Каттам өзгөрдү"
+    },
+    "nodes": [
+      {
+        "id": "0",
+        "text": "Бул жол жабык экен.",
+        "translation": {
+          "ru": "Оказывается, эта дорога закрыта.",
+          "en": "It turns out this road is closed.",
+          "ky": "Бул жол жабык экен."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Башка каттам менен барсак болобу?",
+        "accepted_answers": [
+          "Башка каттам менен барсак болобу?"
+        ],
+        "answer_translation": {
+          "ru": "Можем поехать другим маршрутом?",
+          "en": "Can we take a different route?",
+          "ky": "Башка каттам бар же жок экенин сураңыз."
+        },
+        "word_bank": [
+          "Башка",
+          "каттам",
+          "менен",
+          "барсак",
+          "болобу?"
+        ],
+        "distractors": [
+          "кечээ",
+          "жалгыз",
+          "кол өнөр",
+          "таяк"
+        ],
+        "explanation": {
+          "ru": "«Барсак болобу?» спрашивает о возможности.",
+          "en": "Барсак болобу? asks whether it’s possible to go.",
+          "ky": "«Барсак болобу?» мүмкүнчүлүктү тактайт."
+        },
+        "audio": null,
+        "next": "1"
+      },
+      {
+        "id": "1",
+        "text": "Ооба, онунчу автобус менен барса болот.",
+        "translation": {
+          "ru": "Да, можно ехать десятым автобусом.",
+          "en": "Yes, you can take the number ten bus.",
+          "ky": "Ооба, онунчу автобус менен барса болот."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Анда онунчу автобуска түшөлү.",
+        "accepted_answers": [
+          "Анда онунчу автобуска түшөлү."
+        ],
+        "answer_translation": {
+          "ru": "Тогда давайте сядем на десятый автобус.",
+          "en": "Then let’s take the number ten bus.",
+          "ky": "Онунчу автобуска түшүүнү сунуштаңыз."
+        },
+        "word_bank": [
+          "Анда",
+          "онунчу",
+          "автобуска",
+          "түшөлү."
+        ],
+        "distractors": [
+          "токочу",
+          "тандаган",
+          "койгон",
+          "даярдык"
+        ],
+        "explanation": {
+          "ru": "Окончание «-өлү» превращает фразу в совместное предложение.",
+          "en": "The ending -өлү makes it a suggestion to act together.",
+          "ky": "«Түшөлү» бирге аракет кылууну сунуштайт."
+        },
+        "audio": null,
+        "next": null
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "plus-park-weather",
+    "location": "park",
+    "level": "A1",
+    "title": {
+      "ru": "Погода в парке",
+      "en": "Weather in the park",
+      "ky": "Парктагы аба ырайы"
+    },
+    "nodes": [
+      {
+        "id": "0",
+        "text": "Бүгүн аба ырайы кандай?",
+        "translation": {
+          "ru": "Какая сегодня погода?",
+          "en": "What’s the weather like today?",
+          "ky": "Бүгүн аба ырайы кандай?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Бүгүн күн ачык.",
+        "accepted_answers": [
+          "Бүгүн күн ачык."
+        ],
+        "answer_translation": {
+          "ru": "Сегодня солнечно.",
+          "en": "It’s sunny today.",
+          "ky": "Бүгүн асман ачык экенин айтыңыз."
+        },
+        "word_bank": [
+          "Бүгүн",
+          "күн",
+          "ачык."
+        ],
+        "distractors": [
+          "китеп",
+          "канча"
+        ],
+        "explanation": {
+          "ru": "«Күн ачык» описывает ясную погоду.",
+          "en": "Күн ачык describes clear weather.",
+          "ky": "«Күн ачык» деп ачык аба ырайын айтабыз."
+        },
+        "audio": null,
+        "next": "1"
+      },
+      {
+        "id": "1",
+        "text": "Сейилдегени барабызбы?",
+        "translation": {
+          "ru": "Пойдём гулять?",
+          "en": "Shall we go for a walk?",
+          "ky": "Сейилдегени барабызбы?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Ооба, паркка баралы.",
+        "accepted_answers": [
+          "Ооба, паркка баралы."
+        ],
+        "answer_translation": {
+          "ru": "Да, давай пойдём в парк.",
+          "en": "Yes, let’s go to the park.",
+          "ky": "Паркка барууну сунуштаңыз."
+        },
+        "word_bank": [
+          "Ооба,",
+          "паркка",
+          "баралы."
+        ],
+        "distractors": [
+          "бөлмө",
+          "арзан"
+        ],
+        "explanation": {
+          "ru": "«Баралы» — предложение пойти вместе.",
+          "en": "Баралы is an invitation to go together.",
+          "ky": "«Баралы» бирге барууну сунуштайт."
+        },
+        "audio": null,
+        "next": null
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "plus-park-cleanup",
+    "location": "park",
+    "level": "B1",
+    "title": {
+      "ru": "Убираем парк",
+      "en": "Cleaning up the park",
+      "ky": "Паркты тазалоо"
+    },
+    "nodes": [
+      {
+        "id": "0",
+        "text": "Кагаз менен желимди эмне кылабыз?",
+        "translation": {
+          "ru": "Что сделаем с бумагой и пластиком?",
+          "en": "What will we do with the paper and plastic?",
+          "ky": "Кагаз менен желимди эмне кылабыз?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Аларды бөлүп чогулталы.",
+        "accepted_answers": [
+          "Аларды бөлүп чогулталы."
+        ],
+        "answer_translation": {
+          "ru": "Давайте соберём их раздельно.",
+          "en": "Let’s collect them separately.",
+          "ky": "Кагаз менен желимди өз-өзүнчө чогултууну сунуштаңыз."
+        },
+        "word_bank": [
+          "Аларды",
+          "бөлүп",
+          "чогулталы."
+        ],
+        "distractors": [
+          "таңда",
+          "китепке",
+          "төлөм",
+          "эритти"
+        ],
+        "explanation": {
+          "ru": "«Бөлүп чогулталы» предлагает раздельный сбор.",
+          "en": "Бөлүп чогулталы suggests collecting them separately.",
+          "ky": "«Бөлүп чогулталы» деген сунуш ар бирин өзүнчө чогултууну билдирет."
+        },
+        "audio": null,
+        "next": "1"
+      },
+      {
+        "id": "1",
+        "text": "Эмне үчүн челектерди кире беришке коёбуз?",
+        "translation": {
+          "ru": "Почему поставим контейнеры у входа?",
+          "en": "Why put the bins at the entrance?",
+          "ky": "Эмне үчүн челектерди кире беришке коёбуз?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Анткени аларды көрүү оңой болот.",
+        "accepted_answers": [
+          "Анткени аларды көрүү оңой болот."
+        ],
+        "answer_translation": {
+          "ru": "Потому что их будет легко увидеть.",
+          "en": "Because they’ll be easy to see.",
+          "ky": "Челектер дароо көрүнөрүн себеп катары айтыңыз."
+        },
+        "word_bank": [
+          "Анткени",
+          "аларды",
+          "көрүү",
+          "оңой",
+          "болот."
+        ],
+        "distractors": [
+          "жылуу",
+          "тар",
+          "каршы",
+          "кечиккен"
+        ],
+        "explanation": {
+          "ru": "«Анткени» вводит объяснение причины.",
+          "en": "Анткени introduces the reason.",
+          "ky": "«Анткени» себепти түшүндүрөт."
+        },
+        "audio": null,
+        "next": null
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "plus-clinic-arrival",
+    "location": "clinic",
+    "level": "A2",
+    "title": {
+      "ru": "Объясняем самочувствие",
+      "en": "Describing how you feel",
+      "ky": "Абалыңызды айтып берүү"
+    },
+    "nodes": [
+      {
+        "id": "0",
+        "text": "Эмне болуп жатат?",
+        "translation": {
+          "ru": "Что случилось?",
+          "en": "What’s the matter?",
+          "ky": "Эмне болуп жатат?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Бүгүн башым айланып жатат.",
+        "accepted_answers": [
+          "Бүгүн башым айланып жатат."
+        ],
+        "answer_translation": {
+          "ru": "Сегодня у меня кружится голова.",
+          "en": "I feel dizzy today.",
+          "ky": "Дарыгерге башыңыз айланып жатканын айтыңыз."
+        },
+        "word_bank": [
+          "Бүгүн",
+          "башым",
+          "айланып",
+          "жатат."
+        ],
+        "distractors": [
+          "жолдон",
+          "кызыктуу",
+          "айлык"
+        ],
+        "explanation": {
+          "ru": "«Башым» означает «моя голова».",
+          "en": "Башым means “my head”.",
+          "ky": "«Башым» деген сөздү өзүңүз тууралуу айтканда колдоносуз."
+        },
+        "audio": null,
+        "next": "1"
+      },
+      {
+        "id": "1",
+        "text": "Жөтөл барбы?",
+        "translation": {
+          "ru": "Есть кашель?",
+          "en": "Do you have a cough?",
+          "ky": "Жөтөл барбы?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Жок, жөтөлүм жок.",
+        "accepted_answers": [
+          "Жок, жөтөлүм жок."
+        ],
+        "answer_translation": {
+          "ru": "Нет, кашля нет.",
+          "en": "No, I don’t have a cough.",
+          "ky": "Жөтөлүңүз жок экенин айтыңыз."
+        },
+        "word_bank": [
+          "Жок,",
+          "жөтөлүм",
+          "жок."
+        ],
+        "distractors": [
+          "эртеңки",
+          "көчөт",
+          "кагаз"
+        ],
+        "explanation": {
+          "ru": "Первое «жок» отвечает «нет», второе указывает на отсутствие симптома.",
+          "en": "The first жок means “no”, the second marks absence.",
+          "ky": "Биринчи «жок» — жооп, экинчиси жөтөлдүн жоктугун билдирет."
+        },
+        "audio": null,
+        "next": null
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "plus-hotel-reservation",
+    "location": "hotel",
+    "level": "A2",
+    "title": {
+      "ru": "Бронируем номер",
+      "en": "Reserving a room",
+      "ky": "Бөлмөнү алдын ала алуу"
+    },
+    "nodes": [
+      {
+        "id": "0",
+        "text": "Канча кишилик бөлмө керек?",
+        "translation": {
+          "ru": "На сколько человек нужен номер?",
+          "en": "How many people is the room for?",
+          "ky": "Канча кишилик бөлмө керек?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Эки кишилик бөлмө керек.",
+        "accepted_answers": [
+          "Эки кишилик бөлмө керек."
+        ],
+        "answer_translation": {
+          "ru": "Нужен двухместный номер.",
+          "en": "We need a room for two.",
+          "ky": "Эки кишиге бөлмө сураңыз."
+        },
+        "word_bank": [
+          "Эки",
+          "кишилик",
+          "бөлмө",
+          "керек."
+        ],
+        "distractors": [
+          "белги",
+          "кызыл",
+          "чөнтөк"
+        ],
+        "explanation": {
+          "ru": "«Эки кишилик» означает «на двоих».",
+          "en": "Эки кишилик means “for two people”.",
+          "ky": "«Эки кишилик» эки адамга ылайык дегенди билдирет."
+        },
+        "audio": null,
+        "next": "1"
+      },
+      {
+        "id": "1",
+        "text": "Канча күнгө каласыздар?",
+        "translation": {
+          "ru": "На сколько дней вы останетесь?",
+          "en": "How many days are you staying?",
+          "ky": "Канча күнгө каласыздар?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Үч күнгө калабыз.",
+        "accepted_answers": [
+          "Үч күнгө калабыз."
+        ],
+        "answer_translation": {
+          "ru": "Мы останемся на три дня.",
+          "en": "We’ll stay for three days.",
+          "ky": "Канча күнгө каларыңарды айткыла."
+        },
+        "word_bank": [
+          "Үч",
+          "күнгө",
+          "калабыз."
+        ],
+        "distractors": [
+          "таңда",
+          "быйыл",
+          "мурдагы"
+        ],
+        "explanation": {
+          "ru": "В этом ответе «-гө» обозначает срок пребывания.",
+          "en": "The ending -гө marks the length of the stay here.",
+          "ky": "«Күнгө» деген сөз канча күн каларын көрсөтөт."
+        },
+        "audio": null,
+        "next": null
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "plus-hotel-quiet",
+    "location": "hotel",
+    "level": "B1",
+    "title": {
+      "ru": "Попросить более тихий номер",
+      "en": "Asking for a quieter room",
+      "ky": "Тынчыраак бөлмө суроо"
+    },
+    "nodes": [
+      {
+        "id": "0",
+        "text": "Бөлмө сизге жактыбы?",
+        "translation": {
+          "ru": "Вам понравился номер?",
+          "en": "Do you like the room?",
+          "ky": "Бөлмө сизге жактыбы?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Бөлмө жакшы, бирок көчө ызы-чуу экен.",
+        "accepted_answers": [
+          "Бөлмө жакшы, бирок көчө ызы-чуу экен."
+        ],
+        "answer_translation": {
+          "ru": "Номер хороший, но на улице шумно.",
+          "en": "The room is nice, but the street is noisy.",
+          "ky": "Көчө ызы-чуу экенин сылык айтыңыз."
+        },
+        "word_bank": [
+          "Бөлмө",
+          "жакшы,",
+          "бирок",
+          "көчө",
+          "ызы-чуу",
+          "экен."
+        ],
+        "distractors": [
+          "аталыш",
+          "сабак",
+          "алдыга",
+          "тандаса"
+        ],
+        "explanation": {
+          "ru": "«Бирок» соединяет два контрастирующих наблюдения.",
+          "en": "Бирок connects two contrasting observations.",
+          "ky": "«Бирок» эки башка байкоону байланыштырат."
+        },
+        "audio": null,
+        "next": "1"
+      },
+      {
+        "id": "1",
+        "text": "Башка бөлмөнү көрөсүзбү?",
+        "translation": {
+          "ru": "Посмотрите другой номер?",
+          "en": "Would you like to see another room?",
+          "ky": "Башка бөлмөнү көрөсүзбү?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Мүмкүн болсо, тынчыраак бөлмө көрсөтүңүзчү.",
+        "accepted_answers": [
+          "Мүмкүн болсо, тынчыраак бөлмө көрсөтүңүзчү."
+        ],
+        "answer_translation": {
+          "ru": "Если возможно, покажите более тихий номер.",
+          "en": "Could you show me a quieter room if possible?",
+          "ky": "Тынчыраак бөлмө көрсөтүүнү сураңыз."
+        },
+        "word_bank": [
+          "Мүмкүн",
+          "болсо,",
+          "тынчыраак",
+          "бөлмө",
+          "көрсөтүңүзчү."
+        ],
+        "distractors": [
+          "шире",
+          "чындык",
+          "кезек",
+          "таба"
+        ],
+        "explanation": {
+          "ru": "«Тынчыраак» — сравнительная форма слова «тынч».",
+          "en": "Тынчыраак is the comparative form of тынч.",
+          "ky": "«Тынчыраак» бир бөлмөнүн экинчисине караганда тынч экенин билдирет."
+        },
+        "audio": null,
+        "next": null
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "plus-bank-receipt",
+    "location": "bank",
+    "level": "A2",
+    "title": {
+      "ru": "Получаем квитанцию",
+      "en": "Asking for a receipt",
+      "ky": "Дүмүрчөк алуу"
+    },
+    "nodes": [
+      {
+        "id": "0",
+        "text": "Төлөм жасалды.",
+        "translation": {
+          "ru": "Платёж выполнен.",
+          "en": "The payment went through.",
+          "ky": "Төлөм жасалды."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Дүмүрчөктү бериңизчи.",
+        "accepted_answers": [
+          "Дүмүрчөктү бериңизчи."
+        ],
+        "answer_translation": {
+          "ru": "Дайте квитанцию, пожалуйста.",
+          "en": "May I have the receipt, please?",
+          "ky": "Төлөмдүн дүмүрчөгүн сураңыз."
+        },
+        "word_bank": [
+          "Дүмүрчөктү",
+          "бериңизчи."
+        ],
+        "distractors": [
+          "өрүк",
+          "алдыңкы",
+          "сабак"
+        ],
+        "explanation": {
+          "ru": "Окончание «-тү» указывает на конкретную квитанцию.",
+          "en": "The ending -тү marks the specific receipt.",
+          "ky": "«Дүмүрчөктү» деп белгилүү дүмүрчөктү сурайбыз."
+        },
+        "audio": null,
+        "next": "1"
+      },
+      {
+        "id": "1",
+        "text": "Сумманы карап коюңуз.",
+        "translation": {
+          "ru": "Проверьте сумму.",
+          "en": "Please check the amount.",
+          "ky": "Сумманы карап коюңуз."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Сумма туура, рахмат.",
+        "accepted_answers": [
+          "Сумма туура, рахмат."
+        ],
+        "answer_translation": {
+          "ru": "Сумма верная, спасибо.",
+          "en": "The amount is correct, thank you.",
+          "ky": "Сумманын туура экенин айтыңыз."
+        },
+        "word_bank": [
+          "Сумма",
+          "туура,",
+          "рахмат."
+        ],
+        "distractors": [
+          "кечээки",
+          "каттам",
+          "душ"
+        ],
+        "explanation": {
+          "ru": "«Туура» здесь означает «верная».",
+          "en": "Туура here means “correct”.",
+          "ky": "«Туура» сумманын дал келгенин билдирет."
+        },
+        "audio": null,
+        "next": null
+      }
+    ],
+    "review_status": "draft"
+  },
+  {
+    "id": "plus-bank-fee",
+    "location": "bank",
+    "level": "B1",
+    "title": {
+      "ru": "Уточняем сбор за перевод",
+      "en": "Checking a transfer fee",
+      "ky": "Которуунун комиссиясын тактоо"
+    },
+    "nodes": [
+      {
+        "id": "0",
+        "text": "Канча акча которосуз?",
+        "translation": {
+          "ru": "Сколько денег вы переводите?",
+          "en": "How much are you transferring?",
+          "ky": "Канча акча которосуз?"
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Адегенде комиссияны билгим келет.",
+        "accepted_answers": [
+          "Адегенде комиссияны билгим келет."
+        ],
+        "answer_translation": {
+          "ru": "Сначала я хочу узнать комиссию.",
+          "en": "I’d like to check the fee first.",
+          "ky": "Алгач комиссиянын өлчөмүн билгиңиз келерин айтыңыз."
+        },
+        "word_bank": [
+          "Адегенде",
+          "комиссияны",
+          "билгим",
+          "келет."
+        ],
+        "distractors": [
+          "жаңы",
+          "өсөт",
+          "көчөт",
+          "алма"
+        ],
+        "explanation": {
+          "ru": "«Адегенде» значит «сначала».",
+          "en": "Адегенде means “first”.",
+          "ky": "«Адегенде» биринчи аткарыла турган ишти көрсөтөт."
+        },
+        "audio": null,
+        "next": "1"
+      },
+      {
+        "id": "1",
+        "text": "Комиссия элүү сом болот.",
+        "translation": {
+          "ru": "Комиссия составит пятьдесят сомов.",
+          "en": "The fee is fifty som.",
+          "ky": "Комиссия элүү сом болот."
+        },
+        "input_mode": "word_bank",
+        "expected_answer": "Комиссия жалпы суммага кошулабы?",
+        "accepted_answers": [
+          "Комиссия жалпы суммага кошулабы?"
+        ],
+        "answer_translation": {
+          "ru": "Комиссия прибавляется к общей сумме?",
+          "en": "Is the fee added to the total?",
+          "ky": "Комиссия жалпы суммага кошуларын тактаңыз."
+        },
+        "word_bank": [
+          "Комиссия",
+          "жалпы",
+          "суммага",
+          "кошулабы?"
+        ],
+        "distractors": [
+          "бөлмөдө",
+          "баскыч",
+          "караңгы",
+          "журнал"
+        ],
+        "explanation": {
+          "ru": "«Суммага» указывает, к чему прибавляется комиссия.",
+          "en": "Суммага shows what the fee is added to.",
+          "ky": "«Суммага» комиссия эмнеге кошуларын көрсөтөт."
+        },
+        "audio": null,
+        "next": null
+      }
+    ],
+    "review_status": "draft"
+  }
+]

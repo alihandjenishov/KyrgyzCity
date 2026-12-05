@@ -1,0 +1,806 @@
+﻿kind,id,level,kyrgyz_text,example_ky,ru,en,suggested_filename,status
+word,greetings-1,A1,Саламатсызбы!,"Саламатсызбы, эже!",Здравствуйте!,Hello!,word-greetings-1.mp3,pending
+word,greetings-2,A1,Салам!,"Салам, досум!",Привет!,Hi!,word-greetings-2.mp3,pending
+word,greetings-3,A1,Кутман таң!,"Кутман таң, апа!",Доброе утро!,Good morning!,word-greetings-3.mp3,pending
+word,greetings-4,A1,Кутман кеч!,"Кутман кеч, ата!",Добрый вечер!,Good evening!,word-greetings-4.mp3,pending
+word,greetings-5,A1,Рахмат,Чоң рахмат!,Спасибо,Thank you,word-greetings-5.mp3,pending
+word,greetings-6,A1,Сураныч,"Сураныч, жардам бериңиз.",Пожалуйста (при просьбе),Please,word-greetings-6.mp3,pending
+word,greetings-7,A1,Кечиресиз,"Кечиресиз, бул кайсы көчө?",Извините,Excuse me,word-greetings-7.mp3,pending
+word,greetings-8,A1,Кош болуңуз!,"Кош болуңуз, эже!",До свидания!,Goodbye!,word-greetings-8.mp3,pending
+word,greetings-9,A1,Кандайсыз?,Саламатсызбы! Кандайсыз?,Как вы?,How are you?,word-greetings-9.mp3,pending
+word,greetings-10,A1,Жакшы,Мен жакшымын.,Хорошо,Good / well,word-greetings-10.mp3,pending
+word,introduction-1,A1,Атыңыз ким?,Саламатсызбы! Атыңыз ким?,Как вас зовут?,What is your name?,word-introduction-1.mp3,pending
+word,introduction-2,A1,Менин атым…,Менин атым Айдана.,Меня зовут…,My name is…,word-introduction-2.mp3,pending
+word,introduction-3,A1,Мен,Мен окуучумун.,Я,I,word-introduction-3.mp3,pending
+word,introduction-4,A1,Сиз,Сиз мугалимсизби?,Вы,You (polite),word-introduction-4.mp3,pending
+word,introduction-5,A1,Дос,Бул менин досум.,Друг,Friend,word-introduction-5.mp3,pending
+word,introduction-6,A1,Таанышканыма кубанычтамын,Таанышканыма кубанычтамын!,Рад знакомству,Nice to meet you,word-introduction-6.mp3,pending
+word,introduction-7,A1,Кайдансыз?,Сиз кайдансыз?,Откуда вы?,Where are you from?,word-introduction-7.mp3,pending
+word,introduction-8,A1,Кыргызстан,Мен Кыргызстанданмын.,Кыргызстан,Kyrgyzstan,word-introduction-8.mp3,pending
+word,numbers-1,A1,Бир,Бир нан бериңизчи.,Один,One,word-numbers-1.mp3,pending
+word,numbers-2,A1,Эки,Эки алма бериңизчи.,Два,Two,word-numbers-2.mp3,pending
+word,numbers-3,A1,Үч,Үч китеп бар.,Три,Three,word-numbers-3.mp3,pending
+word,numbers-4,A1,Төрт,Төрт отургуч бар.,Четыре,Four,word-numbers-4.mp3,pending
+word,numbers-5,A1,Беш,Беш сом.,Пять,Five,word-numbers-5.mp3,pending
+word,numbers-6,A1,Алты,Алты бала келди.,Шесть,Six,word-numbers-6.mp3,pending
+word,numbers-7,A1,Жети,Бир жумада жети күн бар.,Семь,Seven,word-numbers-7.mp3,pending
+word,numbers-8,A1,Сегиз,Сегиз дептер бар.,Восемь,Eight,word-numbers-8.mp3,pending
+word,numbers-9,A1,Тогуз,Тогуз окуучу келди.,Девять,Nine,word-numbers-9.mp3,pending
+word,numbers-10,A1,Он,Он сом.,Десять,Ten,word-numbers-10.mp3,pending
+word,numbers-11,A1,Жыйырма,Жыйырма сом.,Двадцать,Twenty,word-numbers-11.mp3,pending
+word,numbers-12,A1,Жүз,Жүз сом.,Сто,One hundred,word-numbers-12.mp3,pending
+word,colors-1,A1,Кызыл,Кызыл алма.,Красный,Red,word-colors-1.mp3,pending
+word,colors-2,A1,Көк,Көк көйнөк.,Синий,Blue,word-colors-2.mp3,pending
+word,colors-3,A1,Жашыл,Жашыл дарак.,Зелёный,Green,word-colors-3.mp3,pending
+word,colors-4,A1,Сары,Сары гүл.,Жёлтый,Yellow,word-colors-4.mp3,pending
+word,colors-5,A1,Ак,Ак кагаз.,Белый,White,word-colors-5.mp3,pending
+word,colors-6,A1,Кара,Кара калем.,Чёрный,Black,word-colors-6.mp3,pending
+word,colors-7,A1,Күрөң,Күрөң эшик.,Коричневый,Brown,word-colors-7.mp3,pending
+word,colors-8,A1,Түс,Бул кандай түс?,Цвет,Color,word-colors-8.mp3,pending
+word,family-1,A1,Үй-бүлө,Менин үй-бүлөм чоң.,Семья,Family,word-family-1.mp3,pending
+word,family-2,A1,Ата,Атам үйдө.,Отец,Father,word-family-2.mp3,pending
+word,family-3,A1,Апа,Апам мугалим.,Мама,Mother,word-family-3.mp3,pending
+word,family-4,A1,Чоң ата,Чоң атам келди.,Дедушка,Grandfather,word-family-4.mp3,pending
+word,family-5,A1,Чоң эне,Чоң энем үйдө.,Бабушка,Grandmother,word-family-5.mp3,pending
+word,family-6,A1,Ага,Агам студент.,Старший брат,Older brother,word-family-6.mp3,pending
+word,family-7,A1,Эже,Эжем дарыгер.,Старшая сестра,Older sister,word-family-7.mp3,pending
+word,family-8,A1,Бала,Бала китеп окуп жатат.,Ребёнок,Child,word-family-8.mp3,pending
+word,home-1,A1,Үй,Бул менин үйүм.,Дом,Home / house,word-home-1.mp3,pending
+word,home-2,A1,Эшик,Эшикти ачыңызчы.,Дверь,Door,word-home-2.mp3,pending
+word,home-3,A1,Терезе,Терезе чоң.,Окно,Window,word-home-3.mp3,pending
+word,home-4,A1,Үстөл,Китеп үстөлдө.,Стол,Table,word-home-4.mp3,pending
+word,home-5,A1,Отургуч,Отургучка отуруңуз.,Стул,Chair,word-home-5.mp3,pending
+word,home-6,A1,Керебет,Керебет бөлмөдө.,Кровать,Bed,word-home-6.mp3,pending
+word,home-7,A1,Ашкана,Апам ашканада.,Кухня,Kitchen,word-home-7.mp3,pending
+word,home-8,A1,Бөлмө,Бул бөлмө жарык.,Комната,Room,word-home-8.mp3,pending
+word,home-9,A1,Күзгү,Күзгү дубалда.,Зеркало,Mirror,word-home-9.mp3,pending
+word,home-10,A1,Сүлгү,Бул таза сүлгү.,Полотенце,Towel,word-home-10.mp3,pending
+word,school-1,A1,Мектеп,Мен мектепке барам.,Школа,School,word-school-1.mp3,pending
+word,school-2,A1,Мугалим,Мугалим сабак өтүп жатат.,Учитель,Teacher,word-school-2.mp3,pending
+word,school-3,A1,Окуучу,Мен окуучумун.,Ученик,Pupil,word-school-3.mp3,pending
+word,school-4,A1,Китеп,Бул кызыктуу китеп.,Книга,Book,word-school-4.mp3,pending
+word,school-5,A1,Дептер,Дептерим бар.,Тетрадь,Notebook,word-school-5.mp3,pending
+word,school-6,A1,Калем,Калем бериңизчи.,Ручка,Pen,word-school-6.mp3,pending
+word,school-7,A1,Сабак,Сабак башталды.,Урок,Lesson,word-school-7.mp3,pending
+word,school-8,A1,Суроо,Менде суроо бар.,Вопрос,Question,word-school-8.mp3,pending
+word,school-9,A1,Жооп,Жооп туура.,Ответ,Answer,word-school-9.mp3,pending
+word,school-10,A1,Класс,Биз класстабыз.,Класс,Classroom,word-school-10.mp3,pending
+word,shopping-1,A1,Базар,Базарга барам.,Базар,Bazaar,word-shopping-1.mp3,pending
+word,shopping-2,A1,Дүкөн,Дүкөн ачык.,Магазин,Shop,word-shopping-2.mp3,pending
+word,shopping-3,A1,Акча,Менде акча бар.,Деньги,Money,word-shopping-3.mp3,pending
+word,shopping-4,A1,Баа,Баасы канча?,Цена,Price,word-shopping-4.mp3,pending
+word,shopping-5,A1,Канча турат?,Бул канча турат?,Сколько стоит?,How much is it?,word-shopping-5.mp3,pending
+word,shopping-6,A1,Кымбат,Бул кымбат экен.,Дорого,Expensive,word-shopping-6.mp3,pending
+word,shopping-7,A1,Арзан,Бул арзан экен.,Дёшево,Cheap / inexpensive,word-shopping-7.mp3,pending
+word,shopping-8,A1,Сом,Элүү сом.,Сом,Som,word-shopping-8.mp3,pending
+word,shopping-9,A1,Бериңизчи,Бир нан бериңизчи.,"Дайте, пожалуйста",Please give me,word-shopping-9.mp3,pending
+word,shopping-10,A1,Сатып алуу,Мен нан сатып алам.,Покупать,To buy,word-shopping-10.mp3,pending
+word,food-1,A1,Нан,Нан жаңы.,Хлеб,Bread,word-food-1.mp3,pending
+word,food-2,A1,Суу,Суу бериңизчи.,Вода,Water,word-food-2.mp3,pending
+word,food-3,A1,Сүт,Сүт ичем.,Молоко,Milk,word-food-3.mp3,pending
+word,food-4,A1,Чай,Чай ичесизби?,Чай,Tea,word-food-4.mp3,pending
+word,food-5,A1,Алма,Алма таттуу.,Яблоко,Apple,word-food-5.mp3,pending
+word,food-6,A1,Эт,Эт бышты.,Мясо,Meat,word-food-6.mp3,pending
+word,food-7,A1,Шорпо,Шорпо ысык.,Суп,Soup,word-food-7.mp3,pending
+word,food-8,A1,Боорсок,Боорсок жедим.,Боорсок,Boorsok (fried dough),word-food-8.mp3,pending
+word,food-9,A1,Тамак,Тамак даяр.,Еда,Food / meal,word-food-9.mp3,pending
+word,food-10,A1,Даамдуу,Тамак даамдуу экен.,Вкусный,Delicious,word-food-10.mp3,pending
+word,city-1,A1,Шаар,Бишкек — чоң шаар.,Город,City,word-city-1.mp3,pending
+word,city-2,A1,Көчө,Бул көчө кең.,Улица,Street,word-city-2.mp3,pending
+word,city-3,A1,Жол,Жолдон этият өтүңүз.,Дорога,Road,word-city-3.mp3,pending
+word,city-4,A1,Оң,Оң жакка бурулуңуз.,Правый,Right,word-city-4.mp3,pending
+word,city-5,A1,Сол,Сол жакка бурулуңуз.,Левый,Left,word-city-5.mp3,pending
+word,city-6,A1,Түз,Түз жүрүңүз.,Прямо,Straight,word-city-6.mp3,pending
+word,city-7,A1,Жакын,Мектеп жакын.,Близко,Near,word-city-7.mp3,pending
+word,city-8,A1,Алыс,Базар алыс.,Далеко,Far,word-city-8.mp3,pending
+word,city-9,A1,Кайда?,Китепкана кайда?,Где?,Where?,word-city-9.mp3,pending
+word,city-10,A1,Китепкана,Мен китепканага барам.,Библиотека,Library,word-city-10.mp3,pending
+word,transport-1,A1,Автобус,Автобус келди.,Автобус,Bus,word-transport-1.mp3,pending
+word,transport-2,A1,Аялдама,Аялдама кайда?,Остановка,Bus stop,word-transport-2.mp3,pending
+word,transport-3,A1,Унаа,Унаа токтоду.,Машина / транспорт,Car / vehicle,word-transport-3.mp3,pending
+word,transport-4,A1,Билет,Билет алдым.,Билет,Ticket,word-transport-4.mp3,pending
+word,transport-5,A1,Айдоочу,Айдоочу күтүп жатат.,Водитель,Driver,word-transport-5.mp3,pending
+word,transport-6,A1,Жүргүнчү,Жүргүнчүлөр түштү.,Пассажир,Passenger,word-transport-6.mp3,pending
+word,transport-7,A1,Токтоңузчу,Бул жерден токтоңузчу.,"Остановитесь, пожалуйста",Please stop,word-transport-7.mp3,pending
+word,transport-8,A1,Кеттик!,Даярсыңбы? Кеттик!,Поехали!,Let’s go!,word-transport-8.mp3,pending
+word,health-1,A1,Оорукана,Оорукана жакын.,Больница,Hospital,word-health-1.mp3,pending
+word,health-2,A1,Дарыгер,Дарыгерге барам.,Врач,Doctor,word-health-2.mp3,pending
+word,health-3,A1,Дары,Дарыны убагында ичиңиз.,Лекарство,Medicine,word-health-3.mp3,pending
+word,health-4,A1,Баш,Башым ооруп жатат.,Голова,Head,word-health-4.mp3,pending
+word,health-5,A1,Кол,Колум ооруп жатат.,Рука,Hand / arm,word-health-5.mp3,pending
+word,health-6,A1,Ооруп жатат,Тишим ооруп жатат.,Болит,Hurts,word-health-6.mp3,pending
+word,health-7,A1,Жардам,Жардам керек.,Помощь,Help,word-health-7.mp3,pending
+word,health-8,A1,Дене табы,Дене табыңыз кандай?,Температура тела,Body temperature,word-health-8.mp3,pending
+word,weather-1,A1,Аба ырайы,Аба ырайы жакшы.,Погода,Weather,word-weather-1.mp3,pending
+word,weather-2,A1,Күн,Күн ачык.,Солнце / день,Sun / day,word-weather-2.mp3,pending
+word,weather-3,A1,Жамгыр,Жамгыр жаап жатат.,Дождь,Rain,word-weather-3.mp3,pending
+word,weather-4,A1,Кар,Кар жаап жатат.,Снег,Snow,word-weather-4.mp3,pending
+word,weather-5,A1,Шамал,Шамал болуп жатат.,Ветер,Wind,word-weather-5.mp3,pending
+word,weather-6,A1,Ысык,Бүгүн ысык.,Жарко / горячий,Hot,word-weather-6.mp3,pending
+word,weather-7,A1,Суук,Бүгүн суук.,Холодно / холодный,Cold,word-weather-7.mp3,pending
+word,weather-8,A1,Булут,Асманда булут бар.,Облако,Cloud,word-weather-8.mp3,pending
+word,time-1,A1,Бүгүн,Бүгүн дүйшөмбү.,Сегодня,Today,word-time-1.mp3,pending
+word,time-2,A1,Эртең,Эртең келем.,Завтра,Tomorrow,word-time-2.mp3,pending
+word,time-3,A1,Кечээ,Кечээ бардым.,Вчера,Yesterday,word-time-3.mp3,pending
+word,time-4,A1,Саат,Саат канча болду?,Часы / час,Clock / hour,word-time-4.mp3,pending
+word,time-5,A1,Жума,Бир жумада жети күн бар.,Неделя / пятница,Week / Friday,word-time-5.mp3,pending
+word,time-6,A1,Дүйшөмбү,Бүгүн дүйшөмбү.,Понедельник,Monday,word-time-6.mp3,pending
+word,time-7,A1,Шейшемби,Эртең шейшемби.,Вторник,Tuesday,word-time-7.mp3,pending
+word,time-8,A1,Убакыт,Убактыңыз барбы?,Время,Time,word-time-8.mp3,pending
+word,travel-1,A1,Мейманкана,Мейманкана кайда?,Гостиница,Hotel,word-travel-1.mp3,pending
+word,travel-2,A1,Аэропорт,Аэропортко барам.,Аэропорт,Airport,word-travel-2.mp3,pending
+word,travel-3,A1,Учкуч,Учкуч даяр.,Пилот,Pilot,word-travel-3.mp3,pending
+word,travel-4,A1,Учак,Учак учту.,Самолёт,Airplane,word-travel-4.mp3,pending
+word,travel-5,A1,Ачкыч,Ачкыч бериңизчи.,Ключ,Key,word-travel-5.mp3,pending
+word,travel-6,A1,Паспорт,Паспортум бар.,Паспорт,Passport,word-travel-6.mp3,pending
+word,travel-7,A1,Саякат,Саякат кызыктуу болду.,Путешествие,Journey,word-travel-7.mp3,pending
+word,travel-8,A1,Конок,Конок келди.,Гость,Guest,word-travel-8.mp3,pending
+word,actions-1,A1,Баруу,Мен мектепке барам.,Идти,To go,word-actions-1.mp3,pending
+word,actions-2,A1,Келүү,Үйгө келем.,Приходить,To come,word-actions-2.mp3,pending
+word,actions-3,A1,Окуу,Китеп окуйм.,Читать / учиться,To read / study,word-actions-3.mp3,pending
+word,actions-4,A1,Жазуу,Кат жазам.,Писать,To write,word-actions-4.mp3,pending
+word,actions-5,A1,Ичүү,Суу ичем.,Пить,To drink,word-actions-5.mp3,pending
+word,actions-6,A1,Жеш,Нан жейм.,Есть (принимать пищу),To eat,word-actions-6.mp3,pending
+word,actions-7,A1,Сүйлөө,Кыргызча сүйлөйм.,Говорить,To speak,word-actions-7.mp3,pending
+word,actions-8,A1,Угуу,Музыка угам.,Слушать,To listen,word-actions-8.mp3,pending
+word,grammar-1,A1,Бул,Бул китеп.,Это,This,word-grammar-1.mp3,pending
+word,grammar-2,A1,Бар,Менде китеп бар.,Есть / имеется,There is / have,word-grammar-2.mp3,pending
+word,grammar-3,A1,Жок,Менде калем жок.,Нет / отсутствует,No / there is not,word-grammar-3.mp3,pending
+word,grammar-4,A1,Ооба,"Ооба, түшүндүм.",Да,Yes,word-grammar-4.mp3,pending
+word,grammar-5,A1,Эмне?,Бул эмне?,Что?,What?,word-grammar-5.mp3,pending
+word,grammar-6,A1,Ким?,Бул ким?,Кто?,Who?,word-grammar-6.mp3,pending
+word,grammar-7,A1,Түшүндүм,"Рахмат, түшүндүм.",Я понял(а),I understood,word-grammar-7.mp3,pending
+word,grammar-8,A1,Түшүнгөн жокмун,"Кечиресиз, түшүнгөн жокмун.",Я не понял(а),I did not understand,word-grammar-8.mp3,pending
+word,sounds-1,A1,Өрүк,Өрүк бышты.,Абрикос,Apricot,word-sounds-1.mp3,pending
+word,sounds-2,A1,Көз,Көзүм ооруп жатат.,Глаз,Eye,word-sounds-2.mp3,pending
+word,sounds-3,A1,Үн,Үнүңүз жакшы угулат.,Голос / звук,Voice / sound,word-sounds-3.mp3,pending
+word,sounds-4,A1,Үчүн,Бул сиз үчүн.,Для / ради,For,word-sounds-4.mp3,pending
+word,sounds-5,A1,Таң,Таң атты.,Рассвет,Dawn,word-sounds-5.mp3,pending
+word,sounds-6,A1,Жаңы,Бул жаңы китеп.,Новый,New,word-sounds-6.mp3,pending
+word,sounds-7,A1,Чоң,Бул чоң үй.,Большой,Big,word-sounds-7.mp3,pending
+word,sounds-8,A1,Көңүл,Көңүл буруңуз.,Настроение / внимание,Mood / attention,word-sounds-8.mp3,pending
+word,plus-introductions-01,A1,Кошуна,Кошунам менен короодо тааныштым.,сосед,neighbor,word-plus-introductions-01.mp3,pending
+word,plus-introductions-02,A1,Тааныш,Таанышым ушул көчөдө жашайт.,знакомый,acquaintance,word-plus-introductions-02.mp3,pending
+word,plus-introductions-03,A1,Классташ,Классташым менен мектепке барам.,одноклассник,classmate,word-plus-introductions-03.mp3,pending
+word,plus-introductions-04,A1,Курбу,Курбум бүгүн конокко келет.,"подруга, ровесница","female friend, peer",word-plus-introductions-04.mp3,pending
+word,plus-introductions-05,A1,Ат,Баланын аты Эрмек.,имя,name,word-plus-introductions-05.mp3,pending
+word,plus-introductions-06,A1,Фамилия,Фамилияңызды жазыңыз.,фамилия,surname,word-plus-introductions-06.mp3,pending
+word,plus-introductions-07,A1,Дарек,Үйдүн дарегин айтчы.,адрес,address,word-plus-introductions-07.mp3,pending
+word,plus-good-manners-01,A1,Кош келиңиз!,Үйгө кош келиңиз!,добро пожаловать,welcome,word-plus-good-manners-01.mp3,pending
+word,plus-good-manners-02,A1,Эч нерсе эмес,"Эч нерсе эмес, мен күтөм.",ничего страшного,it’s all right,word-plus-good-manners-02.mp3,pending
+word,plus-good-manners-03,A1,Көрүшкөнчө!,Эртең көрүшкөнчө!,до встречи,see you,word-plus-good-manners-03.mp3,pending
+word,plus-good-manners-04,A1,Кутман күн!,Кутман күн! Ишиңиз жакшыбы?,добрый день,good day,word-plus-good-manners-04.mp3,pending
+word,plus-good-manners-05,A1,Жакшы барыңыз!,"Жакшы барыңыз, жолуңуз шыдыр болсун!",счастливого пути,have a safe journey,word-plus-good-manners-05.mp3,pending
+word,plus-good-manners-06,A1,Жардам бериңизчи,Мага жардам бериңизчи.,"помогите, пожалуйста",please help,word-plus-good-manners-06.mp3,pending
+word,plus-good-manners-07,A1,Макул,"Макул, эртең жолугабыз.","хорошо, согласен",all right,word-plus-good-manners-07.mp3,pending
+word,plus-relatives-01,A1,Ини,Иним биринчи класста окуйт.,младший брат,younger brother,word-plus-relatives-01.mp3,pending
+word,plus-relatives-02,A1,Сиңди,Айжан сиңдисине китеп берди.,младшая сестра женщины,a woman’s younger sister,word-plus-relatives-02.mp3,pending
+word,plus-relatives-03,A1,Карындаш,Асан карындашын мектептен тосуп алды.,младшая сестра мужчины,a man’s younger sister,word-plus-relatives-03.mp3,pending
+word,plus-relatives-04,A1,Уул,Анын уулу шаарда окуйт.,сын,son,word-plus-relatives-04.mp3,pending
+word,plus-relatives-05,A1,Кыз,Менин кызым сүрөт тартат.,"дочь, девочка","daughter, girl",word-plus-relatives-05.mp3,pending
+word,plus-relatives-06,A1,Тууган,Биз туугандарга конокко бардык.,родственник,relative,word-plus-relatives-06.mp3,pending
+word,plus-relatives-07,A1,Небере,Чоң энем небересин күтүп жатат.,внук или внучка,grandchild,word-plus-relatives-07.mp3,pending
+word,plus-house-furniture-01,A1,Диван,Диван терезенин жанында турат.,диван,sofa,word-plus-house-furniture-01.mp3,pending
+word,plus-house-furniture-02,A1,Шкаф,Кийим шкафка салынган.,шкаф,wardrobe,word-plus-house-furniture-02.mp3,pending
+word,plus-house-furniture-03,A1,Текче,Китептер текчеде турат.,полка,shelf,word-plus-house-furniture-03.mp3,pending
+word,plus-house-furniture-04,A1,Килем,Бөлмөгө жаңы килем салдык.,ковёр,carpet,word-plus-house-furniture-04.mp3,pending
+word,plus-house-furniture-05,A1,Жаздык,Керебеттин үстүндө жаздык бар.,подушка,pillow,word-plus-house-furniture-05.mp3,pending
+word,plus-house-furniture-06,A1,Жууркан,Кечинде жылуу жууркан жабындым.,одеяло,"blanket, quilt",word-plus-house-furniture-06.mp3,pending
+word,plus-house-furniture-07,A1,Илгич,Күрмөмдү илгичке илдим.,"вешалка, крючок","hanger, hook",word-plus-house-furniture-07.mp3,pending
+word,plus-kitchen-at-home-01,A1,Чыны,Чыныга чай куюңуз.,"чашка, пиала","cup, tea bowl",word-plus-kitchen-at-home-01.mp3,pending
+word,plus-kitchen-at-home-02,A1,Кашык,Шорпону кашык менен ичебиз.,ложка,spoon,word-plus-kitchen-at-home-02.mp3,pending
+word,plus-kitchen-at-home-03,A1,Айры,Айрыны табактын жанына кой.,вилка,fork,word-plus-kitchen-at-home-03.mp3,pending
+word,plus-kitchen-at-home-04,A1,Бычак,Нанды бычак менен кестим.,нож,knife,word-plus-kitchen-at-home-04.mp3,pending
+word,plus-kitchen-at-home-05,A1,Табак,Табакка алмаларды салдым.,"тарелка, блюдо","plate, dish",word-plus-kitchen-at-home-05.mp3,pending
+word,plus-kitchen-at-home-06,A1,Казан,Казанда шорпо кайнап жатат.,"казан, котёл",cooking pot,word-plus-kitchen-at-home-06.mp3,pending
+word,plus-kitchen-at-home-07,A1,Чайнек,Чайнекке суу куйдум.,чайник,"kettle, teapot",word-plus-kitchen-at-home-07.mp3,pending
+word,plus-school-things-01,A1,Карандаш,Карандаш менен сүрөт тарттым.,карандаш,pencil,word-plus-school-things-01.mp3,pending
+word,plus-school-things-02,A1,Өчүргүч,Ката жазган жерди өчүргүч менен оңдодум.,ластик,eraser,word-plus-school-things-02.mp3,pending
+word,plus-school-things-03,A1,Сызгыч,Сызгыч менен түз сызык сыз.,линейка,ruler,word-plus-school-things-03.mp3,pending
+word,plus-school-things-04,A1,Такта,Мугалим тактага сөз жазды.,доска,board,word-plus-school-things-04.mp3,pending
+word,plus-school-things-05,A1,Бор,Тактага жазыш үчүн бор керек.,мел,chalk,word-plus-school-things-05.mp3,pending
+word,plus-school-things-06,A1,Кагаз,Кагазга атыңды жаз.,бумага,paper,word-plus-school-things-06.mp3,pending
+word,plus-school-things-07,A1,Сумка,Дептерим сумкада.,сумка,bag,word-plus-school-things-07.mp3,pending
+word,plus-school-subjects-01,A1,Математика,Бүгүн математика сабагы бар.,математика,mathematics,word-plus-school-subjects-01.mp3,pending
+word,plus-school-subjects-02,A1,Тарых,Бүгүн тарых сабагы бар.,история,history,word-plus-school-subjects-02.mp3,pending
+word,plus-school-subjects-03,A1,География,Бүгүн география сабагы бар.,география,geography,word-plus-school-subjects-03.mp3,pending
+word,plus-school-subjects-04,A1,Адабият,Бүгүн адабият сабагы бар.,литература,literature,word-plus-school-subjects-04.mp3,pending
+word,plus-school-subjects-05,A1,Кыргыз тили,Бүгүн кыргыз тили сабагы бар.,кыргызский язык,Kyrgyz language,word-plus-school-subjects-05.mp3,pending
+word,plus-school-subjects-06,A1,Англис тили,Бүгүн англис тили сабагы бар.,английский язык,English language,word-plus-school-subjects-06.mp3,pending
+word,plus-school-subjects-07,A1,Дене тарбия,Бүгүн дене тарбия сабагы бар.,физкультура,physical education,word-plus-school-subjects-07.mp3,pending
+word,plus-fruit-01,A1,Алмурут,Базардан алмурут алдым.,груша,pear,word-plus-fruit-01.mp3,pending
+word,plus-fruit-02,A1,Жүзүм,Базардан жүзүм алдым.,виноград,grapes,word-plus-fruit-02.mp3,pending
+word,plus-fruit-03,A1,Кара өрүк,Базардан кара өрүк алдым.,слива,plum,word-plus-fruit-03.mp3,pending
+word,plus-fruit-04,A1,Шабдалы,Базардан шабдалы алдым.,персик,peach,word-plus-fruit-04.mp3,pending
+word,plus-fruit-05,A1,Алча,Базардан алча алдым.,вишня,sour cherry,word-plus-fruit-05.mp3,pending
+word,plus-fruit-06,A1,Дарбыз,Базардан дарбыз алдым.,арбуз,watermelon,word-plus-fruit-06.mp3,pending
+word,plus-fruit-07,A1,Коон,Базардан коон алдым.,дыня,melon,word-plus-fruit-07.mp3,pending
+word,plus-vegetables-01,A1,Сабиз,Базардан сабиз алдым.,морковь,carrot,word-plus-vegetables-01.mp3,pending
+word,plus-vegetables-02,A1,Картошка,Базардан картошка алдым.,картофель,potato,word-plus-vegetables-02.mp3,pending
+word,plus-vegetables-03,A1,Пияз,Базардан пияз алдым.,лук,onion,word-plus-vegetables-03.mp3,pending
+word,plus-vegetables-04,A1,Помидор,Базардан помидор алдым.,помидор,tomato,word-plus-vegetables-04.mp3,pending
+word,plus-vegetables-05,A1,Бадыраң,Базардан бадыраң алдым.,огурец,cucumber,word-plus-vegetables-05.mp3,pending
+word,plus-vegetables-06,A1,Капуста,Базардан капуста алдым.,капуста,cabbage,word-plus-vegetables-06.mp3,pending
+word,plus-vegetables-07,A1,Кызылча,Базардан кызылча алдым.,свёкла,beetroot,word-plus-vegetables-07.mp3,pending
+word,plus-staples-01,A1,Күрүч,Ашканада күрүч бар.,рис,rice,word-plus-staples-01.mp3,pending
+word,plus-staples-02,A1,Ун,Ашканада ун бар.,мука,flour,word-plus-staples-02.mp3,pending
+word,plus-staples-03,A1,Кант,Ашканада кант бар.,сахар,sugar,word-plus-staples-03.mp3,pending
+word,plus-staples-04,A1,Туз,Ашканада туз бар.,соль,salt,word-plus-staples-04.mp3,pending
+word,plus-staples-05,A1,Май,Ашканада май бар.,"масло, жир","oil, fat",word-plus-staples-05.mp3,pending
+word,plus-staples-06,A1,Жумуртка,Ашканада жумуртка бар.,яйцо,egg,word-plus-staples-06.mp3,pending
+word,plus-staples-07,A1,Айран,Ашканада айран бар.,айран,"ayran, cultured milk drink",word-plus-staples-07.mp3,pending
+word,plus-weekdays-01,A1,Шаршемби,Шаршембиде математика сабагы бар.,среда,Wednesday,word-plus-weekdays-01.mp3,pending
+word,plus-weekdays-02,A1,Бейшемби,Бейшембиде паркка барам.,четверг,Thursday,word-plus-weekdays-02.mp3,pending
+word,plus-weekdays-03,A1,Ишемби,Ишембиде үйдө болом.,суббота,Saturday,word-plus-weekdays-03.mp3,pending
+word,plus-weekdays-04,A1,Жекшемби,Жекшембиде эс алабыз.,воскресенье,Sunday,word-plus-weekdays-04.mp3,pending
+word,plus-weekdays-05,A1,Апта,Бул апта тез өттү.,неделя,week,word-plus-weekdays-05.mp3,pending
+word,plus-weekdays-06,A1,Эс алуу күнү,Эртең эс алуу күнү.,выходной,day off,word-plus-weekdays-06.mp3,pending
+word,plus-weekdays-07,A1,Ай,Бул айда төрт жекшемби бар.,месяц,month,word-plus-weekdays-07.mp3,pending
+word,plus-times-of-day-01,A1,Эртең менен,Эртең менен саат жетиде турам.,утром,in the morning,word-plus-times-of-day-01.mp3,pending
+word,plus-times-of-day-02,A1,Түштө,Түштө үйгө келем.,"в полдень, днём",at noon,word-plus-times-of-day-02.mp3,pending
+word,plus-times-of-day-03,A1,Кечинде,Кечинде үй-бүлөм менен тамактанам.,вечером,in the evening,word-plus-times-of-day-03.mp3,pending
+word,plus-times-of-day-04,A1,Түнкүсүн,Түнкүсүн көчө тынч болот.,ночью,at night,word-plus-times-of-day-04.mp3,pending
+word,plus-times-of-day-05,A1,Азыр,Мен азыр сабакта отурам.,сейчас,now,word-plus-times-of-day-05.mp3,pending
+word,plus-times-of-day-06,A1,Кийин,Кийин чогуу барабыз.,"потом, после","later, after",word-plus-times-of-day-06.mp3,pending
+word,plus-times-of-day-07,A1,Эрте,Бүгүн эрте келдим.,рано,early,word-plus-times-of-day-07.mp3,pending
+word,plus-basic-pronouns-01,A1,Биз,Биз мектепке барабыз.,мы,we,word-plus-basic-pronouns-01.mp3,pending
+word,plus-basic-pronouns-02,A1,Сен,Сен кайда барасың?,ты,"you, singular informal",word-plus-basic-pronouns-02.mp3,pending
+word,plus-basic-pronouns-03,A1,Ал,Ал китеп окуйт.,"он, она, оно","he, she, it",word-plus-basic-pronouns-03.mp3,pending
+word,plus-basic-pronouns-04,A1,Алар,Алар паркка келишти.,они,they,word-plus-basic-pronouns-04.mp3,pending
+word,plus-basic-pronouns-05,A1,Силер,Силер бүгүн бошсуңарбы?,"вы, множественное неформальное","you, plural informal",word-plus-basic-pronouns-05.mp3,pending
+word,plus-basic-pronouns-06,A1,Сиздер,Сиздер кайсы шаардан келдиңиздер?,"вы, множественное вежливое","you, plural polite",word-plus-basic-pronouns-06.mp3,pending
+word,plus-basic-pronouns-07,A1,Өзүм,Бул катты өзүм жаздым.,я сам или сама,myself,word-plus-basic-pronouns-07.mp3,pending
+word,plus-asking-01,A1,Качан?,Качан жолугабыз?,когда,when,word-plus-asking-01.mp3,pending
+word,plus-asking-02,A1,Кандай?,Бүгүн аба ырайы кандай?,"какой, каков","what kind, how",word-plus-asking-02.mp3,pending
+word,plus-asking-03,A1,Канча?,Канча алма алдың?,сколько,"how much, how many",word-plus-asking-03.mp3,pending
+word,plus-asking-04,A1,Кайсы?,Кайсы автобус келет?,"который, какой из",which,word-plus-asking-04.mp3,pending
+word,plus-asking-05,A1,Эмне үчүн?,Эмне үчүн кечиктиң?,"почему, зачем","why, what for",word-plus-asking-05.mp3,pending
+word,plus-asking-06,A1,Кайдан?,Бул кат кайдан келди?,откуда,where from,word-plus-asking-06.mp3,pending
+word,plus-asking-07,A1,Каякка?,Силер каякка барасыңар?,куда,where to,word-plus-asking-07.mp3,pending
+word,plus-everyday-verbs-01,A1,Туруу,Мен саат жетиде турам.,"стоять, вставать","to stand, to get up",word-plus-everyday-verbs-01.mp3,pending
+word,plus-everyday-verbs-02,A1,Отуруу,Биз терезенин жанында отурабыз.,сидеть,to sit,word-plus-everyday-verbs-02.mp3,pending
+word,plus-everyday-verbs-03,A1,Жатуу,Мышык диванда жатат.,лежать,to lie down,word-plus-everyday-verbs-03.mp3,pending
+word,plus-everyday-verbs-04,A1,Уктоо,Бала түнкүсүн жакшы уктайт.,спать,to sleep,word-plus-everyday-verbs-04.mp3,pending
+word,plus-everyday-verbs-05,A1,Көрүү,Мен тоолорду терезеден көрдүм.,"видеть, смотреть","to see, to watch",word-plus-everyday-verbs-05.mp3,pending
+word,plus-everyday-verbs-06,A1,Ачуу,Эшикти ачып койчу.,открывать,to open,word-plus-everyday-verbs-06.mp3,pending
+word,plus-everyday-verbs-07,A1,Жабуу,"Суук болуп кетти, терезени жапчы.",закрывать,to close,word-plus-everyday-verbs-07.mp3,pending
+word,plus-actions-with-things-01,A1,Алуу,Мен китепти текчеден алдым.,"брать, получать","to take, to receive",word-plus-actions-with-things-01.mp3,pending
+word,plus-actions-with-things-02,A1,Берүү,Мага калемиңди берчи.,давать,to give,word-plus-actions-with-things-02.mp3,pending
+word,plus-actions-with-things-03,A1,Коюу,Чыныны үстөлгө койдум.,"поставить, положить","to put, to place",word-plus-actions-with-things-03.mp3,pending
+word,plus-actions-with-things-04,A1,Кармоо,Ал баштыкты кармап турат.,"держать, ловить","to hold, to catch",word-plus-actions-with-things-04.mp3,pending
+word,plus-actions-with-things-05,A1,Табуу,Жоголгон ачкычты таптым.,находить,to find,word-plus-actions-with-things-05.mp3,pending
+word,plus-actions-with-things-06,A1,Издөө,Биз керектүү китепти издеп жатабыз.,искать,to look for,word-plus-actions-with-things-06.mp3,pending
+word,plus-actions-with-things-07,A1,Тазалоо,Ишембиде бөлмөмдү тазалайм.,"чистить, убирать",to clean,word-plus-actions-with-things-07.mp3,pending
+word,plus-common-adjectives-01,A1,Кичине,Бул кичине бөлмө.,маленький,small,word-plus-common-adjectives-01.mp3,pending
+word,plus-common-adjectives-02,A1,Узун,Үйдүн алдында узун көчө бар.,длинный,long,word-plus-common-adjectives-02.mp3,pending
+word,plus-common-adjectives-03,A1,Кыска,Бул кыска кат.,короткий,short,word-plus-common-adjectives-03.mp3,pending
+word,plus-common-adjectives-04,A1,Оор,Сумкам өтө оор.,тяжёлый,heavy,word-plus-common-adjectives-04.mp3,pending
+word,plus-common-adjectives-05,A1,Жеңил,Бул китеп жеңил экен.,лёгкий,lightweight,word-plus-common-adjectives-05.mp3,pending
+word,plus-common-adjectives-06,A1,Эски,Биз эски сүрөттү таптык.,старый,old,word-plus-common-adjectives-06.mp3,pending
+word,plus-common-adjectives-07,A1,Жумшак,Бул жаздык жумшак.,мягкий,soft,word-plus-common-adjectives-07.mp3,pending
+word,plus-clothing-basics-01,A1,Кийим,Кийимим шкафка батат.,одежда,clothing,word-plus-clothing-basics-01.mp3,pending
+word,plus-clothing-basics-02,A1,Көйнөк,Дүкөндөн көйнөк алдым.,"рубашка, платье","shirt, dress",word-plus-clothing-basics-02.mp3,pending
+word,plus-clothing-basics-03,A1,Шым,Дүкөндөн шым алдым.,брюки,trousers,word-plus-clothing-basics-03.mp3,pending
+word,plus-clothing-basics-04,A1,Күрмө,Дүкөндөн күрмө алдым.,куртка,jacket,word-plus-clothing-basics-04.mp3,pending
+word,plus-clothing-basics-05,A1,Баш кийим,Дүкөндөн баш кийим алдым.,головной убор,headwear,word-plus-clothing-basics-05.mp3,pending
+word,plus-clothing-basics-06,A1,Байпак,Дүкөндөн байпак алдым.,носок,sock,word-plus-clothing-basics-06.mp3,pending
+word,plus-clothing-basics-07,A1,Бут кийим,Дүкөндөн бут кийим алдым.,обувь,"shoes, footwear",word-plus-clothing-basics-07.mp3,pending
+word,plus-colors-patterns-01,A1,Кызгылт,кызгылт көйнөк алдым.,розовый,pink,word-plus-colors-patterns-01.mp3,pending
+word,plus-colors-patterns-02,A1,Кызгылт сары,кызгылт сары көйнөк алдым.,оранжевый,orange,word-plus-colors-patterns-02.mp3,pending
+word,plus-colors-patterns-03,A1,Көгүш,көгүш көйнөк алдым.,голубоватый,bluish,word-plus-colors-patterns-03.mp3,pending
+word,plus-colors-patterns-04,A1,Боз,боз көйнөк алдым.,серый,grey,word-plus-colors-patterns-04.mp3,pending
+word,plus-colors-patterns-05,A1,Кочкул көк,кочкул көк көйнөк алдым.,тёмно-синий,dark blue,word-plus-colors-patterns-05.mp3,pending
+word,plus-colors-patterns-06,A1,Ала,ала көйнөк алдым.,пёстрый,"mottled, variegated",word-plus-colors-patterns-06.mp3,pending
+word,plus-colors-patterns-07,A1,Сызыктуу,сызыктуу көйнөк алдым.,полосатый,striped,word-plus-colors-patterns-07.mp3,pending
+word,plus-easy-animals-01,A1,Ит,Короодо ит бар.,собака,dog,word-plus-easy-animals-01.mp3,pending
+word,plus-easy-animals-02,A1,Мышык,Короодо мышык бар.,кошка,cat,word-plus-easy-animals-02.mp3,pending
+word,plus-easy-animals-03,A1,Атчан,Жолдон бир атчан көрүндү.,"всадник, верхом","rider, mounted",word-plus-easy-animals-03.mp3,pending
+word,plus-easy-animals-04,A1,Уй,Короодо уй бар.,корова,cow,word-plus-easy-animals-04.mp3,pending
+word,plus-easy-animals-05,A1,Кой,Короодо кой бар.,овца,sheep,word-plus-easy-animals-05.mp3,pending
+word,plus-easy-animals-06,A1,Эчки,Короодо эчки бар.,коза,goat,word-plus-easy-animals-06.mp3,pending
+word,plus-easy-animals-07,A1,Тоок,Короодо тоок бар.,курица,chicken,word-plus-easy-animals-07.mp3,pending
+word,plus-numbers-next-01,A1,Отуз,Бул отуз сом турат.,тридцать,thirty,word-plus-numbers-next-01.mp3,pending
+word,plus-numbers-next-02,A1,Кырк,Бул кырк сом турат.,сорок,forty,word-plus-numbers-next-02.mp3,pending
+word,plus-numbers-next-03,A1,Элүү,Бул элүү сом турат.,пятьдесят,fifty,word-plus-numbers-next-03.mp3,pending
+word,plus-numbers-next-04,A1,Алтымыш,Бул алтымыш сом турат.,шестьдесят,sixty,word-plus-numbers-next-04.mp3,pending
+word,plus-numbers-next-05,A1,Жетимиш,Бул жетимиш сом турат.,семьдесят,seventy,word-plus-numbers-next-05.mp3,pending
+word,plus-numbers-next-06,A1,Сексен,Бул сексен сом турат.,восемьдесят,eighty,word-plus-numbers-next-06.mp3,pending
+word,plus-numbers-next-07,A1,Токсон,Бул токсон сом турат.,девяносто,ninety,word-plus-numbers-next-07.mp3,pending
+word,plus-basic-directions-01,A1,Алдыда,Аялдама алдыда.,впереди,ahead,word-plus-basic-directions-01.mp3,pending
+word,plus-basic-directions-02,A1,Артта,Автобус артта калды.,позади,behind,word-plus-basic-directions-02.mp3,pending
+word,plus-basic-directions-03,A1,Жанында,Кафе парктын жанында.,рядом с,next to,word-plus-basic-directions-03.mp3,pending
+word,plus-basic-directions-04,A1,Каршысында,Китепкана мектептин каршысында.,напротив,opposite,word-plus-basic-directions-04.mp3,pending
+word,plus-basic-directions-05,A1,Ичинде,Билет сумканын ичинде.,внутри,inside,word-plus-basic-directions-05.mp3,pending
+word,plus-basic-directions-06,A1,Сыртта,Сыртта суук экен.,"на улице, снаружи",outside,word-plus-basic-directions-06.mp3,pending
+word,plus-basic-directions-07,A1,Ары жакта,Базар ары жакта.,на той стороне,over there,word-plus-basic-directions-07.mp3,pending
+word,plus-basic-feelings-01,A1,Кубанычтуу,Бул кубанычтуу кабар экен.,радостный,joyful,word-plus-basic-feelings-01.mp3,pending
+word,plus-basic-feelings-02,A1,Капалуу,Бир аз капалуу көрүнүп турасың.,печальный,sad,word-plus-basic-feelings-02.mp3,pending
+word,plus-basic-feelings-03,A1,Чарчоо,Узак жолдон чарчадым.,уставать,to get tired,word-plus-basic-feelings-03.mp3,pending
+word,plus-basic-feelings-04,A1,Коркуу,Бала иттен коркту.,бояться,to be afraid,word-plus-basic-feelings-04.mp3,pending
+word,plus-basic-feelings-05,A1,Тынч,Кечки парк тынч.,"спокойный, тихий","calm, quiet",word-plus-basic-feelings-05.mp3,pending
+word,plus-basic-feelings-06,A1,Ыраазы,Жардамыңызга ыраазымын.,"довольный, благодарный","pleased, grateful",word-plus-basic-feelings-06.mp3,pending
+word,plus-basic-feelings-07,A1,Жалгыз,Ал бүгүн жалгыз келди.,"один, в одиночестве",alone,word-plus-basic-feelings-07.mp3,pending
+word,plus-daily-connectors-01,A1,Жана,Мен чай жана нан алдым.,и,and,word-plus-daily-connectors-01.mp3,pending
+word,plus-daily-connectors-02,A1,Же,Чай же суу ичесизби?,или,or,word-plus-daily-connectors-02.mp3,pending
+word,plus-daily-connectors-03,A1,Бирок,"Күн ачык, бирок суук.",но,but,word-plus-daily-connectors-03.mp3,pending
+word,plus-daily-connectors-04,A1,Дагы,Дагы бир алма бериңизчи.,"ещё, также","also, again",word-plus-daily-connectors-04.mp3,pending
+word,plus-daily-connectors-05,A1,Гана,Бир гана билет алдым.,только,only,word-plus-daily-connectors-05.mp3,pending
+word,plus-daily-connectors-06,A1,Абдан,Бул китеп абдан кызык.,очень,very,word-plus-daily-connectors-06.mp3,pending
+word,plus-daily-connectors-07,A1,Бирге,Биз үйгө бирге кайттык.,вместе,together,word-plus-daily-connectors-07.mp3,pending
+word,plus-schedule-01,A2,Жадыбал,Жадыбалды дубалга илдик.,расписание; таблица,schedule; table,word-plus-schedule-01.mp3,pending
+word,plus-schedule-02,A2,Танапис,Танаписте сыртка чыктык.,перемена,school break,word-plus-schedule-02.mp3,pending
+word,plus-schedule-03,A2,Үй тапшырмасы,Үй тапшырмасын кечинде аткардым.,домашнее задание,homework,word-plus-schedule-03.mp3,pending
+word,plus-schedule-04,A2,Көнүгүү,Бул көнүгүүдө беш суроо бар.,упражнение,exercise,word-plus-schedule-04.mp3,pending
+word,plus-schedule-05,A2,Топ,Топ менен иштедик.,группа,group,word-plus-schedule-05.mp3,pending
+word,plus-schedule-06,A2,Текшерүү,Мугалим дептерлерди текшерип жатат.,проверять; проверка,to check; checking,word-plus-schedule-06.mp3,pending
+word,plus-schedule-07,A2,Сынак,Сынак жума күнү болот.,экзамен,exam,word-plus-schedule-07.mp3,pending
+word,plus-study-tools-01,A2,Сүйлөм,Кыска сүйлөм жаздым.,предложение,sentence,word-plus-study-tools-01.mp3,pending
+word,plus-study-tools-02,A2,Мисал,Мугалим эки мисал келтирди.,пример,example,word-plus-study-tools-02.mp3,pending
+word,plus-study-tools-03,A2,Эреже,Бул эрежени эсиңерге сактагыла.,правило,rule,word-plus-study-tools-03.mp3,pending
+word,plus-study-tools-04,A2,Ката,Мен бир ката кетирипмин.,ошибка,mistake,word-plus-study-tools-04.mp3,pending
+word,plus-study-tools-05,A2,Тапшырма,Тапшырманы чогуу аткардык.,задание,assignment,word-plus-study-tools-05.mp3,pending
+word,plus-study-tools-06,A2,Бөлүм,Китептин экинчи бөлүмүн оку.,раздел,section,word-plus-study-tools-06.mp3,pending
+word,plus-study-tools-07,A2,Жыйынтык,Сабактын жыйынтыгын талкууладык.,"итог, результат","outcome, result",word-plus-study-tools-07.mp3,pending
+word,plus-reading-a-book-01,A2,Мукаба,Мукабада автордун аты жазылган.,обложка,cover,word-plus-reading-a-book-01.mp3,pending
+word,plus-reading-a-book-02,A2,Бет,Онунчу бетте сүрөт бар.,страница,page,word-plus-reading-a-book-02.mp3,pending
+word,plus-reading-a-book-03,A2,Барак,Дептерден бир барак алдым.,лист,sheet,word-plus-reading-a-book-03.mp3,pending
+word,plus-reading-a-book-04,A2,Бөлүк,Китептин биринчи бөлүгү кызыктуу.,часть,part,word-plus-reading-a-book-04.mp3,pending
+word,plus-reading-a-book-05,A2,Абзац,Биринчи абзацты кайра оку.,абзац,paragraph,word-plus-reading-a-book-05.mp3,pending
+word,plus-reading-a-book-06,A2,Каарман,Башкы каарман айылга кайтты.,"герой, персонаж",character,word-plus-reading-a-book-06.mp3,pending
+word,plus-reading-a-book-07,A2,Аталыш,Бул китептин аталышы кандай?,название,title,word-plus-reading-a-book-07.mp3,pending
+word,plus-library-use-01,A2,Китепканачы,Китепканачы мага китеп тапты.,библиотекарь,librarian,word-plus-library-use-01.mp3,pending
+word,plus-library-use-02,A2,Сөздүк,Бейтааныш сөздү сөздүктөн кара.,словарь,dictionary,word-plus-library-use-02.mp3,pending
+word,plus-library-use-03,A2,Каталог,Китепти каталогдон издедик.,каталог,catalogue,word-plus-library-use-03.mp3,pending
+word,plus-library-use-04,A2,Окуу залы,Окуу залында тынч отурдук.,читальный зал,reading room,word-plus-library-use-04.mp3,pending
+word,plus-library-use-05,A2,Мөөнөт,Китепти кайтаруу мөөнөтү бүттү.,срок,"time limit, term",word-plus-library-use-05.mp3,pending
+word,plus-library-use-06,A2,Кайтаруу,Китепти убагында кайтарыңыз.,возвращать,to return something,word-plus-library-use-06.mp3,pending
+word,plus-library-use-07,A2,Узартуу,Китепти колдонуу мөөнөтүн узарттым.,продлевать,to extend,word-plus-library-use-07.mp3,pending
+word,plus-market-measure-01,A2,Салмак,Алманын салмагын өлчөдүк.,вес,weight,word-plus-market-measure-01.mp3,pending
+word,plus-market-measure-02,A2,Тараза,Сатуучу жүзүмдү таразага койду.,весы,scales,word-plus-market-measure-02.mp3,pending
+word,plus-market-measure-03,A2,Килограмм,Бир килограмм пияз алдым.,килограмм,kilogram,word-plus-market-measure-03.mp3,pending
+word,plus-market-measure-04,A2,Грамм,Эки жүз грамм май керек.,грамм,gram,word-plus-market-measure-04.mp3,pending
+word,plus-market-measure-05,A2,Литр,Үч литр суу алып кел.,литр,litre,word-plus-market-measure-05.mp3,pending
+word,plus-market-measure-06,A2,Жарым,Жарым килограмм сабиз бериңизчи.,половина,half,word-plus-market-measure-06.mp3,pending
+word,plus-market-measure-07,A2,Даана,Үч даана алма алдым.,"штука, единица","piece, unit",word-plus-market-measure-07.mp3,pending
+word,plus-paying-01,A2,Нак акча,Нак акча салынган капчыгымды алдым.,наличные,cash,word-plus-paying-01.mp3,pending
+word,plus-paying-02,A2,Тыйын,Бала жерден тыйын тапты.,"тыйын, мелкая монета","tyiyn, small coin",word-plus-paying-02.mp3,pending
+word,plus-paying-03,A2,Калдык акча,Сатуучу калдык акчаны берди.,сдача,change,word-plus-paying-03.mp3,pending
+word,plus-paying-04,A2,Чек,Чекти таштабай сактап кой.,чек,receipt,word-plus-paying-04.mp3,pending
+word,plus-paying-05,A2,Арзандатуу,Бүгүн курткаларга арзандатуу бар.,"скидка, снижение цены",discount,word-plus-paying-05.mp3,pending
+word,plus-paying-06,A2,Төлөө,Заказ үчүн карта менен төлөдүм.,платить,to pay,word-plus-paying-06.mp3,pending
+word,plus-paying-07,A2,Сатуу,Базарда жаңы мөмө сатышат.,продавать,to sell,word-plus-paying-07.mp3,pending
+word,plus-fitting-01,A2,Өлчөм,Куртканын өлчөмү туура келди.,размер,size,word-plus-fitting-01.mp3,pending
+word,plus-fitting-02,A2,Кийип көрүү,Бул бут кийимди кийип көрдүм.,примерять,to try on,word-plus-fitting-02.mp3,pending
+word,plus-fitting-03,A2,Тар,Бул шым мага тар.,"тесный, узкий","tight, narrow",word-plus-fitting-03.mp3,pending
+word,plus-fitting-04,A2,Кең,Мага кененирээк көйнөк керек.,"широкий, свободный","wide, loose",word-plus-fitting-04.mp3,pending
+word,plus-fitting-05,A2,Чөнтөк,Ачкыч чөнтөгүмдө.,карман,pocket,word-plus-fitting-05.mp3,pending
+word,plus-fitting-06,A2,Жең,Көйнөктүн жеңи узун экен.,рукав,sleeve,word-plus-fitting-06.mp3,pending
+word,plus-fitting-07,A2,Жака,Күрмөнүн жакасын көтөрдү.,воротник,collar,word-plus-fitting-07.mp3,pending
+word,plus-fabric-and-accessories-01,A2,Кездеме,Кездеменин үлгүсүн көрдүк.,ткань,fabric,word-plus-fabric-and-accessories-01.mp3,pending
+word,plus-fabric-and-accessories-02,A2,Пахта,Бул көйнөк пахтадан тигилген.,хлопок,cotton,word-plus-fabric-and-accessories-02.mp3,pending
+word,plus-fabric-and-accessories-03,A2,Жүн,Байпак жүндөн токулган.,шерсть,wool,word-plus-fabric-and-accessories-03.mp3,pending
+word,plus-fabric-and-accessories-04,A2,Жибек,Жоолук жибектен жасалган.,шёлк,silk,word-plus-fabric-and-accessories-04.mp3,pending
+word,plus-fabric-and-accessories-05,A2,Жоолук,Ал көк жоолук салынды.,платок,"headscarf, scarf",word-plus-fabric-and-accessories-05.mp3,pending
+word,plus-fabric-and-accessories-06,A2,Кур,Шымыма кара кур тагындым.,"пояс, ремень",belt,word-plus-fabric-and-accessories-06.mp3,pending
+word,plus-fabric-and-accessories-07,A2,Мээлей,Суук болгондуктан мээлей кийдим.,перчатка,glove,word-plus-fabric-and-accessories-07.mp3,pending
+word,plus-ordering-01,A2,Буюртма,Кызматкер буюртмабызды алды.,заказ,order,word-plus-ordering-01.mp3,pending
+word,plus-ordering-02,A2,Тамак-аш тизмеси,Тамак-аш тизмесин карадык.,меню,menu,word-plus-ordering-02.mp3,pending
+word,plus-ordering-03,A2,Суусундук,Кайсы суусундукту каалайсыз?,напиток,beverage,word-plus-ordering-03.mp3,pending
+word,plus-ordering-04,A2,Салат,Жашылчадан салат жасадым.,салат,salad,word-plus-ordering-04.mp3,pending
+word,plus-ordering-05,A2,Камыр,Боорсокко камыр жуурудук.,тесто,dough,word-plus-ordering-05.mp3,pending
+word,plus-ordering-06,A2,Таттуу,Бул таттуу токоч экен.,сладкий; десерт,sweet; dessert,word-plus-ordering-06.mp3,pending
+word,plus-ordering-07,A2,Эсеп,Эсепти алып келиңизчи.,счёт,"bill, account",word-plus-ordering-07.mp3,pending
+word,plus-meals-01,A2,Эртең мененки тамак,Эртең мененки тамак саат сегизде даяр.,завтрак,breakfast,word-plus-meals-01.mp3,pending
+word,plus-meals-02,A2,Түшкү тамак,Түшкү тамакка шорпо ичтим.,обед,lunch,word-plus-meals-02.mp3,pending
+word,plus-meals-03,A2,Кечки тамак,Кечки тамакты чогуу жедик.,ужин,dinner,word-plus-meals-03.mp3,pending
+word,plus-meals-04,A2,Ботко,Бала ботко жеп жатат.,каша,porridge,word-plus-meals-04.mp3,pending
+word,plus-meals-05,A2,Куурулган,Куурулган картошка алдым.,жареный,fried,word-plus-meals-05.mp3,pending
+word,plus-meals-06,A2,Бышкан,Бышкан алманы танда.,"приготовленный, спелый","cooked, ripe",word-plus-meals-06.mp3,pending
+word,plus-meals-07,A2,Жаңгак,Салатка жаңгак коштук.,орех,nut,word-plus-meals-07.mp3,pending
+word,plus-table-manners-01,A2,Тамагыңыз таттуу болсун!,Кызматкер «Тамагыңыз таттуу болсун!» деди.,приятного аппетита,enjoy your meal,word-plus-table-manners-01.mp3,pending
+word,plus-table-manners-02,A2,Ооз тийиңиз,Боорсоктон ооз тийиңиз.,"попробуйте, отведайте",please have a taste,word-plus-table-manners-02.mp3,pending
+word,plus-table-manners-03,A2,Куюп бериңизчи,Мага бир чыны чай куюп бериңизчи.,"налейте, пожалуйста",please pour some,word-plus-table-manners-03.mp3,pending
+word,plus-table-manners-04,A2,Алып келиңизчи,Дагы бир табак алып келиңизчи.,"принесите, пожалуйста",please bring it,word-plus-table-manners-04.mp3,pending
+word,plus-table-manners-05,A2,Даяр,Түшкү тамак даяр.,готовый,ready,word-plus-table-manners-05.mp3,pending
+word,plus-table-manners-06,A2,Ачка,"Жолдон келсем, ачка экенмин.",голодный,hungry,word-plus-table-manners-06.mp3,pending
+word,plus-table-manners-07,A2,Суусоо,Көп жүрүп суусадык.,хотеть пить,to be thirsty,word-plus-table-manners-07.mp3,pending
+word,plus-public-transport-01,A2,Багыт,Бул автобус кайсы багытка барат?,направление,direction,word-plus-public-transport-01.mp3,pending
+word,plus-public-transport-02,A2,Каттам,Бул каттам базарга барат.,"маршрут, рейс","route, service",word-plus-public-transport-02.mp3,pending
+word,plus-public-transport-03,A2,Жол кире,Жол кирени карта менен төлөдүм.,плата за проезд,fare,word-plus-public-transport-03.mp3,pending
+word,plus-public-transport-04,A2,Түшүү,Кийинки аялдамадан түшөм.,"выходить, спускаться","to get off, to descend",word-plus-public-transport-04.mp3,pending
+word,plus-public-transport-05,A2,Токтоочу жай,Автобустун токтоочу жайына бар.,"место остановки, стоянка","stop, parking place",word-plus-public-transport-05.mp3,pending
+word,plus-public-transport-06,A2,Күтүү,Автобусту он мүнөт күттүм.,ждать,to wait,word-plus-public-transport-06.mp3,pending
+word,plus-public-transport-07,A2,Кечигүү,Автобус кечигип келди.,опаздывать,to be late,word-plus-public-transport-07.mp3,pending
+word,plus-street-directions-01,A2,Кесилиш,Кесилиште светофор бар.,перекрёсток,intersection,word-plus-street-directions-01.mp3,pending
+word,plus-street-directions-02,A2,Бурулуу,Оң жакка бурулуңуз.,поворачивать,to turn,word-plus-street-directions-02.mp3,pending
+word,plus-street-directions-03,A2,Өтүү,Көчөдөн өткөндө эки жакты кара.,"переходить, проходить","to cross, to pass",word-plus-street-directions-03.mp3,pending
+word,plus-street-directions-04,A2,Көпүрө,Көпүрөдөн жөө өттүк.,мост,bridge,word-plus-street-directions-04.mp3,pending
+word,plus-street-directions-05,A2,Тротуар,Тротуар менен басып барыңыз.,тротуар,"pavement, sidewalk",word-plus-street-directions-05.mp3,pending
+word,plus-street-directions-06,A2,Жөө,Мектепке жөө барам.,пешком,on foot,word-plus-street-directions-06.mp3,pending
+word,plus-street-directions-07,A2,Белги,Жол белгисин караңыз.,"знак, метка","sign, mark",word-plus-street-directions-07.mp3,pending
+word,plus-travel-details-01,A2,Сапар,Сапарга эртең чыгабыз.,"поездка, путешествие","journey, trip",word-plus-travel-details-01.mp3,pending
+word,plus-travel-details-02,A2,Жүк,Жүгүмдү автобуска жүктөдүм.,"багаж, груз","luggage, cargo",word-plus-travel-details-02.mp3,pending
+word,plus-travel-details-03,A2,Чемодан,Чемоданды бөлмөгө алып чыктым.,чемодан,suitcase,word-plus-travel-details-03.mp3,pending
+word,plus-travel-details-04,A2,Жол башчы,Жол башчы бизге шаарды көрсөттү.,"проводник, гид",guide,word-plus-travel-details-04.mp3,pending
+word,plus-travel-details-05,A2,Карта,Картадан мейманкананы таптым.,карта,map,word-plus-travel-details-05.mp3,pending
+word,plus-travel-details-06,A2,Кербен,Кербен тоолор аркылуу өттү.,караван,caravan,word-plus-travel-details-06.mp3,pending
+word,plus-travel-details-07,A2,Темир жол,Темир жол менен саякаттадык.,железная дорога,railway,word-plus-travel-details-07.mp3,pending
+word,plus-hotel-stay-01,A2,Бош бөлмө,Бош бөлмө барбы?,свободный номер,vacant room,word-plus-hotel-stay-01.mp3,pending
+word,plus-hotel-stay-02,A2,Эки кишилик,Эки кишилик бөлмө алабыз.,двухместный,for two people,word-plus-hotel-stay-02.mp3,pending
+word,plus-hotel-stay-03,A2,Кабат,Бөлмөбүз экинчи кабатта.,этаж,"floor, storey",word-plus-hotel-stay-03.mp3,pending
+word,plus-hotel-stay-04,A2,Лифт,Лифт оң жакта.,лифт,"lift, elevator",word-plus-hotel-stay-04.mp3,pending
+word,plus-hotel-stay-05,A2,Кызматкер,Кызматкер ачкычты берди.,сотрудник,staff member,word-plus-hotel-stay-05.mp3,pending
+word,plus-hotel-stay-06,A2,Катталуу,Биз түштөн кийин катталдык.,регистрироваться,"to register, check in",word-plus-hotel-stay-06.mp3,pending
+word,plus-hotel-stay-07,A2,Алдын ала,Бөлмөнү алдын ала алдык.,заранее,in advance,word-plus-hotel-stay-07.mp3,pending
+word,plus-weather-watch-01,A2,Туман,Эртең менен туман түшүптүр.,туман,fog,word-plus-weather-watch-01.mp3,pending
+word,plus-weather-watch-02,A2,Чагылган,Асманда чагылган чартылдады.,молния,lightning,word-plus-weather-watch-02.mp3,pending
+word,plus-weather-watch-03,A2,Мөндүр,Түштө мөндүр жаады.,град,hail,word-plus-weather-watch-03.mp3,pending
+word,plus-weather-watch-04,A2,Сел,Катуу жаандан кийин сел жүрдү.,селевой поток,mudflow,word-plus-weather-watch-04.mp3,pending
+word,plus-weather-watch-05,A2,Нымдуу,Жаандан кийин жер нымдуу.,влажный,"damp, humid",word-plus-weather-watch-05.mp3,pending
+word,plus-weather-watch-06,A2,Кургак,Бул жердин топурагы кургак.,сухой,dry,word-plus-weather-watch-06.mp3,pending
+word,plus-weather-watch-07,A2,Божомол,Аба ырайынын божомолун карадым.,"прогноз, предположение","forecast, prediction",word-plus-weather-watch-07.mp3,pending
+word,plus-landscape-01,A2,Тоо,Алыстан бийик тоо көрүндү.,гора,mountain,word-plus-landscape-01.mp3,pending
+word,plus-landscape-02,A2,Дөң,Балдар дөңгө чыгышты.,холм,hill,word-plus-landscape-02.mp3,pending
+word,plus-landscape-03,A2,Өрөөн,Өрөөндө айылдар бар.,долина,valley,word-plus-landscape-03.mp3,pending
+word,plus-landscape-04,A2,Дарыя,Дарыядан көпүрө аркылуу өттүк.,река,river,word-plus-landscape-04.mp3,pending
+word,plus-landscape-05,A2,Көл,Жайында көлгө барабыз.,озеро,lake,word-plus-landscape-05.mp3,pending
+word,plus-landscape-06,A2,Булак,Булактын суусу салкын.,родник,spring,word-plus-landscape-06.mp3,pending
+word,plus-landscape-07,A2,Токой,Токойдо куштар сайрайт.,лес,forest,word-plus-landscape-07.mp3,pending
+word,plus-plants-01,A2,Дарак,Дарактын көлөкөсүнө отурдук.,дерево,tree,word-plus-plants-01.mp3,pending
+word,plus-plants-02,A2,Жалбырак,Күзүндө жалбырактар саргаят.,лист растения,leaf,word-plus-plants-02.mp3,pending
+word,plus-plants-03,A2,Гүл,Бакчада кызыл гүл ачылды.,цветок,flower,word-plus-plants-03.mp3,pending
+word,plus-plants-04,A2,Чөп,Жамгырдан кийин чөп өстү.,трава,grass,word-plus-plants-04.mp3,pending
+word,plus-plants-05,A2,Бутак,Куш бутакка конду.,ветка,branch,word-plus-plants-05.mp3,pending
+word,plus-plants-06,A2,Көчөт,Бакчага көчөт отургуздук.,саженец,sapling,word-plus-plants-06.mp3,pending
+word,plus-plants-07,A2,Бакча,Бакчада алма бышты.,сад,garden,word-plus-plants-07.mp3,pending
+word,plus-wild-animals-01,A2,Илбирс,Илбирс бийик тоолордо жашайт.,снежный барс,snow leopard,word-plus-wild-animals-01.mp3,pending
+word,plus-wild-animals-02,A2,Аркар,Аркарды алыстан көрүштү.,архар,argali sheep,word-plus-wild-animals-02.mp3,pending
+word,plus-wild-animals-03,A2,Карышкыр,Карышкыр түнкүсүн улуйт.,волк,wolf,word-plus-wild-animals-03.mp3,pending
+word,plus-wild-animals-04,A2,Түлкү,Түлкү бадалдын арасына кирди.,лиса,fox,word-plus-wild-animals-04.mp3,pending
+word,plus-wild-animals-05,A2,Аюу,Аюунун изин көрдүк.,медведь,bear,word-plus-wild-animals-05.mp3,pending
+word,plus-wild-animals-06,A2,Коён,Коён бадалдан секирип чыкты.,"заяц, кролик","hare, rabbit",word-plus-wild-animals-06.mp3,pending
+word,plus-wild-animals-07,A2,Бүркүт,Тоонун үстүнөн бүркүт учту.,беркут,golden eagle,word-plus-wild-animals-07.mp3,pending
+word,plus-at-the-clinic-01,A2,Ден соолук,Ден соолукка көңүл буруу керек.,здоровье,health,word-plus-at-the-clinic-01.mp3,pending
+word,plus-at-the-clinic-02,A2,Жөтөл,Жөтөл эки күн мурда башталды.,кашель,cough,word-plus-at-the-clinic-02.mp3,pending
+word,plus-at-the-clinic-03,A2,Баш айлануу,Ордунан турганда башы айланды.,головокружение,dizziness,word-plus-at-the-clinic-03.mp3,pending
+word,plus-at-the-clinic-04,A2,Тамактын оорушу,Тамагым ооруп жатат.,боль в горле,sore throat,word-plus-at-the-clinic-04.mp3,pending
+word,plus-at-the-clinic-05,A2,Мурун бүтүү,Мурдум бүтүп калды.,заложенность носа,blocked nose,word-plus-at-the-clinic-05.mp3,pending
+word,plus-at-the-clinic-06,A2,Белги берүү,"Абалыңыз өзгөрсө, бизге белги бериңиз.","подавать сигнал, давать знать","to signal, to let someone know",word-plus-at-the-clinic-06.mp3,pending
+word,plus-at-the-clinic-07,A2,Дем алуу,Ал терең дем алды.,"дышать, дыхание","to breathe, breathing",word-plus-at-the-clinic-07.mp3,pending
+word,plus-body-parts-01,A2,Бут,Оң бутум ооруп калды.,"нога, ступня","leg, foot",word-plus-body-parts-01.mp3,pending
+word,plus-body-parts-02,A2,Тизе,Ал тизесин акырын бүктү.,колено,knee,word-plus-body-parts-02.mp3,pending
+word,plus-body-parts-03,A2,Ийин,Сумканы ийиниме илдим.,плечо,shoulder,word-plus-body-parts-03.mp3,pending
+word,plus-body-parts-04,A2,Кулак,Сол кулагым ооруп жатат.,ухо,ear,word-plus-body-parts-04.mp3,pending
+word,plus-body-parts-05,A2,Мурун,Бала мурдун сүрттү.,нос,nose,word-plus-body-parts-05.mp3,pending
+word,plus-body-parts-06,A2,Моюн,Моюнума жоолук салдым.,шея,neck,word-plus-body-parts-06.mp3,pending
+word,plus-body-parts-07,A2,Манжа,Манжамды көрсөттүм.,палец,"finger, toe",word-plus-body-parts-07.mp3,pending
+word,plus-occupations-01,A2,Куруучу,Куруучу үй салып жатат.,строитель,builder,word-plus-occupations-01.mp3,pending
+word,plus-occupations-02,A2,Сатуучу,Сатуучу бааны айтты.,продавец,salesperson,word-plus-occupations-02.mp3,pending
+word,plus-occupations-03,A2,Ашпозчу,Ашпозчу шорпо жасады.,повар,cook,word-plus-occupations-03.mp3,pending
+word,plus-occupations-04,A2,Тигүүчү,Тигүүчү күрмөнү оңдоду.,"портной, швея",tailor,word-plus-occupations-04.mp3,pending
+word,plus-occupations-05,A2,Багбан,Багбан көчөттөрдү сугарды.,садовник,gardener,word-plus-occupations-05.mp3,pending
+word,plus-occupations-06,A2,Кабарчы,Кабарчы маек алды.,репортёр,reporter,word-plus-occupations-06.mp3,pending
+word,plus-occupations-07,A2,Эсепчи,Эсепчи төлөмдөрдү текшерди.,бухгалтер,accountant,word-plus-occupations-07.mp3,pending
+word,plus-working-day-01,A2,Иш,Бүгүн иш көп.,"работа, дело","work, task",word-plus-working-day-01.mp3,pending
+word,plus-working-day-02,A2,Ишкана,Ишкана шаар четинде жайгашкан.,предприятие,"enterprise, company",word-plus-working-day-02.mp3,pending
+word,plus-working-day-03,A2,Кесип,Кайсы кесипти тандадың?,профессия,profession,word-plus-working-day-03.mp3,pending
+word,plus-working-day-04,A2,Милдет,Бул биздин негизги милдетибиз.,обязанность,duty,word-plus-working-day-04.mp3,pending
+word,plus-working-day-05,A2,Жыйын,Жыйында жаңы планды талкууладык.,собрание,meeting,word-plus-working-day-05.mp3,pending
+word,plus-working-day-06,A2,Тыныгуу,Түштө кыска тыныгуу болот.,перерыв; отдыхать,break; to rest,word-plus-working-day-06.mp3,pending
+word,plus-working-day-07,A2,Айлык,Айлыгымды айдын аягында алам.,месячная зарплата,monthly salary,word-plus-working-day-07.mp3,pending
+word,plus-personal-routine-01,A2,Жуу,Идиштерди жуу керек.,мыть,to wash,word-plus-personal-routine-01.mp3,pending
+word,plus-personal-routine-02,A2,Жыйноо,Бөлмөмдү жыйнап бүттүм.,"собирать, убирать","to gather, to tidy",word-plus-personal-routine-02.mp3,pending
+word,plus-personal-routine-03,A2,Бышыруу,Бүгүн күрүч бышырабыз.,"готовить, варить",to cook,word-plus-personal-routine-03.mp3,pending
+word,plus-personal-routine-04,A2,Кесүү,Нанды кесип берчи.,резать,to cut,word-plus-personal-routine-04.mp3,pending
+word,plus-personal-routine-05,A2,Аралаштыруу,Камырды жакшылап аралаштыр.,перемешивать,"to mix, stir",word-plus-personal-routine-05.mp3,pending
+word,plus-personal-routine-06,A2,Сугаруу,Кечинде гүлдөрдү сугарам.,поливать,to water,word-plus-personal-routine-06.mp3,pending
+word,plus-personal-routine-07,A2,Илүү,Күрмөмдү эшиктин жанына илдим.,вешать,to hang,word-plus-personal-routine-07.mp3,pending
+word,plus-phone-use-01,A2,Телефон,Телефонум сумкамда калды.,телефон,phone,word-plus-phone-use-01.mp3,pending
+word,plus-phone-use-02,A2,Билдирүү,Билдирүү түшкү маалда келди.,"сообщение, уведомление","message, notification",word-plus-phone-use-02.mp3,pending
+word,plus-phone-use-03,A2,Чалуу,Кечинде апама чалам.,звонить,to call,word-plus-phone-use-03.mp3,pending
+word,plus-phone-use-04,A2,Жөнөтүү,Катты бүгүн жөнөттүм.,отправлять,to send,word-plus-phone-use-04.mp3,pending
+word,plus-phone-use-05,A2,Экран,Экрандын жарыгын азайттым.,экран,screen,word-plus-phone-use-05.mp3,pending
+word,plus-phone-use-06,A2,Кубаттагыч,Кубаттагычты үйгө калтырдым.,зарядное устройство,charger,word-plus-phone-use-06.mp3,pending
+word,plus-phone-use-07,A2,Түймө,Телефондун капталындагы түймөнү бас.,кнопка,button,word-plus-phone-use-07.mp3,pending
+word,plus-digital-basics-01,A2,Компьютер,Компьютерге текст тердим.,компьютер,computer,word-plus-digital-basics-01.mp3,pending
+word,plus-digital-basics-02,A2,Баскычтоп,Баскычтоп менен атымды жаздым.,клавиатура,keyboard,word-plus-digital-basics-02.mp3,pending
+word,plus-digital-basics-03,A2,Чычкан,Чычкан менен сүрөттү танда.,компьютерная мышь,computer mouse,word-plus-digital-basics-03.mp3,pending
+word,plus-digital-basics-04,A2,Файл,Бул файлды ача аласызбы?,файл,file,word-plus-digital-basics-04.mp3,pending
+word,plus-digital-basics-05,A2,Папка,Сүрөттөрдү жаңы папкага салдым.,папка,folder,word-plus-digital-basics-05.mp3,pending
+word,plus-digital-basics-06,A2,Шилтеме,Шилтемени досума жөнөттүм.,ссылка,link,word-plus-digital-basics-06.mp3,pending
+word,plus-digital-basics-07,A2,Сырсөз,Сырсөзүңдү башка кишиге айтпа.,пароль,password,word-plus-digital-basics-07.mp3,pending
+word,plus-seasons-01,A2,Мезгил,Күз — салкын мезгил.,"период, сезон","season, period",word-plus-seasons-01.mp3,pending
+word,plus-seasons-02,A2,Жаз,Жазда күн жылый баштайт.,весна,spring,word-plus-seasons-02.mp3,pending
+word,plus-seasons-03,A2,Жай,Жайында көлгө барабыз.,лето,summer,word-plus-seasons-03.mp3,pending
+word,plus-seasons-04,A2,Күз,Күзүндө жалбырактар саргаят.,осень,autumn,word-plus-seasons-04.mp3,pending
+word,plus-seasons-05,A2,Кыш,Кышында кар көп жаайт.,зима,winter,word-plus-seasons-05.mp3,pending
+word,plus-seasons-06,A2,Жыл,Бул жылы кыргызча окуй баштадым.,год,year,word-plus-seasons-06.mp3,pending
+word,plus-seasons-07,A2,Календарь,Календардан майрам күнүн карадым.,календарь,calendar,word-plus-seasons-07.mp3,pending
+word,plus-relative-time-01,A2,Адегенде,Адегенде катты оку.,сначала,first of all,word-plus-relative-time-01.mp3,pending
+word,plus-relative-time-02,A2,Анан,"Сабак бүттү, анан үйгө бардык.","потом, затем",then,word-plus-relative-time-02.mp3,pending
+word,plus-relative-time-03,A2,Көп өтпөй,Көп өтпөй автобус келди.,вскоре,soon afterwards,word-plus-relative-time-03.mp3,pending
+word,plus-relative-time-04,A2,Дайыма,Эшикти дайыма жаап кетем.,всегда,always,word-plus-relative-time-04.mp3,pending
+word,plus-relative-time-05,A2,Кээде,Кээде мектепке жөө барам.,иногда,sometimes,word-plus-relative-time-05.mp3,pending
+word,plus-relative-time-06,A2,Өз убагында,Автобус өз убагында келди.,вовремя,on time,word-plus-relative-time-06.mp3,pending
+word,plus-hospitality-01,A2,Дасторкон,Дасторконго нан менен май койдук.,"накрытый стол, скатерть","table spread, tablecloth",word-plus-hospitality-01.mp3,pending
+word,plus-hospitality-02,A2,Төр,Чоң энем төрдө отурат.,почётное место,place of honor,word-plus-hospitality-02.mp3,pending
+word,plus-hospitality-03,A2,Конок тосуу,Жекшембиде конок тостук.,принимать гостей,to welcome guests,word-plus-hospitality-03.mp3,pending
+word,plus-hospitality-04,A2,Бата,Чоң ата бата берди.,благословение,blessing,word-plus-hospitality-04.mp3,pending
+word,plus-hospitality-05,A2,Сый,Кожоюн конокко сый көрсөттү.,"почёт, уважение, угощение","honor, respect, treat",word-plus-hospitality-05.mp3,pending
+word,plus-hospitality-06,A2,Белек,Досума китеп белек кылдым.,подарок,gift,word-plus-hospitality-06.mp3,pending
+word,plus-hospitality-07,A2,Салт,Конокту жылуу тосуу — жакшы салт.,"обычай, традиция","custom, tradition",word-plus-hospitality-07.mp3,pending
+word,plus-crafts-01,A2,Кийиз,Кийизден баш кийим жасашат.,войлок,felt,word-plus-crafts-01.mp3,pending
+word,plus-crafts-02,A2,Шырдак,Үйгө кызыл шырдак салдык.,войлочный ковёр с орнаментом,patterned felt carpet,word-plus-crafts-02.mp3,pending
+word,plus-crafts-03,A2,Оймо,Шырдактын оймосу кооз.,"узор, орнамент","ornament, pattern",word-plus-crafts-03.mp3,pending
+word,plus-crafts-04,A2,Өрмөк,Чебер өрмөк менен иштейт.,ткацкий станок; ткачество,loom; weaving,word-plus-crafts-04.mp3,pending
+word,plus-crafts-05,A2,Кол өнөрчүлүк,Мектепте кол өнөрчүлүк көргөзмөсү болду.,ремесло,handicraft,word-plus-crafts-05.mp3,pending
+word,plus-crafts-06,A2,Чебер,Чебер жаштарга шырдак жасоону көрсөттү.,мастер,artisan,word-plus-crafts-06.mp3,pending
+word,plus-crafts-07,A2,Боз үй,Боз үйдүн түндүгү ачылды.,юрта,yurt,word-plus-crafts-07.mp3,pending
+word,plus-emotions-regular-01,A2,Сүйүнүү,Жакшы кабарды укканда сүйүндүм.,радоваться,to be glad,word-plus-emotions-regular-01.mp3,pending
+word,plus-emotions-regular-02,A2,Таң калуу,Ал жыйынтыкка таң калды.,удивляться,to be surprised,word-plus-emotions-regular-02.mp3,pending
+word,plus-emotions-regular-03,A2,Кыжырдануу,Узак күткөндө кыжырдандым.,раздражаться,to get irritated,word-plus-emotions-regular-03.mp3,pending
+word,plus-emotions-regular-04,A2,Сагынуу,Айылымды сагындым.,скучать по кому-либо,to miss someone,word-plus-emotions-regular-04.mp3,pending
+word,plus-emotions-regular-05,A2,Тынчсыздануу,Сынак алдында тынчсыздандым.,волноваться,to worry,word-plus-emotions-regular-05.mp3,pending
+word,plus-emotions-regular-06,A2,Уялуу,Көпчүлүктүн алдында сүйлөгөндөн уялды.,"стыдиться, смущаться","to feel ashamed, shy",word-plus-emotions-regular-06.mp3,pending
+word,plus-emotions-regular-07,A2,Кызыгуу,Мен тарыхка кызыгам.,интересоваться,to be interested,word-plus-emotions-regular-07.mp3,pending
+word,plus-plans-and-intentions-01,A2,План,Эртеңки планды талкуулайлы.,план,plan,word-plus-plans-and-intentions-01.mp3,pending
+word,plus-plans-and-intentions-02,A2,Максат,Менин максатым — кыргызча сүйлөө.,цель,goal,word-plus-plans-and-intentions-02.mp3,pending
+word,plus-plans-and-intentions-03,A2,Жолугуу,Биз китепканада жолугуштук.,встречаться,to meet,word-plus-plans-and-intentions-03.mp3,pending
+word,plus-plans-and-intentions-04,A2,Даярдануу,Мен сынакка даярданып жатам.,готовиться,to prepare,word-plus-plans-and-intentions-04.mp3,pending
+word,plus-plans-and-intentions-05,A2,Бош,Эртең түштөн кийин бошмун.,"свободный, пустой","free, empty",word-plus-plans-and-intentions-05.mp3,pending
+word,plus-plans-and-intentions-06,A2,Чакырык,Бизге иш-чарага чакырык келди.,"призыв, приглашение","invitation, appeal",word-plus-plans-and-intentions-06.mp3,pending
+word,plus-plans-and-intentions-07,A2,Күтүүсүз,Жолугушууга күтүүсүз конок келди.,"неожиданный, неожиданно","unexpected, unexpectedly",word-plus-plans-and-intentions-07.mp3,pending
+word,plus-opinion-01,B1,Пикир,Бул окуя тууралуу пикириң кандай?,мнение,opinion,word-plus-opinion-01.mp3,pending
+word,plus-opinion-02,B1,Көз караш,Биздин көз карашыбыз айырмаланат.,точка зрения,point of view,word-plus-opinion-02.mp3,pending
+word,plus-opinion-03,B1,Менимче,"Менимче, бул жакшы сунуш.",по-моему,in my opinion,word-plus-opinion-03.mp3,pending
+word,plus-opinion-04,B1,Талкуу,Талкууга баары катышты.,обсуждение,discussion,word-plus-opinion-04.mp3,pending
+word,plus-opinion-05,B1,Макул болуу,Мен бул пикирге макул болдум.,соглашаться,to agree,word-plus-opinion-05.mp3,pending
+word,plus-opinion-06,B1,Каршы чыгуу,Ал сунуштун бир бөлүгүнө каршы чыкты.,"возражать, выступать против","to object, oppose",word-plus-opinion-06.mp3,pending
+word,plus-opinion-07,B1,Калыс,Ал талашта калыс болууга аракет кылды.,беспристрастный,impartial,word-plus-opinion-07.mp3,pending
+word,plus-explaining-01,B1,Себеп,Кечиккенимдин себебин түшүндүрдүм.,причина,"reason, cause",word-plus-explaining-01.mp3,pending
+word,plus-explaining-02,B1,Натыйжа,Эмгегимдин натыйжасын көрдүм.,"результат, следствие","result, consequence",word-plus-explaining-02.mp3,pending
+word,plus-explaining-03,B1,Анткени,"Мен үйдө калдым, анткени күн суук болду.",потому что,because,word-plus-explaining-03.mp3,pending
+word,plus-explaining-04,B1,Ошондуктан,"Жол жабылды, ошондуктан автобус кечикти.",поэтому,therefore,word-plus-explaining-04.mp3,pending
+word,plus-explaining-05,B1,Далил,Бул пикирге далил келтир.,"доказательство, довод","evidence, proof",word-plus-explaining-05.mp3,pending
+word,plus-explaining-06,B1,Түшүндүрүү,Ал жоопту мисал менен түшүндүрдү.,объяснять,to explain,word-plus-explaining-06.mp3,pending
+word,plus-explaining-07,B1,Негиздөө,Мугалим сунушубузду негиздөөнү суранды.,обосновывать,to justify,word-plus-explaining-07.mp3,pending
+word,plus-comparing-01,B1,Салыштыруу,Биз эки сунушту салыштырдык.,сравнивать,to compare,word-plus-comparing-01.mp3,pending
+word,plus-comparing-02,B1,Айырма,Эки баанын айырмасы чоң.,разница,difference,word-plus-comparing-02.mp3,pending
+word,plus-comparing-03,B1,Окшош,Бул эки оймо абдан окшош.,похожий,similar,word-plus-comparing-03.mp3,pending
+word,plus-comparing-04,B1,Артыкчылык,Бул жолдун негизги артыкчылыгы — жакындыгы.,преимущество,advantage,word-plus-comparing-04.mp3,pending
+word,plus-comparing-05,B1,Кемчилик,Бул пландын бир кемчилиги бар.,недостаток,"drawback, shortcoming",word-plus-comparing-05.mp3,pending
+word,plus-comparing-06,B1,Ыңгайлуу,Автобус менен баруу ыңгайлуу.,удобный,"convenient, comfortable",word-plus-comparing-06.mp3,pending
+word,plus-comparing-07,B1,Караганда,Бул жол тигил жолго караганда кыска.,"по сравнению с, чем","compared with, than",word-plus-comparing-07.mp3,pending
+word,plus-despite-01,B1,Карабастан,Жамгырга карабастан сейилге чыктык.,несмотря на,despite,word-plus-despite-01.mp3,pending
+word,plus-despite-02,B1,Ошентсе да,"Күн суук болду. Ошентсе да, алар келишти.",тем не менее,nevertheless,word-plus-despite-02.mp3,pending
+word,plus-despite-03,B1,Тескерисинче,"Бул жол алыс эмес. Тескерисинче, ал жакын.",наоборот,on the contrary,word-plus-despite-03.mp3,pending
+word,plus-despite-04,B1,Деген менен,"Жол кыска. Деген менен, анда адамдар көп.","тем не менее, хотя","even so, nevertheless",word-plus-despite-04.mp3,pending
+word,plus-despite-05,B1,Сыяктуу,Көл күзгү сыяктуу жылтырады.,"подобно, как","like, similar to",word-plus-despite-05.mp3,pending
+word,plus-despite-06,B1,Ордуна,Мен автобустун ордуна жөө барууну тандадым.,вместо,instead of,word-plus-despite-06.mp3,pending
+word,plus-despite-07,B1,Ошол эле учурда,"Жол кыска, ошол эле учурда кооз.",в то же время,at the same time,word-plus-despite-07.mp3,pending
+word,plus-organising-01,B1,Уюштуруу,Окуучулар китеп көргөзмөсүн уюштурушту.,организовывать,to organise,word-plus-organising-01.mp3,pending
+word,plus-organising-02,B1,Жылдыруу,Сынакты дүйшөмбүгө жылдырышты.,переносить,"to reschedule, shift",word-plus-organising-02.mp3,pending
+word,plus-organising-03,B1,Жокко чыгаруу,Катуу жаандан улам сейилди жокко чыгардык.,отменять,to cancel,word-plus-organising-03.mp3,pending
+word,plus-organising-04,B1,Макулдашуу,Жолугушуунун убактысын макулдаштык.,"согласовывать, договариваться",to agree on,word-plus-organising-04.mp3,pending
+word,plus-organising-05,B1,Эскертүү,Эртеңки сынакты алдын ала эскертип кой.,"предупреждать, напоминать","to warn, remind",word-plus-organising-05.mp3,pending
+word,plus-organising-06,B1,Кулактандыруу,Кулактандырууну эшикке илип коюшту.,объявление,"announcement, notice",word-plus-organising-06.mp3,pending
+word,plus-organising-07,B1,Ырастоо,Ал жолугушууга келерин ырастады.,подтверждать,to confirm,word-plus-organising-07.mp3,pending
+word,plus-career-01,B1,Келечек,Келечек тууралуу көп ойлоном.,будущее,future,word-plus-career-01.mp3,pending
+word,plus-career-02,B1,Адистик,Ал маалымат технологиялары боюнча адистик тандады.,специальность,specialisation,word-plus-career-02.mp3,pending
+word,plus-career-03,B1,Жөндөм,Анын тил үйрөнүүгө жөндөмү бар.,способность,ability,word-plus-career-03.mp3,pending
+word,plus-career-04,B1,Тажрыйба,Бул иштен көп тажрыйба алдым.,опыт,experience,word-plus-career-04.mp3,pending
+word,plus-career-05,B1,Мүмкүнчүлүк,Бул жаңы нерсе үйрөнүүгө мүмкүнчүлүк берет.,возможность,opportunity,word-plus-career-05.mp3,pending
+word,plus-career-06,B1,Тандоо,Кесип тандоо үчүн көп ойлондум.,"выбор, выбирать","choice, to choose",word-plus-career-06.mp3,pending
+word,plus-career-07,B1,Кеңеш,Мугалим мага жакшы кеңеш берди.,совет,advice,word-plus-career-07.mp3,pending
+word,plus-teamwork-01,B1,Жоопкерчилик,Бул иш үчүн жоопкерчилик мага жүктөлдү.,ответственность,responsibility,word-plus-teamwork-01.mp3,pending
+word,plus-teamwork-02,B1,Кызматташуу,Эки топ китепкана менен кызматташат.,сотрудничать,to cooperate,word-plus-teamwork-02.mp3,pending
+word,plus-teamwork-03,B1,Сунуш,Сунушту бүгүн талкуулайбыз.,предложение,proposal,word-plus-teamwork-03.mp3,pending
+word,plus-teamwork-04,B1,Чечим,Бул чечимди чогуу кабыл алдык.,решение,decision,word-plus-teamwork-04.mp3,pending
+word,plus-teamwork-05,B1,Бөлүштүрүү,Тапшырмаларды топторго бөлүштүрдүк.,распределять,"to allocate, distribute",word-plus-teamwork-05.mp3,pending
+word,plus-teamwork-06,B1,Мөөнөтүнөн мурда,Ишти мөөнөтүнөн мурда бүтүрдүк.,досрочно,ahead of the deadline,word-plus-teamwork-06.mp3,pending
+word,plus-teamwork-07,B1,Аткаруу,Ар ким өз тапшырмасын аткарды.,выполнять,to carry out,word-plus-teamwork-07.mp3,pending
+word,plus-community-park-01,B1,Таштанды,Таштандыларды жерге таштабагыла.,мусор,"litter, waste",word-plus-community-park-01.mp3,pending
+word,plus-community-park-02,B1,Таштанды челеги,Кире бериште таштанды челеги турат.,мусорный контейнер,waste bin,word-plus-community-park-02.mp3,pending
+word,plus-community-park-03,B1,Желим,Желим бөтөлкөнү кагаздан бөлдүк.,"пластик, клей","plastic, glue",word-plus-community-park-03.mp3,pending
+word,plus-community-park-04,B1,Бөлүп чогултуу,Кагазды жана желимди бөлүп чогултабыз.,собирать раздельно,to collect separately,word-plus-community-park-04.mp3,pending
+word,plus-community-park-05,B1,Кайра колдонуу,Бул баштыкты кайра колдонсо болот.,использовать повторно,to reuse,word-plus-community-park-05.mp3,pending
+word,plus-community-park-06,B1,Азайтуу,Сууну текке кетирүүнү азайталы.,"сокращать, уменьшать",to reduce,word-plus-community-park-06.mp3,pending
+word,plus-community-park-07,B1,Тазалык,Парктын тазалыгына көңүл буралы.,чистота,cleanliness,word-plus-community-park-07.mp3,pending
+word,plus-environment-01,B1,Айлана-чөйрө,Айлана-чөйрөнү коргоо керек.,окружающая среда,environment,word-plus-environment-01.mp3,pending
+word,plus-environment-02,B1,Булгануу,Суунун булгануусу балыктарга зыян келтирет.,"загрязнение, загрязняться","pollution, to become polluted",word-plus-environment-02.mp3,pending
+word,plus-environment-03,B1,Үнөмдөө,Сууну үнөмдөө үчүн кранды жап.,экономить,"to conserve, save",word-plus-environment-03.mp3,pending
+word,plus-environment-04,B1,Зыян,Таштанды жаныбарларга зыян келтирет.,"вред, ущерб","harm, damage",word-plus-environment-04.mp3,pending
+word,plus-environment-05,B1,Таасир,Аба ырайы өсүмдүктөргө таасир этет.,"влияние, впечатление","effect, impression",word-plus-environment-05.mp3,pending
+word,plus-environment-06,B1,Коргоо,Жапайы жаныбарларды коргошубуз керек.,защищать,to protect,word-plus-environment-06.mp3,pending
+word,plus-environment-07,B1,Корук,Коруктун эрежелерин түшүндүрүштү.,заповедник,nature reserve,word-plus-environment-07.mp3,pending
+word,plus-climate-and-change-01,B1,Климат,Тоолордо климат башкача.,климат,climate,word-plus-climate-and-change-01.mp3,pending
+word,plus-climate-and-change-02,B1,Өзгөрүү,Аба ырайындагы өзгөрүүнү байкадык.,"изменение, изменяться","change, to change",word-plus-climate-and-change-02.mp3,pending
+word,plus-climate-and-change-03,B1,Байкоо,Биз күн сайын аба ырайын байкайбыз.,"наблюдение, наблюдать","observation, to observe",word-plus-climate-and-change-03.mp3,pending
+word,plus-climate-and-change-04,B1,Көрсөткүч,Аптанын көрсөткүчтөрүн салыштырдык.,показатель,"indicator, reading",word-plus-climate-and-change-04.mp3,pending
+word,plus-climate-and-change-05,B1,Даража,Бүгүн аба он даражага чейин жылыйт.,градус; степень,"degree, level",word-plus-climate-and-change-05.mp3,pending
+word,plus-climate-and-change-06,B1,Эрүү,Күндүн жылуусунан кар эрий баштады.,таять,to melt,word-plus-climate-and-change-06.mp3,pending
+word,plus-climate-and-change-07,B1,Кургакчылык,Кургакчылыкта өсүмдүктөргө суу жетпейт.,засуха,drought,word-plus-climate-and-change-07.mp3,pending
+word,plus-news-01,B1,Маалымат булагы,Маалымат булагын кайра текшердик.,источник информации,source of information,word-plus-news-01.mp3,pending
+word,plus-news-02,B1,Маалымат,Жол тууралуу маалымат алдык.,информация,information,word-plus-news-02.mp3,pending
+word,plus-news-03,B1,Кабар,Жаңы кабарды уктуңбу?,"весть, сообщение","news, message",word-plus-news-03.mp3,pending
+word,plus-news-04,B1,Окуя,Бул окуя шаарда болгон.,"событие, рассказ","event, story",word-plus-news-04.mp3,pending
+word,plus-news-05,B1,Күбө,Окуя тууралуу күбө айтып берди.,свидетель,witness,word-plus-news-05.mp3,pending
+word,plus-news-06,B1,Тактоо,Автор датаны тактады.,уточнять,"to clarify, verify",word-plus-news-06.mp3,pending
+word,plus-news-07,B1,Божомолдоо,Кабарчы жыйынтыкты алдын ала божомолдоду.,"предполагать, прогнозировать","to predict, suppose",word-plus-news-07.mp3,pending
+word,plus-safe-internet-01,B1,Жеке маалымат,Жеке маалыматты ачык жарыялаба.,персональные данные,personal information,word-plus-safe-internet-01.mp3,pending
+word,plus-safe-internet-02,B1,Купуялык,Сайттын купуялык шарттарын окудум.,конфиденциальность,privacy,word-plus-safe-internet-02.mp3,pending
+word,plus-safe-internet-03,B1,Жасалма,Бул жасалма баракча экен.,"поддельный, искусственный","fake, artificial",word-plus-safe-internet-03.mp3,pending
+word,plus-safe-internet-04,B1,Ишенимдүү,Маалыматты ишенимдүү булактан ал.,надёжный,"trustworthy, reliable",word-plus-safe-internet-04.mp3,pending
+word,plus-safe-internet-05,B1,Жарыялоо,Китепкана жаңы жадыбал жарыялады.,"публиковать, объявлять","to publish, announce",word-plus-safe-internet-05.mp3,pending
+word,plus-safe-internet-06,B1,Жүктөп алуу,Документти жүктөп алдым.,скачивать,to download,word-plus-safe-internet-06.mp3,pending
+word,plus-safe-internet-07,B1,Бөлүшүү,Пайдалуу шилтемени топ менен бөлүштүм.,делиться,to share,word-plus-safe-internet-07.mp3,pending
+word,plus-devices-and-fixes-01,B1,Түзмөк,Бул түзмөк интернетке туташкан.,устройство,device,word-plus-devices-and-fixes-01.mp3,pending
+word,plus-devices-and-fixes-02,B1,Туташуу,Телефон тармакка туташты.,подключаться,to connect,word-plus-devices-and-fixes-02.mp3,pending
+word,plus-devices-and-fixes-03,B1,Жөндөө,Мен экрандын жарыгын жөндөдүм.,настраивать,"to configure, adjust",word-plus-devices-and-fixes-03.mp3,pending
+word,plus-devices-and-fixes-04,B1,Жаңыртуу,Программаны жаңыртууга убакыт келди.,"обновлять, обновление","to update, update",word-plus-devices-and-fixes-04.mp3,pending
+word,plus-devices-and-fixes-05,B1,Калыбына келтирүү,Өчүрүлгөн файлды калыбына келтирдим.,восстанавливать,to restore,word-plus-devices-and-fixes-05.mp3,pending
+word,plus-devices-and-fixes-06,B1,Сактоо,Документти сактап коюңуз.,"сохранять, хранить","to save, store",word-plus-devices-and-fixes-06.mp3,pending
+word,plus-devices-and-fixes-07,B1,Өчүрүү,Компьютерди өчүргөндөн кийин чык.,"выключать, удалять","to turn off, delete",word-plus-devices-and-fixes-07.mp3,pending
+word,plus-music-and-performance-01,B1,Комуз,Атам комуз чертет.,комуз,komuz,word-plus-music-and-performance-01.mp3,pending
+word,plus-music-and-performance-02,B1,Күү,Комузчу жаңы күү чертти.,"инструментальная пьеса, наигрыш",instrumental piece,word-plus-music-and-performance-02.mp3,pending
+word,plus-music-and-performance-03,B1,Ыр,Балдар майрамда ырдашты.,"песня, стихотворение","song, poem",word-plus-music-and-performance-03.mp3,pending
+word,plus-music-and-performance-04,B1,Комузчу,Комузчу сахнага чыкты.,комузист,komuz player,word-plus-music-and-performance-04.mp3,pending
+word,plus-music-and-performance-05,B1,Сахна,Сахнада үч киши турду.,сцена,stage,word-plus-music-and-performance-05.mp3,pending
+word,plus-music-and-performance-06,B1,Көрүүчү,Көрүүчүлөр кол чаап жатышты.,зритель,spectator,word-plus-music-and-performance-06.mp3,pending
+word,plus-music-and-performance-07,B1,Аткаруучу,Аткаруучу эски күү чертти.,исполнитель,performer,word-plus-music-and-performance-07.mp3,pending
+word,plus-stories-and-heritage-01,B1,Мурас,Элдин маданий мурасын сактоо керек.,"наследие, наследство","heritage, inheritance",word-plus-stories-and-heritage-01.mp3,pending
+word,plus-stories-and-heritage-02,B1,Эпос,Биз «Манас» эпосунан үзүндү окудук.,эпос,epic,word-plus-stories-and-heritage-02.mp3,pending
+word,plus-stories-and-heritage-03,B1,Манасчы,Манасчы эпостон үзүндү айтты.,исполнитель эпоса «Манас»,reciter of the Epic of Manas,word-plus-stories-and-heritage-03.mp3,pending
+word,plus-stories-and-heritage-04,B1,Уламыш,Бул көл тууралуу уламыш бар.,легенда,legend,word-plus-stories-and-heritage-04.mp3,pending
+word,plus-stories-and-heritage-05,B1,Үзүндү,Китептен кыска үзүндү окуп берди.,отрывок,excerpt,word-plus-stories-and-heritage-05.mp3,pending
+word,plus-stories-and-heritage-06,B1,Аңгеме,Аңгеменин аягы күтүүсүз болду.,рассказ,short story,word-plus-stories-and-heritage-06.mp3,pending
+word,plus-stories-and-heritage-07,B1,Манас айтуу,Ал бала кезинен Манас айтууга кызыккан.,исполнять эпос «Манас»,to recite the Manas epic,word-plus-stories-and-heritage-07.mp3,pending
+word,plus-tradition-and-holiday-01,B1,Майрам,Нооруз — жаз майрамы.,праздник,"festival, celebration",word-plus-tradition-and-holiday-01.mp3,pending
+word,plus-tradition-and-holiday-02,B1,Нооруз,Ноорузда эл майрамга чогулат.,"Нооруз, весенний праздник","Nooruz, spring festival",word-plus-tradition-and-holiday-02.mp3,pending
+word,plus-tradition-and-holiday-03,B1,Сүмөлөк,Сүмөлөктү чоң казанга бышырышат.,"сүмөлөк, блюдо из пророщенной пшеницы","sumolok, a sprouted-wheat dish",word-plus-tradition-and-holiday-03.mp3,pending
+word,plus-tradition-and-holiday-04,B1,Улуттук,Майрамда улуттук оюндар өттү.,национальный,national,word-plus-tradition-and-holiday-04.mp3,pending
+word,plus-tradition-and-holiday-05,B1,Каада,Бул каада айылда сакталып калган.,"обычай, обряд","custom, rite",word-plus-tradition-and-holiday-05.mp3,pending
+word,plus-tradition-and-holiday-06,B1,Өнөр,Анын комуз черткен өнөрү бар.,"искусство, мастерство","art, skill",word-plus-tradition-and-holiday-06.mp3,pending
+word,plus-tradition-and-holiday-07,B1,Муун,Бул ыр муундан муунга өтүп келет.,поколение,generation,word-plus-tradition-and-holiday-07.mp3,pending
+word,plus-past-experience-01,B1,Эстелик,Сапардан эстелик алып келдим.,"память, памятный предмет; памятник","memento, memorial",word-plus-past-experience-01.mp3,pending
+word,plus-past-experience-02,B1,Эскерүү,Балалыкты көп эскерем.,"воспоминание, вспоминать","recollection, to remember",word-plus-past-experience-02.mp3,pending
+word,plus-past-experience-03,B1,Кайтып келүү,Биз сапардан кечинде кайтып келдик.,возвращаться,to come back,word-plus-past-experience-03.mp3,pending
+word,plus-past-experience-04,B1,Унутуу,Мейманкананын дарегин унутуп калыпмын.,забывать,to forget,word-plus-past-experience-04.mp3,pending
+word,plus-past-experience-05,B1,Туш болуу,Жолдо күтүүсүз кыйынчылыкка туш болдук.,"сталкиваться, наталкиваться","to encounter, come across",word-plus-past-experience-05.mp3,pending
+word,plus-past-experience-06,B1,Жолугушуу,Бул жолугушуу эсимде калды.,встреча,"meeting, appointment",word-plus-past-experience-06.mp3,pending
+word,plus-past-experience-07,B1,Буга чейин,Буга чейин бул шаарга барган эмесмин.,"до этого, прежде","until now, before this",word-plus-past-experience-07.mp3,pending
+word,plus-navigating-a-change-01,B1,Тоскоолдук,Жолдо тоскоолдук бар.,"препятствие, помеха",obstacle,word-plus-navigating-a-change-01.mp3,pending
+word,plus-navigating-a-change-02,B1,Айланма жол,Автобус айланма жол менен кетти.,"объезд, окружная дорога","detour, bypass",word-plus-navigating-a-change-02.mp3,pending
+word,plus-navigating-a-change-03,B1,Башкача,Бул жерге башкача жол менен келдик.,"иначе, по-другому","differently, else",word-plus-navigating-a-change-03.mp3,pending
+word,plus-navigating-a-change-04,B1,Кезек,Билет алуу үчүн кезекке турдук.,"очередь, черёд","queue, turn",word-plus-navigating-a-change-04.mp3,pending
+word,plus-navigating-a-change-05,B1,Коопсуз,Бул жол жөө адамдар үчүн коопсуз.,безопасный,safe,word-plus-navigating-a-change-05.mp3,pending
+word,plus-navigating-a-change-06,B1,Жеткирүү,Автобус бизди айылга жеткирди.,"доставлять, довозить","to deliver, take someone somewhere",word-plus-navigating-a-change-06.mp3,pending
+word,plus-navigating-a-change-07,B1,Алмаштыруу,Жолдо автобусту алмаштырдык.,"менять, заменять","to change, replace",word-plus-navigating-a-change-07.mp3,pending
+word,plus-resolving-01,B1,Көйгөй,Бул көйгөйдү чогуу чечели.,проблема,problem,word-plus-resolving-01.mp3,pending
+word,plus-resolving-02,B1,Бузук,Мен бузук саатты дүкөнгө алып келдим.,"неисправный, испорченный","faulty, spoiled",word-plus-resolving-02.mp3,pending
+word,plus-resolving-03,B1,Сапат,Кездеменин сапаты жакшы экен.,качество,quality,word-plus-resolving-03.mp3,pending
+word,plus-resolving-04,B1,Шарт,Алмаштыруунун шартын түшүндүрүңүзчү.,условие,"condition, term",word-plus-resolving-04.mp3,pending
+word,plus-resolving-05,B1,Кепилдик,Бул буюмга бир жылдык кепилдик бар.,гарантия,"guarantee, warranty",word-plus-resolving-05.mp3,pending
+word,plus-resolving-06,B1,Өтүнүч,Сатуучу өтүнүчүмдү укту.,просьба,request,word-plus-resolving-06.mp3,pending
+word,plus-resolving-07,B1,Даттануу,Ал сапатына даттанды.,жаловаться,to complain,word-plus-resolving-07.mp3,pending
+word,plus-accounts-and-payments-01,B1,Төлөм,Төлөм бүгүн жасалды.,платёж,payment,word-plus-accounts-and-payments-01.mp3,pending
+word,plus-accounts-and-payments-02,B1,Которуу,Мен акчаны эсепке котордум.,переводить деньги или текст,"to transfer money, translate",word-plus-accounts-and-payments-02.mp3,pending
+word,plus-accounts-and-payments-03,B1,Валюта,Биз валютанын курсун сурадык.,валюта,currency,word-plus-accounts-and-payments-03.mp3,pending
+word,plus-accounts-and-payments-04,B1,Курс,Бүгүн доллардын курсу өзгөрдү.,курс обмена,exchange rate,word-plus-accounts-and-payments-04.mp3,pending
+word,plus-accounts-and-payments-05,B1,Комиссия,Которуу үчүн комиссия алынат.,"комиссия, сбор","commission, fee",word-plus-accounts-and-payments-05.mp3,pending
+word,plus-accounts-and-payments-06,B1,Жыйым,Кызмат үчүн жыйым төлөнөт.,"сбор, пошлина","levy, fee",word-plus-accounts-and-payments-06.mp3,pending
+word,plus-accounts-and-payments-07,B1,Дүмүрчөк,Төлөмдүн дүмүрчөгүн сактадым.,квитанция,"receipt, payment slip",word-plus-accounts-and-payments-07.mp3,pending
+word,plus-city-access-01,B1,Жеткиликтүү,Китепкана ар бир адамга жеткиликтүү болушу керек.,доступный,"accessible, available",word-plus-city-access-01.mp3,pending
+word,plus-city-access-02,B1,Шарт түзүү,Мектепте окууга жакшы шарт түзүлдү.,создавать условия,to make provision,word-plus-city-access-02.mp3,pending
+word,plus-city-access-03,B1,Өтмөк,Өтмөктөн акырын өтүңүз.,"переход, проход","crossing, passage",word-plus-city-access-03.mp3,pending
+word,plus-city-access-04,B1,Кире бериш,Кире бериш оң жакта.,"вход, место у входа",entrance,word-plus-city-access-04.mp3,pending
+word,plus-city-access-05,B1,Баскыч,Эшиктин алдында үч баскыч бар.,ступенька; клавиша,step; key,word-plus-city-access-05.mp3,pending
+word,plus-city-access-06,B1,Пандус,Кире беришке пандус коюлду.,пандус,ramp,word-plus-city-access-06.mp3,pending
+word,plus-city-access-07,B1,Көрсөтмө,"Көрсөтмөнү окуп, анан түймөнү бас.","инструкция, указание","instruction, direction",word-plus-city-access-07.mp3,pending
+word,plus-discussion-structure-01,B1,Мисалы,"Мисалы, жума күнү жолуксак болот.",например,for example,word-plus-discussion-structure-01.mp3,pending
+word,plus-discussion-structure-02,B1,Биринчиден,"Биринчиден, катты толук окуп чык.",во-первых,firstly,word-plus-discussion-structure-02.mp3,pending
+word,plus-discussion-structure-03,B1,Экинчиден,"Экинчиден, жолдун баасын билели.",во-вторых,secondly,word-plus-discussion-structure-03.mp3,pending
+word,plus-discussion-structure-04,B1,Демек,"Демек, биз эртерээк чыгышыбыз керек.","значит, следовательно","so, therefore",word-plus-discussion-structure-04.mp3,pending
+word,plus-discussion-structure-05,B1,Жыйынтыктап айтканда,"Жыйынтыктап айтканда, бул сунушту колдойм.",подводя итог,in summary,word-plus-discussion-structure-05.mp3,pending
+word,plus-discussion-structure-06,B1,Башкача айтканда,"Башкача айтканда, жолугушуу болбойт.",иными словами,in other words,word-plus-discussion-structure-06.mp3,pending
+word,plus-discussion-structure-07,B1,Басым жасоо,Ал сөзүндө коопсуздукка басым жасады.,делать акцент,to emphasise,word-plus-discussion-structure-07.mp3,pending
+word,plus-polite-nuance-01,B1,Эгер,"Эгер эрте келсең, чогуу барабыз.",если,if,word-plus-polite-nuance-01.mp3,pending
+word,plus-polite-nuance-02,B1,Мүмкүн болсо,"Мүмкүн болсо, терезени ачыңызчы.",если возможно,if possible,word-plus-polite-nuance-02.mp3,pending
+word,plus-polite-nuance-03,B1,Өтүнөм,Жоопту бүгүн жөнөтүүңүздү өтүнөм.,прошу вас,"I ask you, please",word-plus-polite-nuance-03.mp3,pending
+word,plus-polite-nuance-04,B1,Каршы болбосоңуз,"Каршы болбосоңуз, бул жерге отурсам болобу?",если вы не против,if you don’t mind,word-plus-polite-nuance-04.mp3,pending
+word,plus-polite-nuance-05,B1,Аргасыз болуу,Биз жамгырдан улам артка кайтууга аргасыз болдук.,быть вынужденным,to have no choice,word-plus-polite-nuance-05.mp3,pending
+word,plus-polite-nuance-06,B1,Туура келүү,Бүгүн эрте чыгууга туура келди.,подходить; приходиться,to fit; to have to,word-plus-polite-nuance-06.mp3,pending
+word,plus-polite-nuance-07,B1,Керек болгон учурда,Керек болгон учурда адистен жардам сурайбыз.,при необходимости,if necessary,word-plus-polite-nuance-07.mp3,pending
+word,plus-feelings-and-support-01,B1,Колдоо,Досторум мени колдошту.,"поддерживать, поддержка","to support, support",word-plus-feelings-and-support-01.mp3,pending
+word,plus-feelings-and-support-02,B1,Кайрат,Ал кыйын учурда кайрат көрсөттү.,"бодрость, мужество","courage, resolve",word-plus-feelings-and-support-02.mp3,pending
+word,plus-feelings-and-support-03,B1,Ишеним,Бул ийгилик мага ишеним берди.,"доверие, уверенность","trust, confidence",word-plus-feelings-and-support-03.mp3,pending
+word,plus-feelings-and-support-04,B1,Үмүт,Жакшы жыйынтыкка үмүтүм бар.,надежда,hope,word-plus-feelings-and-support-04.mp3,pending
+word,plus-feelings-and-support-05,B1,Көңүлү калуу,"Убада аткарылбай калып, көңүлү калды.",разочаровываться,to feel disappointed,word-plus-feelings-and-support-05.mp3,pending
+word,plus-feelings-and-support-06,B1,Боорукер,Биздин кошуна абдан боорукер киши.,"отзывчивый, сострадательный",compassionate,word-plus-feelings-and-support-06.mp3,pending
+word,plus-feelings-and-support-07,B1,Сабыр,Бул ишке көп сабыр керек.,терпение,patience,word-plus-feelings-and-support-07.mp3,pending
+npc,home-0,A1,Саламатсызбы! Менин атым Айжан.,,Здравствуйте! Меня зовут Айжан.,Hello! My name is Aizhan.,npc-home-0.mp3,pending
+npc,home-1,A1,Атыңыз ким?,,Как вас зовут?,What is your name?,npc-home-1.mp3,pending
+npc,home-2,A1,Таанышканыма кубанычтамын!,,Рада знакомству!,Nice to meet you!,npc-home-2.mp3,pending
+npc,market-0,A1,Саламатсызбы! Эмне аласыз?,,Здравствуйте! Что возьмёте?,Hello! What would you like?,npc-market-0.mp3,pending
+npc,market-1,A1,Мына суу.,,Вот вода.,Here is the water.,npc-market-1.mp3,pending
+npc,market-2,A1,Жыйырма сом.,,Двадцать сомов.,Twenty som.,npc-market-2.mp3,pending
+npc,cafe-0,A1,Саламатсызбы! Эмне ичесиз?,,Здравствуйте! Что будете пить?,Hello! What would you like to drink?,npc-cafe-0.mp3,pending
+npc,cafe-1,A1,Тамак аласызбы?,,Будете что-нибудь есть?,Would you like something to eat?,npc-cafe-1.mp3,pending
+npc,cafe-2,A1,Тамагыңыз даяр. Тамагыңыз таттуу болсун!,,Ваш заказ готов. Приятного аппетита!,Your order is ready. Enjoy your meal!,npc-cafe-2.mp3,pending
+npc,school-0,A1,Саламатсызбы! Сиз окуучусузбу?,,Здравствуйте! Вы ученик?,Hello! Are you a pupil?,npc-school-0.mp3,pending
+npc,school-1,A1,Сизде китеп барбы?,,У вас есть книга?,Do you have a book?,npc-school-1.mp3,pending
+npc,school-2,A1,Сурооңуз барбы?,,У вас есть вопрос?,Do you have a question?,npc-school-2.mp3,pending
+npc,clinic-0,A1,Саламатсызбы! Эмне болду?,,Здравствуйте! Что случилось?,Hello! What happened?,npc-clinic-0.mp3,pending
+npc,clinic-1,A1,Качантан бери?,,С каких пор?,Since when?,npc-clinic-1.mp3,pending
+npc,clinic-2,A1,"Келиңиз, текшерип көрөлү.",,Давайте вас осмотрим.,Let’s examine you.,npc-clinic-2.mp3,pending
+npc,library-0,A1,Кандай китеп издеп жатасыз?,,Какую книгу вы ищете?,What kind of book are you looking for?,npc-library-0.mp3,pending
+npc,library-1,A1,"Мына, бул китепти караңыз.",,"Вот, посмотрите эту книгу.","Here, take a look at this book.",npc-library-1.mp3,pending
+npc,library-2,A1,"Ооба, болот.",,"Да, можно.","Yes, you may.",npc-library-2.mp3,pending
+npc,park-0,A1,Бүгүн аба ырайы жакшы экен!,,Сегодня хорошая погода!,The weather is lovely today!,npc-park-0.mp3,pending
+npc,park-1,A1,Бул жер сизге жагабы?,,Вам нравится это место?,Do you like this place?,npc-park-1.mp3,pending
+npc,park-2,A1,Жакшы эс алыңыз!,,Хорошего отдыха!,Enjoy your rest!,npc-park-2.mp3,pending
+npc,bus-0,A1,Саламатсызбы! Кайда барасыз?,,Здравствуйте! Куда едете?,Hello! Where are you going?,npc-bus-0.mp3,pending
+npc,bus-1,A1,Бул автобус мектепке барат.,,Этот автобус идёт к школе.,This bus goes to the school.,npc-bus-1.mp3,pending
+npc,bus-2,A1,Жыйырма сом. Отуруңуз.,,Двадцать сомов. Садитесь.,Twenty som. Please get in.,npc-bus-2.mp3,pending
+npc,bank-0,A1,Саламатсызбы! Кандай жардам керек?,,Здравствуйте! Чем помочь?,Hello! How can I help?,npc-bank-0.mp3,pending
+npc,bank-1,A1,Паспортуңуз барбы?,,У вас есть паспорт?,Do you have your passport?,npc-bank-1.mp3,pending
+npc,bank-2,A1,Күтө туруңузчу.,,"Подождите, пожалуйста.",Please wait a moment.,npc-bank-2.mp3,pending
+npc,hotel-0,A1,Кош келиңиз! Бөлмө керекпи?,,Добро пожаловать! Нужен номер?,Welcome! Do you need a room?,npc-hotel-0.mp3,pending
+npc,hotel-1,A1,Канча күнгө?,,На сколько дней?,For how many days?,npc-hotel-1.mp3,pending
+npc,hotel-2,A1,Мына ачкычыңыз. Жакшы эс алыңыз!,,Вот ваш ключ. Хорошего отдыха!,Here is your key. Enjoy your stay!,npc-hotel-2.mp3,pending
+npc,plus-neighbors-0,A1,Саламатсызбы! Атыңыз ким?,,Здравствуйте! Как вас зовут?,Hello! What’s your name?,npc-plus-neighbors-0.mp3,pending
+npc,plus-neighbors-1,A1,Таанышканыма кубанычтамын!,,Приятно познакомиться!,Nice to meet you!,npc-plus-neighbors-1.mp3,pending
+npc,plus-family-visit-0,A1,Иниң барбы?,,У тебя есть младший брат?,Do you have a younger brother?,npc-plus-family-visit-0.mp3,pending
+npc,plus-family-visit-1,A1,Иниң үйдөбү?,,Твой младший брат дома?,Is your brother at home?,npc-plus-family-visit-1.mp3,pending
+npc,plus-guest-tea-0,A2,Кайда отурсам болот?,,Где можно сесть?,Where can I sit?,npc-plus-guest-tea-0.mp3,pending
+npc,plus-guest-tea-1,A2,Чай жакшы экен.,,Хороший чай.,The tea is lovely.,npc-plus-guest-tea-1.mp3,pending
+npc,plus-encouraging-0,B1,Эртең сынак. Бир аз коркуп жатам.,,Завтра экзамен. Я немного боюсь.,The exam is tomorrow. I’m a little worried.,npc-plus-encouraging-0.mp3,pending
+npc,plus-encouraging-1,B1,Эрежелерди кайталап чыкпасамчы?,,А вдруг не успею повторить правила?,What if I don’t manage to review the rules?,npc-plus-encouraging-1.mp3,pending
+npc,plus-lyceum-first-0,A1,Саламатсыңбы! Сенин атың ким?,,Здравствуй! Как тебя зовут?,Hello! What’s your name?,npc-plus-lyceum-first-0.mp3,pending
+npc,plus-lyceum-first-1,A1,Дептериң барбы?,,У тебя есть тетрадь?,Do you have a notebook?,npc-plus-lyceum-first-1.mp3,pending
+npc,plus-lyceum-schedule-0,A2,Бүгүнкү жадыбалды карадыңбы?,,Ты посмотрел сегодняшнее расписание?,Did you check today’s timetable?,npc-plus-lyceum-schedule-0.mp3,pending
+npc,plus-lyceum-schedule-1,A2,Үчүнчү сабак — тарых. Ага чейин танапис болот.,,Третий урок — история. Перед ним будет перемена.,"History is third, with a break before it.",npc-plus-lyceum-schedule-1.mp3,pending
+npc,plus-lyceum-homework-0,A2,Экинчи тапшырма түшүнүктүүбү?,,Понятно второе задание?,Is the second assignment clear?,npc-plus-lyceum-homework-0.mp3,pending
+npc,plus-lyceum-homework-1,A2,Үлгүнү тактага жазам.,,Я напишу образец на доске.,I’ll write the example on the board.,npc-plus-lyceum-homework-1.mp3,pending
+npc,plus-lyceum-career-0,B1,Келечекте ким болгуң келет?,,Кем ты хочешь стать в будущем?,What do you want to be in the future?,npc-plus-lyceum-career-0.mp3,pending
+npc,plus-lyceum-career-1,B1,Эмне үчүн бул кесипти тандадың?,,Почему ты выбрал эту профессию?,Why did you choose this profession?,npc-plus-lyceum-career-1.mp3,pending
+npc,plus-market-apples-0,A1,Эмне аласыз?,,Что возьмёте?,What would you like?,npc-plus-market-apples-0.mp3,pending
+npc,plus-market-apples-1,A1,Канча даана керек?,,Сколько штук вам нужно?,How many would you like?,npc-plus-market-apples-1.mp3,pending
+npc,plus-market-weight-0,A2,Сабиз жаңы. Канча керек?,,Морковь свежая. Сколько нужно?,The carrots are fresh. How much do you need?,npc-plus-market-weight-0.mp3,pending
+npc,plus-market-weight-1,A2,Дагы бир нерсе аласызбы?,,Возьмёте что-нибудь ещё?,Anything else?,npc-plus-market-weight-1.mp3,pending
+npc,plus-market-fabric-0,A2,Кандай көйнөк издеп жатасыз?,,Какую рубашку вы ищете?,What kind of shirt are you looking for?,npc-plus-market-fabric-0.mp3,pending
+npc,plus-market-fabric-1,A2,"Мына, көк көйнөк. Өлчөмү туура келеби?",,Вот синяя рубашка. Размер подходит?,Here’s a blue shirt. Is the size right?,npc-plus-market-fabric-1.mp3,pending
+npc,plus-market-return-0,B1,Кандай жардам керек?,,Чем помочь?,How can I help?,npc-plus-market-return-0.mp3,pending
+npc,plus-market-return-1,B1,Эмне үчүн алмаштырасыз?,,Зачем вы меняете её?,Why are you exchanging it?,npc-plus-market-return-1.mp3,pending
+npc,plus-cafe-order-0,A1,Эмне жейсиз?,,Что будете есть?,What would you like to eat?,npc-plus-cafe-order-0.mp3,pending
+npc,plus-cafe-order-1,A1,Эмне ичесиз?,,Что будете пить?,What would you like to drink?,npc-plus-cafe-order-1.mp3,pending
+npc,plus-cafe-bill-0,A2,Дагы бир нерсе керекпи?,,Нужно что-нибудь ещё?,Would you like anything else?,npc-plus-cafe-bill-0.mp3,pending
+npc,plus-cafe-bill-1,A2,Карта менен төлөйсүзбү?,,Заплатите картой?,Will you pay by card?,npc-plus-cafe-bill-1.mp3,pending
+npc,plus-cafe-meal-change-0,B1,Эмне үчүн буюртманы өзгөрткүңүз келет?,,Почему вы хотите изменить заказ?,Why would you like to change the order?,npc-plus-cafe-meal-change-0.mp3,pending
+npc,plus-cafe-meal-change-1,B1,Салатка жаңгак кошобузбу?,,Добавить орехи в салат?,Shall we add nuts to the salad?,npc-plus-cafe-meal-change-1.mp3,pending
+npc,plus-library-card-0,A1,Кайсы китепти издеп жатасыз?,,Какую книгу вы ищете?,Which book are you looking for?,npc-plus-library-card-0.mp3,pending
+npc,plus-library-card-1,A1,Сөздүк тигил текчеде.,,Словарь на той полке.,The dictionary is on that shelf.,npc-plus-library-card-1.mp3,pending
+npc,plus-library-deadline-0,A2,Китепти алдыңыз. Дагы сурооңуз барбы?,,Вы взяли книгу. Есть ещё вопросы?,You have the book. Any questions?,npc-plus-library-deadline-0.mp3,pending
+npc,plus-library-deadline-1,A2,Дүйшөмбү күнү кайтарыңыз.,,Верните в понедельник.,Bring it back on Monday.,npc-plus-library-deadline-1.mp3,pending
+npc,plus-library-opinion-0,B1,Кайсы китепти сунуштайсыз?,,Какую книгу порекомендуете?,Which book would you recommend?,npc-plus-library-opinion-0.mp3,pending
+npc,plus-library-opinion-1,B1,Эмне үчүн?,,Почему?,Why?,npc-plus-library-opinion-1.mp3,pending
+npc,plus-bus-directions-0,A1,Сизге жардам керекпи?,,Вам помочь?,Can I help?,npc-plus-bus-directions-0.mp3,pending
+npc,plus-bus-directions-1,A1,Парк жакын. Бул көчө менен түз барыңыз.,,Парк рядом. Идите прямо по этой улице.,The park is close. Go straight down this street.,npc-plus-bus-directions-1.mp3,pending
+npc,plus-bus-stop-0,A2,Сиз кайда түшөсүз?,,Где вы выходите?,Where are you getting off?,npc-plus-bus-stop-0.mp3,pending
+npc,plus-bus-stop-1,A2,Макул. Аялдама жакындап калды.,,Хорошо. Мы подъезжаем к остановке.,All right. We’re approaching the stop.,npc-plus-bus-stop-1.mp3,pending
+npc,plus-bus-detour-0,B1,Бул жол жабык экен.,,"Оказывается, эта дорога закрыта.",It turns out this road is closed.,npc-plus-bus-detour-0.mp3,pending
+npc,plus-bus-detour-1,B1,"Ооба, онунчу автобус менен барса болот.",,"Да, можно ехать десятым автобусом.","Yes, you can take the number ten bus.",npc-plus-bus-detour-1.mp3,pending
+npc,plus-park-weather-0,A1,Бүгүн аба ырайы кандай?,,Какая сегодня погода?,What’s the weather like today?,npc-plus-park-weather-0.mp3,pending
+npc,plus-park-weather-1,A1,Сейилдегени барабызбы?,,Пойдём гулять?,Shall we go for a walk?,npc-plus-park-weather-1.mp3,pending
+npc,plus-park-cleanup-0,B1,Кагаз менен желимди эмне кылабыз?,,Что сделаем с бумагой и пластиком?,What will we do with the paper and plastic?,npc-plus-park-cleanup-0.mp3,pending
+npc,plus-park-cleanup-1,B1,Эмне үчүн челектерди кире беришке коёбуз?,,Почему поставим контейнеры у входа?,Why put the bins at the entrance?,npc-plus-park-cleanup-1.mp3,pending
+npc,plus-clinic-arrival-0,A2,Эмне болуп жатат?,,Что случилось?,What’s the matter?,npc-plus-clinic-arrival-0.mp3,pending
+npc,plus-clinic-arrival-1,A2,Жөтөл барбы?,,Есть кашель?,Do you have a cough?,npc-plus-clinic-arrival-1.mp3,pending
+npc,plus-hotel-reservation-0,A2,Канча кишилик бөлмө керек?,,На сколько человек нужен номер?,How many people is the room for?,npc-plus-hotel-reservation-0.mp3,pending
+npc,plus-hotel-reservation-1,A2,Канча күнгө каласыздар?,,На сколько дней вы останетесь?,How many days are you staying?,npc-plus-hotel-reservation-1.mp3,pending
+npc,plus-hotel-quiet-0,B1,Бөлмө сизге жактыбы?,,Вам понравился номер?,Do you like the room?,npc-plus-hotel-quiet-0.mp3,pending
+npc,plus-hotel-quiet-1,B1,Башка бөлмөнү көрөсүзбү?,,Посмотрите другой номер?,Would you like to see another room?,npc-plus-hotel-quiet-1.mp3,pending
+npc,plus-bank-receipt-0,A2,Төлөм жасалды.,,Платёж выполнен.,The payment went through.,npc-plus-bank-receipt-0.mp3,pending
+npc,plus-bank-receipt-1,A2,Сумманы карап коюңуз.,,Проверьте сумму.,Please check the amount.,npc-plus-bank-receipt-1.mp3,pending
+npc,plus-bank-fee-0,B1,Канча акча которосуз?,,Сколько денег вы переводите?,How much are you transferring?,npc-plus-bank-fee-0.mp3,pending
+npc,plus-bank-fee-1,B1,Комиссия элүү сом болот.,,Комиссия составит пятьдесят сомов.,The fee is fifty som.,npc-plus-bank-fee-1.mp3,pending

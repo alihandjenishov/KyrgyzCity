@@ -1,0 +1,4162 @@
+[
+  {
+    "id": "greetings",
+    "title": {
+      "ru": "Приветствие",
+      "en": "Greetings",
+      "ky": "Саламдашуу"
+    },
+    "location": "home",
+    "level": "A1",
+    "word_ids": [
+      "greetings-1",
+      "greetings-2",
+      "greetings-3",
+      "greetings-4",
+      "greetings-5",
+      "greetings-6",
+      "greetings-7",
+      "greetings-8",
+      "greetings-9",
+      "greetings-10"
+    ],
+    "minutes": 5,
+    "note": {
+      "ru": "«Саламатсызбы» — вежливое приветствие одному человеку. «Салам» подходит друзьям.",
+      "en": "“Саламатсызбы” is a polite greeting to one person. Use “Салам” with friends.",
+      "ky": "«Саламатсызбы» — бир кишиге сылык кайрылуу. «Салам» досторго айтылат."
+    },
+    "sentence": [
+      "Саламатсызбы,",
+      "эже!"
+    ],
+    "sentence_translation": {
+      "ru": "Здравствуйте, эже!",
+      "en": "Hello, elder sister!",
+      "ky": "Саламатсызбы, эже!"
+    }
+  },
+  {
+    "id": "introduction",
+    "title": {
+      "ru": "Знакомство",
+      "en": "Introductions",
+      "ky": "Таанышуу"
+    },
+    "location": "school",
+    "level": "A1",
+    "word_ids": [
+      "introduction-1",
+      "introduction-2",
+      "introduction-3",
+      "introduction-4",
+      "introduction-5",
+      "introduction-6",
+      "introduction-7",
+      "introduction-8"
+    ],
+    "minutes": 5,
+    "note": {
+      "ru": "Читайте примеры целиком: значение слова зависит от ситуации.",
+      "en": "Read the whole example: meaning depends on context.",
+      "ky": "Мисалды толук окуңуз: сөздүн мааниси жагдайга жараша болот."
+    },
+    "sentence": [
+      "Менин",
+      "атым",
+      "Айдана."
+    ],
+    "sentence_translation": {
+      "ru": "Меня зовут Айдана.",
+      "en": "My name is Aidana.",
+      "ky": "Менин атым Айдана."
+    }
+  },
+  {
+    "id": "numbers",
+    "title": {
+      "ru": "Числа",
+      "en": "Numbers",
+      "ky": "Сандар"
+    },
+    "location": "market",
+    "level": "A1",
+    "word_ids": [
+      "numbers-1",
+      "numbers-2",
+      "numbers-3",
+      "numbers-4",
+      "numbers-5",
+      "numbers-6",
+      "numbers-7",
+      "numbers-8",
+      "numbers-9",
+      "numbers-10",
+      "numbers-11",
+      "numbers-12"
+    ],
+    "minutes": 5,
+    "note": {
+      "ru": "Читайте примеры целиком: значение слова зависит от ситуации.",
+      "en": "Read the whole example: meaning depends on context.",
+      "ky": "Мисалды толук окуңуз: сөздүн мааниси жагдайга жараша болот."
+    },
+    "sentence": [
+      "Эки",
+      "алма",
+      "бериңизчи."
+    ],
+    "sentence_translation": {
+      "ru": "Дайте два яблока, пожалуйста.",
+      "en": "Two apples, please.",
+      "ky": "Эки алма бериңизчи."
+    }
+  },
+  {
+    "id": "colors",
+    "title": {
+      "ru": "Цвета",
+      "en": "Colors",
+      "ky": "Түстөр"
+    },
+    "location": "park",
+    "level": "A1",
+    "word_ids": [
+      "colors-1",
+      "colors-2",
+      "colors-3",
+      "colors-4",
+      "colors-5",
+      "colors-6",
+      "colors-7",
+      "colors-8"
+    ],
+    "minutes": 5,
+    "note": {
+      "ru": "Читайте примеры целиком: значение слова зависит от ситуации.",
+      "en": "Read the whole example: meaning depends on context.",
+      "ky": "Мисалды толук окуңуз: сөздүн мааниси жагдайга жараша болот."
+    },
+    "sentence": [
+      "Бул",
+      "кызыл",
+      "алма."
+    ],
+    "sentence_translation": {
+      "ru": "Это красное яблоко.",
+      "en": "This is a red apple.",
+      "ky": "Бул кызыл алма."
+    }
+  },
+  {
+    "id": "family",
+    "title": {
+      "ru": "Семья",
+      "en": "Family",
+      "ky": "Үй-бүлө"
+    },
+    "location": "home",
+    "level": "A1",
+    "word_ids": [
+      "family-1",
+      "family-2",
+      "family-3",
+      "family-4",
+      "family-5",
+      "family-6",
+      "family-7",
+      "family-8"
+    ],
+    "minutes": 5,
+    "note": {
+      "ru": "Читайте примеры целиком: значение слова зависит от ситуации.",
+      "en": "Read the whole example: meaning depends on context.",
+      "ky": "Мисалды толук окуңуз: сөздүн мааниси жагдайга жараша болот."
+    },
+    "sentence": [
+      "Атам",
+      "үйдө."
+    ],
+    "sentence_translation": {
+      "ru": "Папа дома.",
+      "en": "My father is at home.",
+      "ky": "Атам үйдө."
+    }
+  },
+  {
+    "id": "home",
+    "title": {
+      "ru": "Мой дом",
+      "en": "My home",
+      "ky": "Менин үйүм"
+    },
+    "location": "home",
+    "level": "A1",
+    "word_ids": [
+      "home-1",
+      "home-2",
+      "home-3",
+      "home-4",
+      "home-5",
+      "home-6",
+      "home-7",
+      "home-8",
+      "home-9",
+      "home-10"
+    ],
+    "minutes": 5,
+    "note": {
+      "ru": "Читайте примеры целиком: значение слова зависит от ситуации.",
+      "en": "Read the whole example: meaning depends on context.",
+      "ky": "Мисалды толук окуңуз: сөздүн мааниси жагдайга жараша болот."
+    },
+    "sentence": [
+      "Бул",
+      "менин",
+      "үйүм."
+    ],
+    "sentence_translation": {
+      "ru": "Это мой дом.",
+      "en": "This is my home.",
+      "ky": "Бул менин үйүм."
+    }
+  },
+  {
+    "id": "school",
+    "title": {
+      "ru": "В школе",
+      "en": "At school",
+      "ky": "Мектепте"
+    },
+    "location": "school",
+    "level": "A1",
+    "word_ids": [
+      "school-1",
+      "school-2",
+      "school-3",
+      "school-4",
+      "school-5",
+      "school-6",
+      "school-7",
+      "school-8",
+      "school-9",
+      "school-10"
+    ],
+    "minutes": 5,
+    "note": {
+      "ru": "Читайте примеры целиком: значение слова зависит от ситуации.",
+      "en": "Read the whole example: meaning depends on context.",
+      "ky": "Мисалды толук окуңуз: сөздүн мааниси жагдайга жараша болот."
+    },
+    "sentence": [
+      "Мен",
+      "мектепке",
+      "барам."
+    ],
+    "sentence_translation": {
+      "ru": "Я иду в школу.",
+      "en": "I go to school.",
+      "ky": "Мен мектепке барам."
+    }
+  },
+  {
+    "id": "shopping",
+    "title": {
+      "ru": "Покупки на базаре",
+      "en": "At the bazaar",
+      "ky": "Базарда"
+    },
+    "location": "market",
+    "level": "A1",
+    "word_ids": [
+      "shopping-1",
+      "shopping-2",
+      "shopping-3",
+      "shopping-4",
+      "shopping-5",
+      "shopping-6",
+      "shopping-7",
+      "shopping-8",
+      "shopping-9",
+      "shopping-10"
+    ],
+    "minutes": 5,
+    "note": {
+      "ru": "Читайте примеры целиком: значение слова зависит от ситуации.",
+      "en": "Read the whole example: meaning depends on context.",
+      "ky": "Мисалды толук окуңуз: сөздүн мааниси жагдайга жараша болот."
+    },
+    "sentence": [
+      "Бир",
+      "нан",
+      "бериңизчи."
+    ],
+    "sentence_translation": {
+      "ru": "Дайте один хлеб, пожалуйста.",
+      "en": "One loaf of bread, please.",
+      "ky": "Бир нан бериңизчи."
+    }
+  },
+  {
+    "id": "food",
+    "title": {
+      "ru": "Еда и кафе",
+      "en": "Food and café",
+      "ky": "Тамак-аш"
+    },
+    "location": "cafe",
+    "level": "A1",
+    "word_ids": [
+      "food-1",
+      "food-2",
+      "food-3",
+      "food-4",
+      "food-5",
+      "food-6",
+      "food-7",
+      "food-8",
+      "food-9",
+      "food-10"
+    ],
+    "minutes": 5,
+    "note": {
+      "ru": "Боорсок — кусочки теста, обжаренные в масле. Их часто подают к чаю.",
+      "en": "Boorsok are small pieces of fried dough, often served with tea.",
+      "ky": "Боорсок — майга бышырылган камырдан жасалган тамак. Аны чай менен беришет."
+    },
+    "sentence": [
+      "Суу",
+      "бериңизчи."
+    ],
+    "sentence_translation": {
+      "ru": "Дайте воды, пожалуйста.",
+      "en": "Water, please.",
+      "ky": "Суу бериңизчи."
+    }
+  },
+  {
+    "id": "city",
+    "title": {
+      "ru": "Ориентируемся в городе",
+      "en": "Around the city",
+      "ky": "Шаарда"
+    },
+    "location": "library",
+    "level": "A1",
+    "word_ids": [
+      "city-1",
+      "city-2",
+      "city-3",
+      "city-4",
+      "city-5",
+      "city-6",
+      "city-7",
+      "city-8",
+      "city-9",
+      "city-10"
+    ],
+    "minutes": 5,
+    "note": {
+      "ru": "Читайте примеры целиком: значение слова зависит от ситуации.",
+      "en": "Read the whole example: meaning depends on context.",
+      "ky": "Мисалды толук окуңуз: сөздүн мааниси жагдайга жараша болот."
+    },
+    "sentence": [
+      "Сол",
+      "жакка",
+      "бурулуңуз."
+    ],
+    "sentence_translation": {
+      "ru": "Поверните налево.",
+      "en": "Turn left.",
+      "ky": "Сол жакка бурулуңуз."
+    }
+  },
+  {
+    "id": "transport",
+    "title": {
+      "ru": "Транспорт",
+      "en": "Transport",
+      "ky": "Унаа"
+    },
+    "location": "bus",
+    "level": "A1",
+    "word_ids": [
+      "transport-1",
+      "transport-2",
+      "transport-3",
+      "transport-4",
+      "transport-5",
+      "transport-6",
+      "transport-7",
+      "transport-8"
+    ],
+    "minutes": 5,
+    "note": {
+      "ru": "Читайте примеры целиком: значение слова зависит от ситуации.",
+      "en": "Read the whole example: meaning depends on context.",
+      "ky": "Мисалды толук окуңуз: сөздүн мааниси жагдайга жараша болот."
+    },
+    "sentence": [
+      "Мектепке",
+      "барам."
+    ],
+    "sentence_translation": {
+      "ru": "Я иду в школу.",
+      "en": "I am going to school.",
+      "ky": "Мектепке барам."
+    }
+  },
+  {
+    "id": "health",
+    "title": {
+      "ru": "У врача",
+      "en": "At the doctor",
+      "ky": "Дарыгерде"
+    },
+    "location": "clinic",
+    "level": "A1",
+    "word_ids": [
+      "health-1",
+      "health-2",
+      "health-3",
+      "health-4",
+      "health-5",
+      "health-6",
+      "health-7",
+      "health-8"
+    ],
+    "minutes": 5,
+    "note": {
+      "ru": "Читайте примеры целиком: значение слова зависит от ситуации.",
+      "en": "Read the whole example: meaning depends on context.",
+      "ky": "Мисалды толук окуңуз: сөздүн мааниси жагдайга жараша болот."
+    },
+    "sentence": [
+      "Башым",
+      "ооруп",
+      "жатат."
+    ],
+    "sentence_translation": {
+      "ru": "У меня болит голова.",
+      "en": "My head hurts.",
+      "ky": "Башым ооруп жатат."
+    }
+  },
+  {
+    "id": "weather",
+    "title": {
+      "ru": "Погода",
+      "en": "Weather",
+      "ky": "Аба ырайы"
+    },
+    "location": "park",
+    "level": "A1",
+    "word_ids": [
+      "weather-1",
+      "weather-2",
+      "weather-3",
+      "weather-4",
+      "weather-5",
+      "weather-6",
+      "weather-7",
+      "weather-8"
+    ],
+    "minutes": 5,
+    "note": {
+      "ru": "Читайте примеры целиком: значение слова зависит от ситуации.",
+      "en": "Read the whole example: meaning depends on context.",
+      "ky": "Мисалды толук окуңуз: сөздүн мааниси жагдайга жараша болот."
+    },
+    "sentence": [
+      "Бүгүн",
+      "аба",
+      "ырайы",
+      "жакшы."
+    ],
+    "sentence_translation": {
+      "ru": "Сегодня хорошая погода.",
+      "en": "The weather is good today.",
+      "ky": "Бүгүн аба ырайы жакшы."
+    }
+  },
+  {
+    "id": "time",
+    "title": {
+      "ru": "Время и дни",
+      "en": "Time and days",
+      "ky": "Убакыт"
+    },
+    "location": "bank",
+    "level": "A1",
+    "word_ids": [
+      "time-1",
+      "time-2",
+      "time-3",
+      "time-4",
+      "time-5",
+      "time-6",
+      "time-7",
+      "time-8"
+    ],
+    "minutes": 5,
+    "note": {
+      "ru": "Читайте примеры целиком: значение слова зависит от ситуации.",
+      "en": "Read the whole example: meaning depends on context.",
+      "ky": "Мисалды толук окуңуз: сөздүн мааниси жагдайга жараша болот."
+    },
+    "sentence": [
+      "Эртең",
+      "келем."
+    ],
+    "sentence_translation": {
+      "ru": "Я приду завтра.",
+      "en": "I will come tomorrow.",
+      "ky": "Эртең келем."
+    }
+  },
+  {
+    "id": "travel",
+    "title": {
+      "ru": "В гостинице",
+      "en": "At the hotel",
+      "ky": "Мейманканада"
+    },
+    "location": "hotel",
+    "level": "A1",
+    "word_ids": [
+      "travel-1",
+      "travel-2",
+      "travel-3",
+      "travel-4",
+      "travel-5",
+      "travel-6",
+      "travel-7",
+      "travel-8"
+    ],
+    "minutes": 5,
+    "note": {
+      "ru": "Читайте примеры целиком: значение слова зависит от ситуации.",
+      "en": "Read the whole example: meaning depends on context.",
+      "ky": "Мисалды толук окуңуз: сөздүн мааниси жагдайга жараша болот."
+    },
+    "sentence": [
+      "Бир",
+      "бөлмө",
+      "керек."
+    ],
+    "sentence_translation": {
+      "ru": "Нужна одна комната.",
+      "en": "I need one room.",
+      "ky": "Бир бөлмө керек."
+    }
+  },
+  {
+    "id": "actions",
+    "title": {
+      "ru": "Каждый день",
+      "en": "Everyday actions",
+      "ky": "Күнүмдүк иштер"
+    },
+    "location": "home",
+    "level": "A1",
+    "word_ids": [
+      "actions-1",
+      "actions-2",
+      "actions-3",
+      "actions-4",
+      "actions-5",
+      "actions-6",
+      "actions-7",
+      "actions-8"
+    ],
+    "minutes": 5,
+    "note": {
+      "ru": "Читайте примеры целиком: значение слова зависит от ситуации.",
+      "en": "Read the whole example: meaning depends on context.",
+      "ky": "Мисалды толук окуңуз: сөздүн мааниси жагдайга жараша болот."
+    },
+    "sentence": [
+      "Мен",
+      "суу",
+      "ичем."
+    ],
+    "sentence_translation": {
+      "ru": "Я пью воду.",
+      "en": "I drink water.",
+      "ky": "Мен суу ичем."
+    }
+  },
+  {
+    "id": "grammar",
+    "title": {
+      "ru": "Первые предложения",
+      "en": "First sentences",
+      "ky": "Алгачкы сүйлөмдөр"
+    },
+    "location": "school",
+    "level": "A1",
+    "word_ids": [
+      "grammar-1",
+      "grammar-2",
+      "grammar-3",
+      "grammar-4",
+      "grammar-5",
+      "grammar-6",
+      "grammar-7",
+      "grammar-8"
+    ],
+    "minutes": 5,
+    "note": {
+      "ru": "В простом кыргызском предложении сказуемое обычно стоит в конце: Мен китеп окуйм.",
+      "en": "In a basic Kyrgyz sentence, the verb usually comes last: Мен китеп окуйм.",
+      "ky": "Жөнөкөй сүйлөмдө баяндооч көбүнчө аягында келет: Мен китеп окуйм."
+    },
+    "sentence": [
+      "Мен",
+      "китеп",
+      "окуйм."
+    ],
+    "sentence_translation": {
+      "ru": "Я читаю книгу.",
+      "en": "I read a book.",
+      "ky": "Мен китеп окуйм."
+    }
+  },
+  {
+    "id": "sounds",
+    "title": {
+      "ru": "Звуки Ө, Ү, Ң",
+      "en": "Sounds Ө, Ү, Ң",
+      "ky": "Ө, Ү, Ң тыбыштары"
+    },
+    "location": "library",
+    "level": "A1",
+    "word_ids": [
+      "sounds-1",
+      "sounds-2",
+      "sounds-3",
+      "sounds-4",
+      "sounds-5",
+      "sounds-6",
+      "sounds-7",
+      "sounds-8"
+    ],
+    "minutes": 5,
+    "note": {
+      "ru": "Ө: округлите губы, как для «о», язык ближе к положению «э». Ү: округлённые губы, язык как для «и». Ң: носовой звук задней части языка; не добавляйте отдельное «г».",
+      "en": "Ө: round your lips as for “o”, with the tongue further forward. Ү: rounded lips with the tongue as for “ee”. Ң: a velar nasal, as in English “sing”; avoid a separate “g”.",
+      "ky": "Ө жана Ү — эринчил үндүүлөр. Ң — мурунчул үнсүз. «Таң», «жаңы», «чоң» сөздөрүн жай айтып машыгыңыз."
+    },
+    "sentence": [
+      "Бул",
+      "чоң",
+      "үй."
+    ],
+    "sentence_translation": {
+      "ru": "Это большой дом.",
+      "en": "This is a big house.",
+      "ky": "Бул чоң үй."
+    }
+  },
+  {
+    "id": "plus-introductions",
+    "title": {
+      "ru": "Знакомство с соседями",
+      "en": "Meeting the neighbors",
+      "ky": "Коңшулар менен таанышуу"
+    },
+    "location": "home",
+    "level": "A1",
+    "word_ids": [
+      "plus-introductions-01",
+      "plus-introductions-02",
+      "plus-introductions-03",
+      "plus-introductions-04",
+      "plus-introductions-05",
+      "plus-introductions-06",
+      "plus-introductions-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «знакомство с соседями». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Meeting the neighbors. Read the examples and build the full reply.",
+      "ky": "«Коңшулар менен таанышуу» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Бул",
+      "менин",
+      "кошунам."
+    ],
+    "sentence_translation": {
+      "ru": "Это мой сосед.",
+      "en": "This is my neighbor.",
+      "ky": "Үйдүн жанында жашаган адамды тааныштырыңыз."
+    },
+    "distractors": [
+      "кечээ",
+      "кагаз"
+    ]
+  },
+  {
+    "id": "plus-good-manners",
+    "title": {
+      "ru": "Вежливые слова",
+      "en": "Polite phrases",
+      "ky": "Сылык сөздөр"
+    },
+    "location": "home",
+    "level": "A1",
+    "word_ids": [
+      "plus-good-manners-01",
+      "plus-good-manners-02",
+      "plus-good-manners-03",
+      "plus-good-manners-04",
+      "plus-good-manners-05",
+      "plus-good-manners-06",
+      "plus-good-manners-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «вежливые слова». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Polite phrases. Read the examples and build the full reply.",
+      "ky": "«Сылык сөздөр» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Кош",
+      "келиңиз!"
+    ],
+    "sentence_translation": {
+      "ru": "Добро пожаловать!",
+      "en": "Welcome!",
+      "ky": "Келген конокту тосуңуз."
+    },
+    "distractors": [
+      "кечээ",
+      "кагаз"
+    ]
+  },
+  {
+    "id": "plus-relatives",
+    "title": {
+      "ru": "Близкие родственники",
+      "en": "Close relatives",
+      "ky": "Жакын туугандар"
+    },
+    "location": "home",
+    "level": "A1",
+    "word_ids": [
+      "plus-relatives-01",
+      "plus-relatives-02",
+      "plus-relatives-03",
+      "plus-relatives-04",
+      "plus-relatives-05",
+      "plus-relatives-06",
+      "plus-relatives-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Окончание в «иним» передаёт притяжательное «мой». «Ини» обозначает младшего брата.",
+      "en": "The ending in иним means “my”. Ини is a younger brother.",
+      "ky": "«Иним» деген сөздө «-м» мүчөсү таандыкты билдирет. «Ини» — кичүү эркек тууган."
+    },
+    "sentence": [
+      "Менин",
+      "иним",
+      "бар."
+    ],
+    "sentence_translation": {
+      "ru": "У меня есть младший брат.",
+      "en": "I have a younger brother.",
+      "ky": "Иниңиз бар экенин айтыңыз."
+    },
+    "distractors": [
+      "кечээ",
+      "кагаз"
+    ]
+  },
+  {
+    "id": "plus-house-furniture",
+    "title": {
+      "ru": "Мебель и комнаты",
+      "en": "Furniture and rooms",
+      "ky": "Эмерек жана бөлмөлөр"
+    },
+    "location": "home",
+    "level": "A1",
+    "word_ids": [
+      "plus-house-furniture-01",
+      "plus-house-furniture-02",
+      "plus-house-furniture-03",
+      "plus-house-furniture-04",
+      "plus-house-furniture-05",
+      "plus-house-furniture-06",
+      "plus-house-furniture-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «мебель и комнаты». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Furniture and rooms. Read the examples and build the full reply.",
+      "ky": "«Эмерек жана бөлмөлөр» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Үйдө",
+      "диван",
+      "бар."
+    ],
+    "sentence_translation": {
+      "ru": "Дома есть диван.",
+      "en": "There is a sofa at home.",
+      "ky": "Үйдө кайсы эмерек бар экенин айтыңыз."
+    },
+    "distractors": [
+      "кечээ",
+      "кагаз"
+    ]
+  },
+  {
+    "id": "plus-kitchen-at-home",
+    "title": {
+      "ru": "Предметы на кухне",
+      "en": "Kitchen utensils",
+      "ky": "Ашканадагы буюмдар"
+    },
+    "location": "home",
+    "level": "A1",
+    "word_ids": [
+      "plus-kitchen-at-home-01",
+      "plus-kitchen-at-home-02",
+      "plus-kitchen-at-home-03",
+      "plus-kitchen-at-home-04",
+      "plus-kitchen-at-home-05",
+      "plus-kitchen-at-home-06",
+      "plus-kitchen-at-home-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «предметы на кухне». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Kitchen utensils. Read the examples and build the full reply.",
+      "ky": "«Ашканадагы буюмдар» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Ашканада",
+      "чыны",
+      "бар."
+    ],
+    "sentence_translation": {
+      "ru": "На кухне есть чашка.",
+      "en": "There is a cup in the kitchen.",
+      "ky": "Ашканада чай ичкенге эмне бар экенин айтыңыз."
+    },
+    "distractors": [
+      "кечээ",
+      "кагаз"
+    ]
+  },
+  {
+    "id": "plus-school-things",
+    "title": {
+      "ru": "В портфеле",
+      "en": "In the school bag",
+      "ky": "Сумкадагы буюмдар"
+    },
+    "location": "school",
+    "level": "A1",
+    "word_ids": [
+      "plus-school-things-01",
+      "plus-school-things-02",
+      "plus-school-things-03",
+      "plus-school-things-04",
+      "plus-school-things-05",
+      "plus-school-things-06",
+      "plus-school-things-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «в портфеле». Прочитайте примеры и соберите реплику целиком.",
+      "en": "In the school bag. Read the examples and build the full reply.",
+      "ky": "«Сумкадагы буюмдар» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Сабакка",
+      "карандаш",
+      "керек."
+    ],
+    "sentence_translation": {
+      "ru": "На урок нужен карандаш.",
+      "en": "We need a pencil for class.",
+      "ky": "Сүрөт тартканга эмне керек экенин айтыңыз."
+    },
+    "distractors": [
+      "кечээ",
+      "кагаз"
+    ]
+  },
+  {
+    "id": "plus-school-subjects",
+    "title": {
+      "ru": "Учебные предметы",
+      "en": "School subjects",
+      "ky": "Окуу сабактары"
+    },
+    "location": "school",
+    "level": "A1",
+    "word_ids": [
+      "plus-school-subjects-01",
+      "plus-school-subjects-02",
+      "plus-school-subjects-03",
+      "plus-school-subjects-04",
+      "plus-school-subjects-05",
+      "plus-school-subjects-06",
+      "plus-school-subjects-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «учебные предметы». Прочитайте примеры и соберите реплику целиком.",
+      "en": "School subjects. Read the examples and build the full reply.",
+      "ky": "«Окуу сабактары» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Бүгүн",
+      "математика",
+      "сабагы",
+      "бар."
+    ],
+    "sentence_translation": {
+      "ru": "Сегодня урок математики.",
+      "en": "We have maths today.",
+      "ky": "Бүгүн кайсы сабак болорун айтыңыз."
+    },
+    "distractors": [
+      "кечээ",
+      "кагаз"
+    ]
+  },
+  {
+    "id": "plus-fruit",
+    "title": {
+      "ru": "Фрукты на базаре",
+      "en": "Fruit at the bazaar",
+      "ky": "Базардагы мөмөлөр"
+    },
+    "location": "market",
+    "level": "A1",
+    "word_ids": [
+      "plus-fruit-01",
+      "plus-fruit-02",
+      "plus-fruit-03",
+      "plus-fruit-04",
+      "plus-fruit-05",
+      "plus-fruit-06",
+      "plus-fruit-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «фрукты на базаре». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Fruit at the bazaar. Read the examples and build the full reply.",
+      "ky": "«Базардагы мөмөлөр» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Базардан",
+      "жүзүм",
+      "алдым."
+    ],
+    "sentence_translation": {
+      "ru": "На базаре я купил виноград.",
+      "en": "I bought grapes at the bazaar.",
+      "ky": "Базардан эмне алганыңызды айтыңыз."
+    },
+    "distractors": [
+      "кечээ",
+      "кагаз"
+    ]
+  },
+  {
+    "id": "plus-vegetables",
+    "title": {
+      "ru": "Овощной ряд",
+      "en": "Vegetables at the bazaar",
+      "ky": "Жашылча катарлары"
+    },
+    "location": "market",
+    "level": "A1",
+    "word_ids": [
+      "plus-vegetables-01",
+      "plus-vegetables-02",
+      "plus-vegetables-03",
+      "plus-vegetables-04",
+      "plus-vegetables-05",
+      "plus-vegetables-06",
+      "plus-vegetables-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «овощной ряд». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Vegetables at the bazaar. Read the examples and build the full reply.",
+      "ky": "«Жашылча катарлары» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Базардан",
+      "сабиз",
+      "алдым."
+    ],
+    "sentence_translation": {
+      "ru": "На базаре я купил морковь.",
+      "en": "I bought carrots at the bazaar.",
+      "ky": "Базардан алган кызгылт сары жашылчаны атаңыз."
+    },
+    "distractors": [
+      "кечээ",
+      "кагаз"
+    ]
+  },
+  {
+    "id": "plus-staples",
+    "title": {
+      "ru": "Еда к столу",
+      "en": "Food for the table",
+      "ky": "Дасторкондогу азыктар"
+    },
+    "location": "cafe",
+    "level": "A1",
+    "word_ids": [
+      "plus-staples-01",
+      "plus-staples-02",
+      "plus-staples-03",
+      "plus-staples-04",
+      "plus-staples-05",
+      "plus-staples-06",
+      "plus-staples-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «еда к столу». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Food for the table. Read the examples and build the full reply.",
+      "ky": "«Дасторкондогу азыктар» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Ашканада",
+      "күрүч",
+      "бар."
+    ],
+    "sentence_translation": {
+      "ru": "На кухне есть рис.",
+      "en": "There is some rice in the kitchen.",
+      "ky": "Ашканада палоого керектүү азык бар экенин айтыңыз."
+    },
+    "distractors": [
+      "кечээ",
+      "кагаз"
+    ]
+  },
+  {
+    "id": "plus-weekdays",
+    "title": {
+      "ru": "Неделя и выходные",
+      "en": "Weekdays and weekends",
+      "ky": "Апта жана эс алуу"
+    },
+    "location": "school",
+    "level": "A1",
+    "word_ids": [
+      "plus-weekdays-01",
+      "plus-weekdays-02",
+      "plus-weekdays-03",
+      "plus-weekdays-04",
+      "plus-weekdays-05",
+      "plus-weekdays-06",
+      "plus-weekdays-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «неделя и выходные». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Weekdays and weekends. Read the examples and build the full reply.",
+      "ky": "«Апта жана эс алуу» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Биз",
+      "шаршембиде",
+      "китепканага",
+      "барабыз."
+    ],
+    "sentence_translation": {
+      "ru": "В среду мы пойдём в библиотеку.",
+      "en": "On Wednesday we’re going to the library.",
+      "ky": "Бүгүн шейшемби. Эртең кайда барарыңарды айткыла."
+    },
+    "distractors": [
+      "кечээ",
+      "кагаз"
+    ]
+  },
+  {
+    "id": "plus-times-of-day",
+    "title": {
+      "ru": "Части дня",
+      "en": "Parts of the day",
+      "ky": "Күндүн бөлүктөрү"
+    },
+    "location": "home",
+    "level": "A1",
+    "word_ids": [
+      "plus-times-of-day-01",
+      "plus-times-of-day-02",
+      "plus-times-of-day-03",
+      "plus-times-of-day-04",
+      "plus-times-of-day-05",
+      "plus-times-of-day-06",
+      "plus-times-of-day-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «части дня». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Parts of the day. Read the examples and build the full reply.",
+      "ky": "«Күндүн бөлүктөрү» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Мен",
+      "эртең",
+      "менен",
+      "чай",
+      "ичем."
+    ],
+    "sentence_translation": {
+      "ru": "Утром я пью чай.",
+      "en": "I drink tea in the morning.",
+      "ky": "Эртең менен эмне ичериңизди айтыңыз."
+    },
+    "distractors": [
+      "кечээ",
+      "кагаз"
+    ]
+  },
+  {
+    "id": "plus-basic-pronouns",
+    "title": {
+      "ru": "Местоимения",
+      "en": "Pronouns",
+      "ky": "Ат атоочтор"
+    },
+    "location": "home",
+    "level": "A1",
+    "word_ids": [
+      "plus-basic-pronouns-01",
+      "plus-basic-pronouns-02",
+      "plus-basic-pronouns-03",
+      "plus-basic-pronouns-04",
+      "plus-basic-pronouns-05",
+      "plus-basic-pronouns-06",
+      "plus-basic-pronouns-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Кыргызское «ал» может передавать «он», «она» или «оно» по контексту.",
+      "en": "Kyrgyz ал can mean “he”, “she” or “it”, depending on context.",
+      "ky": "«Ал» ат атоочу үчүнчү жактагы адамды же нерсени билдире алат."
+    },
+    "sentence": [
+      "Биз",
+      "үйдөбүз."
+    ],
+    "sentence_translation": {
+      "ru": "Мы дома.",
+      "en": "We are at home.",
+      "ky": "Кайда экениңерди көптүк түрдө айткыла."
+    },
+    "distractors": [
+      "кечээ",
+      "кагаз"
+    ]
+  },
+  {
+    "id": "plus-asking",
+    "title": {
+      "ru": "Простые вопросы",
+      "en": "Basic questions",
+      "ky": "Жөнөкөй суроолор"
+    },
+    "location": "school",
+    "level": "A1",
+    "word_ids": [
+      "plus-asking-01",
+      "plus-asking-02",
+      "plus-asking-03",
+      "plus-asking-04",
+      "plus-asking-05",
+      "plus-asking-06",
+      "plus-asking-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «простые вопросы». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Basic questions. Read the examples and build the full reply.",
+      "ky": "«Жөнөкөй суроолор» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Сен",
+      "качан",
+      "келесиң?"
+    ],
+    "sentence_translation": {
+      "ru": "Когда ты придёшь?",
+      "en": "When will you come?",
+      "ky": "Досуңуздун качан келерин сураңыз."
+    },
+    "distractors": [
+      "кечээ",
+      "кагаз"
+    ]
+  },
+  {
+    "id": "plus-everyday-verbs",
+    "title": {
+      "ru": "Повседневные действия",
+      "en": "Daily actions",
+      "ky": "Күнүмдүк аракеттер"
+    },
+    "location": "home",
+    "level": "A1",
+    "word_ids": [
+      "plus-everyday-verbs-01",
+      "plus-everyday-verbs-02",
+      "plus-everyday-verbs-03",
+      "plus-everyday-verbs-04",
+      "plus-everyday-verbs-05",
+      "plus-everyday-verbs-06",
+      "plus-everyday-verbs-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «повседневные действия». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Daily actions. Read the examples and build the full reply.",
+      "ky": "«Күнүмдүк аракеттер» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Эрте",
+      "туруу",
+      "кыйын",
+      "болду."
+    ],
+    "sentence_translation": {
+      "ru": "Было трудно рано вставать.",
+      "en": "It was hard to get up early.",
+      "ky": "Эрте туруп кыйналганыңызды айтыңыз."
+    },
+    "distractors": [
+      "кечээ",
+      "кагаз"
+    ]
+  },
+  {
+    "id": "plus-actions-with-things",
+    "title": {
+      "ru": "Действия с предметами",
+      "en": "Actions with objects",
+      "ky": "Буюмдар менен аракеттер"
+    },
+    "location": "school",
+    "level": "A1",
+    "word_ids": [
+      "plus-actions-with-things-01",
+      "plus-actions-with-things-02",
+      "plus-actions-with-things-03",
+      "plus-actions-with-things-04",
+      "plus-actions-with-things-05",
+      "plus-actions-with-things-06",
+      "plus-actions-with-things-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «действия с предметами». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Actions with objects. Read the examples and build the full reply.",
+      "ky": "«Буюмдар менен аракеттер» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Мага",
+      "калемди",
+      "кармоо",
+      "оңой."
+    ],
+    "sentence_translation": {
+      "ru": "Мне легко держать ручку.",
+      "en": "It’s easy for me to hold a pen.",
+      "ky": "Калем кармоо оңой экенин айтыңыз."
+    },
+    "distractors": [
+      "кечээ",
+      "кагаз"
+    ]
+  },
+  {
+    "id": "plus-common-adjectives",
+    "title": {
+      "ru": "Размер и свойства",
+      "en": "Size and qualities",
+      "ky": "Өлчөм жана сапат"
+    },
+    "location": "home",
+    "level": "A1",
+    "word_ids": [
+      "plus-common-adjectives-01",
+      "plus-common-adjectives-02",
+      "plus-common-adjectives-03",
+      "plus-common-adjectives-04",
+      "plus-common-adjectives-05",
+      "plus-common-adjectives-06",
+      "plus-common-adjectives-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «размер и свойства». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Size and qualities. Read the examples and build the full reply.",
+      "ky": "«Өлчөм жана сапат» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Бул",
+      "кичине",
+      "бөлмө."
+    ],
+    "sentence_translation": {
+      "ru": "Это маленькая комната.",
+      "en": "This is a small room.",
+      "ky": "Бөлмөнүн көлөмүн сүрөттөңүз."
+    },
+    "distractors": [
+      "кечээ",
+      "кагаз"
+    ]
+  },
+  {
+    "id": "plus-clothing-basics",
+    "title": {
+      "ru": "Одежда",
+      "en": "Clothes",
+      "ky": "Кийим"
+    },
+    "location": "market",
+    "level": "A1",
+    "word_ids": [
+      "plus-clothing-basics-01",
+      "plus-clothing-basics-02",
+      "plus-clothing-basics-03",
+      "plus-clothing-basics-04",
+      "plus-clothing-basics-05",
+      "plus-clothing-basics-06",
+      "plus-clothing-basics-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «одежда». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Clothes. Read the examples and build the full reply.",
+      "ky": "«Кийим» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Дүкөндөн",
+      "көк",
+      "көйнөк",
+      "алдым."
+    ],
+    "sentence_translation": {
+      "ru": "Я купил синюю рубашку в магазине.",
+      "en": "I bought a blue shirt at the shop.",
+      "ky": "Дүкөндөн алган көйнөгүңүздүн түсүн айтыңыз."
+    },
+    "distractors": [
+      "кечээ",
+      "кагаз"
+    ]
+  },
+  {
+    "id": "plus-colors-patterns",
+    "title": {
+      "ru": "Оттенки и рисунки",
+      "en": "Shades and patterns",
+      "ky": "Өңдөр жана оймо-чиймелер"
+    },
+    "location": "market",
+    "level": "A1",
+    "word_ids": [
+      "plus-colors-patterns-01",
+      "plus-colors-patterns-02",
+      "plus-colors-patterns-03",
+      "plus-colors-patterns-04",
+      "plus-colors-patterns-05",
+      "plus-colors-patterns-06",
+      "plus-colors-patterns-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «оттенки и рисунки». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Shades and patterns. Read the examples and build the full reply.",
+      "ky": "«Өңдөр жана оймо-чиймелер» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Ал",
+      "кызгылт",
+      "көйнөк",
+      "кийди."
+    ],
+    "sentence_translation": {
+      "ru": "Она надела розовое платье.",
+      "en": "She put on a pink dress.",
+      "ky": "Кызгылт түстөгү кийимди сүрөттөңүз."
+    },
+    "distractors": [
+      "кечээ",
+      "кагаз"
+    ]
+  },
+  {
+    "id": "plus-easy-animals",
+    "title": {
+      "ru": "Домашние животные",
+      "en": "Domestic animals",
+      "ky": "Үй жаныбарлары"
+    },
+    "location": "park",
+    "level": "A1",
+    "word_ids": [
+      "plus-easy-animals-01",
+      "plus-easy-animals-02",
+      "plus-easy-animals-03",
+      "plus-easy-animals-04",
+      "plus-easy-animals-05",
+      "plus-easy-animals-06",
+      "plus-easy-animals-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «домашние животные». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Domestic animals. Read the examples and build the full reply.",
+      "ky": "«Үй жаныбарлары» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Короодо",
+      "тоок",
+      "бар."
+    ],
+    "sentence_translation": {
+      "ru": "Во дворе есть курица.",
+      "en": "There is a chicken in the yard.",
+      "ky": "Короодо эмне бар экенин айтыңыз."
+    },
+    "distractors": [
+      "кечээ",
+      "кагаз"
+    ]
+  },
+  {
+    "id": "plus-numbers-next",
+    "title": {
+      "ru": "Десятки на ценниках",
+      "en": "Tens on price tags",
+      "ky": "Баалардагы ондуктар"
+    },
+    "location": "market",
+    "level": "A1",
+    "word_ids": [
+      "plus-numbers-next-01",
+      "plus-numbers-next-02",
+      "plus-numbers-next-03",
+      "plus-numbers-next-04",
+      "plus-numbers-next-05",
+      "plus-numbers-next-06",
+      "plus-numbers-next-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «десятки на ценниках». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Tens on price tags. Read the examples and build the full reply.",
+      "ky": "«Баалардагы ондуктар» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Бул",
+      "отуз",
+      "сом",
+      "турат."
+    ],
+    "sentence_translation": {
+      "ru": "Это стоит тридцать сомов.",
+      "en": "This costs thirty som.",
+      "ky": "Отуз сомдук буюмдун баасын айтыңыз."
+    },
+    "distractors": [
+      "кечээ",
+      "кагаз"
+    ]
+  },
+  {
+    "id": "plus-basic-directions",
+    "title": {
+      "ru": "Где и куда",
+      "en": "Where and which way",
+      "ky": "Жер жана багыт"
+    },
+    "location": "bus",
+    "level": "A1",
+    "word_ids": [
+      "plus-basic-directions-01",
+      "plus-basic-directions-02",
+      "plus-basic-directions-03",
+      "plus-basic-directions-04",
+      "plus-basic-directions-05",
+      "plus-basic-directions-06",
+      "plus-basic-directions-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «где и куда». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Where and which way. Read the examples and build the full reply.",
+      "ky": "«Жер жана багыт» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Аялдама",
+      "алдыда."
+    ],
+    "sentence_translation": {
+      "ru": "Остановка впереди.",
+      "en": "The bus stop is up ahead.",
+      "ky": "Аялдама кайда экенин айтыңыз."
+    },
+    "distractors": [
+      "кечээ",
+      "кагаз"
+    ]
+  },
+  {
+    "id": "plus-basic-feelings",
+    "title": {
+      "ru": "Как ты себя чувствуешь",
+      "en": "How are you feeling",
+      "ky": "Өзүңдү кандай сезесиң"
+    },
+    "location": "home",
+    "level": "A1",
+    "word_ids": [
+      "plus-basic-feelings-01",
+      "plus-basic-feelings-02",
+      "plus-basic-feelings-03",
+      "plus-basic-feelings-04",
+      "plus-basic-feelings-05",
+      "plus-basic-feelings-06",
+      "plus-basic-feelings-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «как ты себя чувствуешь». Прочитайте примеры и соберите реплику целиком.",
+      "en": "How are you feeling. Read the examples and build the full reply.",
+      "ky": "«Өзүңдү кандай сезесиң» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Бүгүн",
+      "абдан",
+      "кубанычтамын."
+    ],
+    "sentence_translation": {
+      "ru": "Сегодня я очень рад.",
+      "en": "I’m very happy today.",
+      "ky": "Бүгүн өзүңүздү кандай сезериңизди айтыңыз."
+    },
+    "distractors": [
+      "кечээ",
+      "кагаз"
+    ]
+  },
+  {
+    "id": "plus-daily-connectors",
+    "title": {
+      "ru": "Связки в простом разговоре",
+      "en": "Links in simple speech",
+      "ky": "Жөнөкөй сүйлөмдөрдүн байланышы"
+    },
+    "location": "school",
+    "level": "A1",
+    "word_ids": [
+      "plus-daily-connectors-01",
+      "plus-daily-connectors-02",
+      "plus-daily-connectors-03",
+      "plus-daily-connectors-04",
+      "plus-daily-connectors-05",
+      "plus-daily-connectors-06",
+      "plus-daily-connectors-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "«Жана» соединяет, «же» предлагает выбор, «бирок» противопоставляет.",
+      "en": "Жана adds, же offers a choice, and бирок contrasts.",
+      "ky": "«Жана» бириктирет, «же» тандоону көрсөтөт, «бирок» каршы маанини билдирет."
+    },
+    "sentence": [
+      "Мен",
+      "чай",
+      "жана",
+      "нан",
+      "алдым."
+    ],
+    "sentence_translation": {
+      "ru": "Я купил чай и хлеб.",
+      "en": "I bought tea and bread.",
+      "ky": "Эки сатып алган азыкты «жана» менен байланыштырыңыз."
+    },
+    "distractors": [
+      "кечээ",
+      "кагаз"
+    ]
+  },
+  {
+    "id": "plus-schedule",
+    "title": {
+      "ru": "Расписание занятий",
+      "en": "Class schedule",
+      "ky": "Сабактардын жадыбалы"
+    },
+    "location": "school",
+    "level": "A2",
+    "word_ids": [
+      "plus-schedule-01",
+      "plus-schedule-02",
+      "plus-schedule-03",
+      "plus-schedule-04",
+      "plus-schedule-05",
+      "plus-schedule-06",
+      "plus-schedule-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «расписание занятий». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Class schedule. Read the examples and build the full reply.",
+      "ky": "«Сабактардын жадыбалы» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Танапис",
+      "он",
+      "мүнөткө",
+      "созулат."
+    ],
+    "sentence_translation": {
+      "ru": "Перемена длится десять минут.",
+      "en": "The break lasts ten minutes.",
+      "ky": "Танапистин канчага созуларын айтыңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-study-tools",
+    "title": {
+      "ru": "Работа на уроке",
+      "en": "Working in class",
+      "ky": "Сабактагы иш"
+    },
+    "location": "school",
+    "level": "A2",
+    "word_ids": [
+      "plus-study-tools-01",
+      "plus-study-tools-02",
+      "plus-study-tools-03",
+      "plus-study-tools-04",
+      "plus-study-tools-05",
+      "plus-study-tools-06",
+      "plus-study-tools-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «работа на уроке». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Working in class. Read the examples and build the full reply.",
+      "ky": "«Сабактагы иш» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Сүйлөмдү",
+      "дептерге",
+      "жазгыла."
+    ],
+    "sentence_translation": {
+      "ru": "Запишите предложение в тетрадь.",
+      "en": "Write the sentence in your notebooks.",
+      "ky": "Окуучуларга сүйлөм жазууну тапшырыңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-reading-a-book",
+    "title": {
+      "ru": "Как устроена книга",
+      "en": "Parts of a book",
+      "ky": "Китептин бөлүктөрү"
+    },
+    "location": "library",
+    "level": "A2",
+    "word_ids": [
+      "plus-reading-a-book-01",
+      "plus-reading-a-book-02",
+      "plus-reading-a-book-03",
+      "plus-reading-a-book-04",
+      "plus-reading-a-book-05",
+      "plus-reading-a-book-06",
+      "plus-reading-a-book-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «как устроена книга». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Parts of a book. Read the examples and build the full reply.",
+      "ky": "«Китептин бөлүктөрү» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Китептин",
+      "онунчу",
+      "бетин",
+      "ач."
+    ],
+    "sentence_translation": {
+      "ru": "Открой десятую страницу книги.",
+      "en": "Open the book to page ten.",
+      "ky": "Китептин кайсы бетин ачуу керек экенин айтыңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-library-use",
+    "title": {
+      "ru": "Взять книгу в библиотеке",
+      "en": "Borrowing at the library",
+      "ky": "Китепканадан китеп алуу"
+    },
+    "location": "library",
+    "level": "A2",
+    "word_ids": [
+      "plus-library-use-01",
+      "plus-library-use-02",
+      "plus-library-use-03",
+      "plus-library-use-04",
+      "plus-library-use-05",
+      "plus-library-use-06",
+      "plus-library-use-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «взять книгу в библиотеке». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Borrowing at the library. Read the examples and build the full reply.",
+      "ky": "«Китепканадан китеп алуу» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Китепти",
+      "дүйшөмбү",
+      "күнү",
+      "кайтарам."
+    ],
+    "sentence_translation": {
+      "ru": "Я верну книгу в понедельник.",
+      "en": "I’ll return the book on Monday.",
+      "ky": "Китепти кайсы күнү кайтарарыңызды айтыңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-market-measure",
+    "title": {
+      "ru": "Вес и количество",
+      "en": "Weight and quantities",
+      "ky": "Салмак жана сан"
+    },
+    "location": "market",
+    "level": "A2",
+    "word_ids": [
+      "plus-market-measure-01",
+      "plus-market-measure-02",
+      "plus-market-measure-03",
+      "plus-market-measure-04",
+      "plus-market-measure-05",
+      "plus-market-measure-06",
+      "plus-market-measure-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Сначала называют количество и единицу измерения, затем продукт. После числа множественное окончание обычно не нужно.",
+      "en": "Say the quantity and unit before the item. Nouns usually stay singular after numbers.",
+      "ky": "Адегенде өлчөм, андан кийин азык айтылат. Сандан кийин көптүк мүчө адатта кошулбайт."
+    },
+    "sentence": [
+      "Бир",
+      "килограмм",
+      "сабиз",
+      "бериңизчи."
+    ],
+    "sentence_translation": {
+      "ru": "Дайте килограмм моркови, пожалуйста.",
+      "en": "One kilo of carrots, please.",
+      "ky": "Сатуучудан бир килограмм сабиз сураңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ],
+    "grammar_exercise": {
+      "question": {
+        "ru": "Выберите обычный порядок слов в просьбе о количестве.",
+        "en": "Choose the usual word order when asking for a quantity.",
+        "ky": "Азыктын санын сураганда сөздөрдүн туура тартибин тандаңыз."
+      },
+      "choices": [
+        "Бир килограмм сабиз бериңизчи.",
+        "Сабиз бериңизчи бир килограммды.",
+        "Бир сабиз килограммын бериңизчи."
+      ],
+      "answer": 0,
+      "explanation": {
+        "ru": "«Бир килограмм» ставится перед названием продукта.",
+        "en": "Бир килограмм goes before the item.",
+        "ky": "«Бир килограмм» азыктын атынан мурун айтылат."
+      }
+    }
+  },
+  {
+    "id": "plus-paying",
+    "title": {
+      "ru": "Оплата на базаре",
+      "en": "Paying at the bazaar",
+      "ky": "Базарда төлөө"
+    },
+    "location": "market",
+    "level": "A2",
+    "word_ids": [
+      "plus-paying-01",
+      "plus-paying-02",
+      "plus-paying-03",
+      "plus-paying-04",
+      "plus-paying-05",
+      "plus-paying-06",
+      "plus-paying-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «оплата на базаре». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Paying at the bazaar. Read the examples and build the full reply.",
+      "ky": "«Базарда төлөө» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Нак",
+      "акча",
+      "менен",
+      "төлөйм."
+    ],
+    "sentence_translation": {
+      "ru": "Я заплачу наличными.",
+      "en": "I’ll pay in cash.",
+      "ky": "Нак акча менен төлөрүңүздү айтыңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-fitting",
+    "title": {
+      "ru": "Размер и примерка",
+      "en": "Size and fitting",
+      "ky": "Өлчөм жана кийип көрүү"
+    },
+    "location": "market",
+    "level": "A2",
+    "word_ids": [
+      "plus-fitting-01",
+      "plus-fitting-02",
+      "plus-fitting-03",
+      "plus-fitting-04",
+      "plus-fitting-05",
+      "plus-fitting-06",
+      "plus-fitting-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «размер и примерка». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Size and fitting. Read the examples and build the full reply.",
+      "ky": "«Өлчөм жана кийип көрүү» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Бул",
+      "көйнөктү",
+      "кийип",
+      "көрсөм",
+      "болобу?"
+    ],
+    "sentence_translation": {
+      "ru": "Можно примерить эту рубашку?",
+      "en": "May I try this shirt on?",
+      "ky": "Көйнөктү кийип көрүүгө уруксат сураңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-fabric-and-accessories",
+    "title": {
+      "ru": "Ткани и аксессуары",
+      "en": "Fabrics and accessories",
+      "ky": "Кездемелер жана жасалгалар"
+    },
+    "location": "market",
+    "level": "A2",
+    "word_ids": [
+      "plus-fabric-and-accessories-01",
+      "plus-fabric-and-accessories-02",
+      "plus-fabric-and-accessories-03",
+      "plus-fabric-and-accessories-04",
+      "plus-fabric-and-accessories-05",
+      "plus-fabric-and-accessories-06",
+      "plus-fabric-and-accessories-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «ткани и аксессуары». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Fabrics and accessories. Read the examples and build the full reply.",
+      "ky": "«Кездемелер жана жасалгалар» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Бул",
+      "кездеме",
+      "жумшак."
+    ],
+    "sentence_translation": {
+      "ru": "Эта ткань мягкая.",
+      "en": "This fabric is soft.",
+      "ky": "Кездеменин сапатын сүрөттөңүз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-ordering",
+    "title": {
+      "ru": "Заказ в кафе",
+      "en": "Ordering at a café",
+      "ky": "Кафеде буюртма берүү"
+    },
+    "location": "cafe",
+    "level": "A2",
+    "word_ids": [
+      "plus-ordering-01",
+      "plus-ordering-02",
+      "plus-ordering-03",
+      "plus-ordering-04",
+      "plus-ordering-05",
+      "plus-ordering-06",
+      "plus-ordering-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «заказ в кафе». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Ordering at a café. Read the examples and build the full reply.",
+      "ky": "«Кафеде буюртма берүү» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Мага",
+      "тамак-аш",
+      "тизмесин",
+      "бериңизчи."
+    ],
+    "sentence_translation": {
+      "ru": "Дайте мне меню, пожалуйста.",
+      "en": "May I have the menu, please?",
+      "ky": "Кафеде тамак-аш тизмесин сураңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-meals",
+    "title": {
+      "ru": "В течение дня",
+      "en": "Meals during the day",
+      "ky": "Күндүзгү тамактануу"
+    },
+    "location": "cafe",
+    "level": "A2",
+    "word_ids": [
+      "plus-meals-01",
+      "plus-meals-02",
+      "plus-meals-03",
+      "plus-meals-04",
+      "plus-meals-05",
+      "plus-meals-06",
+      "plus-meals-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «в течение дня». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Meals during the day. Read the examples and build the full reply.",
+      "ky": "«Күндүзгү тамактануу» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Эртең",
+      "мененки",
+      "тамакка",
+      "ботко",
+      "жедим."
+    ],
+    "sentence_translation": {
+      "ru": "На завтрак я ел кашу.",
+      "en": "I ate porridge for breakfast.",
+      "ky": "Эртең менен эмне жегениңизди айтыңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-table-manners",
+    "title": {
+      "ru": "За столом",
+      "en": "At the table",
+      "ky": "Дасторкондо"
+    },
+    "location": "cafe",
+    "level": "A2",
+    "word_ids": [
+      "plus-table-manners-01",
+      "plus-table-manners-02",
+      "plus-table-manners-03",
+      "plus-table-manners-04",
+      "plus-table-manners-05",
+      "plus-table-manners-06",
+      "plus-table-manners-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «за столом». Прочитайте примеры и соберите реплику целиком.",
+      "en": "At the table. Read the examples and build the full reply.",
+      "ky": "«Дасторкондо» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Тамагыңыз",
+      "таттуу",
+      "болсун!"
+    ],
+    "sentence_translation": {
+      "ru": "Приятного аппетита!",
+      "en": "Enjoy your meal!",
+      "ky": "Тамакка отурган адамга жакшы каалоо айтыңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-public-transport",
+    "title": {
+      "ru": "Поездка на автобусе",
+      "en": "Taking the bus",
+      "ky": "Автобус менен жүрүү"
+    },
+    "location": "bus",
+    "level": "A2",
+    "word_ids": [
+      "plus-public-transport-01",
+      "plus-public-transport-02",
+      "plus-public-transport-03",
+      "plus-public-transport-04",
+      "plus-public-transport-05",
+      "plus-public-transport-06",
+      "plus-public-transport-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «поездка на автобусе». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Taking the bus. Read the examples and build the full reply.",
+      "ky": "«Автобус менен жүрүү» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Кийинки",
+      "аялдамада",
+      "түшөм."
+    ],
+    "sentence_translation": {
+      "ru": "Я выйду на следующей остановке.",
+      "en": "I’ll get off at the next stop.",
+      "ky": "Автобустан кайда түшөрүңүздү айтыңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-street-directions",
+    "title": {
+      "ru": "Найти дорогу",
+      "en": "Finding your way",
+      "ky": "Жол табуу"
+    },
+    "location": "bus",
+    "level": "A2",
+    "word_ids": [
+      "plus-street-directions-01",
+      "plus-street-directions-02",
+      "plus-street-directions-03",
+      "plus-street-directions-04",
+      "plus-street-directions-05",
+      "plus-street-directions-06",
+      "plus-street-directions-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «найти дорогу». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Finding your way. Read the examples and build the full reply.",
+      "ky": "«Жол табуу» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Кесилиштен",
+      "оң",
+      "жакка",
+      "бурулуңуз."
+    ],
+    "sentence_translation": {
+      "ru": "На перекрёстке поверните направо.",
+      "en": "Turn right at the intersection.",
+      "ky": "Кесилиштен кайсы жакка бурулууну айтыңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-travel-details",
+    "title": {
+      "ru": "Поездка и багаж",
+      "en": "Travel and luggage",
+      "ky": "Сапар жана жүк"
+    },
+    "location": "hotel",
+    "level": "A2",
+    "word_ids": [
+      "plus-travel-details-01",
+      "plus-travel-details-02",
+      "plus-travel-details-03",
+      "plus-travel-details-04",
+      "plus-travel-details-05",
+      "plus-travel-details-06",
+      "plus-travel-details-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «поездка и багаж». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Travel and luggage. Read the examples and build the full reply.",
+      "ky": "«Сапар жана жүк» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Жүгүмдү",
+      "ушул",
+      "жерге",
+      "коём."
+    ],
+    "sentence_translation": {
+      "ru": "Я оставлю свой багаж здесь.",
+      "en": "I’ll put my luggage here.",
+      "ky": "Жүгүңүздү кайсы жерге коюп жатканыңызды айтыңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-hotel-stay",
+    "title": {
+      "ru": "Проживание в гостинице",
+      "en": "Staying at a hotel",
+      "ky": "Мейманканада калуу"
+    },
+    "location": "hotel",
+    "level": "A2",
+    "word_ids": [
+      "plus-hotel-stay-01",
+      "plus-hotel-stay-02",
+      "plus-hotel-stay-03",
+      "plus-hotel-stay-04",
+      "plus-hotel-stay-05",
+      "plus-hotel-stay-06",
+      "plus-hotel-stay-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «проживание в гостинице». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Staying at a hotel. Read the examples and build the full reply.",
+      "ky": "«Мейманканада калуу» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Эки",
+      "кишилик",
+      "бөлмө",
+      "барбы?"
+    ],
+    "sentence_translation": {
+      "ru": "Есть двухместный номер?",
+      "en": "Is there a room for two?",
+      "ky": "Эки киши бата турган бөлмө сураңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-weather-watch",
+    "title": {
+      "ru": "Прогноз погоды",
+      "en": "Weather forecast",
+      "ky": "Аба ырайынын божомолу"
+    },
+    "location": "park",
+    "level": "A2",
+    "word_ids": [
+      "plus-weather-watch-01",
+      "plus-weather-watch-02",
+      "plus-weather-watch-03",
+      "plus-weather-watch-04",
+      "plus-weather-watch-05",
+      "plus-weather-watch-06",
+      "plus-weather-watch-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «прогноз погоды». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Weather forecast. Read the examples and build the full reply.",
+      "ky": "«Аба ырайынын божомолу» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Эртең",
+      "туман",
+      "түшүшү",
+      "мүмкүн."
+    ],
+    "sentence_translation": {
+      "ru": "Завтра может быть туман.",
+      "en": "It may be foggy tomorrow.",
+      "ky": "Эртеңки аба ырайын божомолдоңуз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-landscape",
+    "title": {
+      "ru": "Земля и вода",
+      "en": "Land and water",
+      "ky": "Жер жана суу"
+    },
+    "location": "park",
+    "level": "A2",
+    "word_ids": [
+      "plus-landscape-01",
+      "plus-landscape-02",
+      "plus-landscape-03",
+      "plus-landscape-04",
+      "plus-landscape-05",
+      "plus-landscape-06",
+      "plus-landscape-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «земля и вода». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Land and water. Read the examples and build the full reply.",
+      "ky": "«Жер жана суу» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Булак",
+      "тоонун",
+      "этегинде."
+    ],
+    "sentence_translation": {
+      "ru": "Родник у подножия горы.",
+      "en": "The spring is at the foot of the mountain.",
+      "ky": "Булактын кайсы жерде экенин айтыңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-plants",
+    "title": {
+      "ru": "Растения в парке",
+      "en": "Plants in the park",
+      "ky": "Парктагы өсүмдүктөр"
+    },
+    "location": "park",
+    "level": "A2",
+    "word_ids": [
+      "plus-plants-01",
+      "plus-plants-02",
+      "plus-plants-03",
+      "plus-plants-04",
+      "plus-plants-05",
+      "plus-plants-06",
+      "plus-plants-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «растения в парке». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Plants in the park. Read the examples and build the full reply.",
+      "ky": "«Парктагы өсүмдүктөр» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Бакчага",
+      "көчөт",
+      "отургуздук."
+    ],
+    "sentence_translation": {
+      "ru": "Мы посадили саженец в саду.",
+      "en": "We planted a sapling in the garden.",
+      "ky": "Бакчага эмне отургузганыңарды айткыла."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-wild-animals",
+    "title": {
+      "ru": "Дикие животные",
+      "en": "Wild animals",
+      "ky": "Жапайы жаныбарлар"
+    },
+    "location": "park",
+    "level": "A2",
+    "word_ids": [
+      "plus-wild-animals-01",
+      "plus-wild-animals-02",
+      "plus-wild-animals-03",
+      "plus-wild-animals-04",
+      "plus-wild-animals-05",
+      "plus-wild-animals-06",
+      "plus-wild-animals-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «дикие животные». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Wild animals. Read the examples and build the full reply.",
+      "ky": "«Жапайы жаныбарлар» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Аркар",
+      "тоодо",
+      "жашайт."
+    ],
+    "sentence_translation": {
+      "ru": "Архар живёт в горах.",
+      "en": "The argali lives in the mountains.",
+      "ky": "Аркар кайда жашарын айтыңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-at-the-clinic",
+    "title": {
+      "ru": "Самочувствие на приёме",
+      "en": "How you feel at the clinic",
+      "ky": "Дарыгерге кайрылуу"
+    },
+    "location": "clinic",
+    "level": "A2",
+    "word_ids": [
+      "plus-at-the-clinic-01",
+      "plus-at-the-clinic-02",
+      "plus-at-the-clinic-03",
+      "plus-at-the-clinic-04",
+      "plus-at-the-clinic-05",
+      "plus-at-the-clinic-06",
+      "plus-at-the-clinic-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «самочувствие на приёме». Прочитайте примеры и соберите реплику целиком.",
+      "en": "How you feel at the clinic. Read the examples and build the full reply.",
+      "ky": "«Дарыгерге кайрылуу» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Бүгүн",
+      "башым",
+      "айланып",
+      "жатат."
+    ],
+    "sentence_translation": {
+      "ru": "Сегодня у меня кружится голова.",
+      "en": "I feel dizzy today.",
+      "ky": "Дарыгерге башыңыз айланып жатканын айтыңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-body-parts",
+    "title": {
+      "ru": "Части тела",
+      "en": "Parts of the body",
+      "ky": "Дене мүчөлөрү"
+    },
+    "location": "clinic",
+    "level": "A2",
+    "word_ids": [
+      "plus-body-parts-01",
+      "plus-body-parts-02",
+      "plus-body-parts-03",
+      "plus-body-parts-04",
+      "plus-body-parts-05",
+      "plus-body-parts-06",
+      "plus-body-parts-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «части тела». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Parts of the body. Read the examples and build the full reply.",
+      "ky": "«Дене мүчөлөрү» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Оң",
+      "тизем",
+      "ооруп",
+      "жатат."
+    ],
+    "sentence_translation": {
+      "ru": "У меня болит правое колено.",
+      "en": "My right knee hurts.",
+      "ky": "Дарыгерге кайсы тизеңиз ооруп жатканын айтыңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-occupations",
+    "title": {
+      "ru": "Профессии в городе",
+      "en": "City occupations",
+      "ky": "Шаардагы кесиптер"
+    },
+    "location": "bank",
+    "level": "A2",
+    "word_ids": [
+      "plus-occupations-01",
+      "plus-occupations-02",
+      "plus-occupations-03",
+      "plus-occupations-04",
+      "plus-occupations-05",
+      "plus-occupations-06",
+      "plus-occupations-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «профессии в городе». Прочитайте примеры и соберите реплику целиком.",
+      "en": "City occupations. Read the examples and build the full reply.",
+      "ky": "«Шаардагы кесиптер» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Атам",
+      "куруучу",
+      "болуп",
+      "иштейт."
+    ],
+    "sentence_translation": {
+      "ru": "Мой отец работает строителем.",
+      "en": "My father works as a builder.",
+      "ky": "Атаңыздын кесибин айтыңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-working-day",
+    "title": {
+      "ru": "Рабочий день",
+      "en": "The working day",
+      "ky": "Иш күнү"
+    },
+    "location": "bank",
+    "level": "A2",
+    "word_ids": [
+      "plus-working-day-01",
+      "plus-working-day-02",
+      "plus-working-day-03",
+      "plus-working-day-04",
+      "plus-working-day-05",
+      "plus-working-day-06",
+      "plus-working-day-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «рабочий день». Прочитайте примеры и соберите реплику целиком.",
+      "en": "The working day. Read the examples and build the full reply.",
+      "ky": "«Иш күнү» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Жыйын",
+      "саат",
+      "тогузда",
+      "башталат."
+    ],
+    "sentence_translation": {
+      "ru": "Собрание начнётся в девять.",
+      "en": "The meeting starts at nine.",
+      "ky": "Жыйын качан башталарын айтыңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-personal-routine",
+    "title": {
+      "ru": "Домашние дела",
+      "en": "Household chores",
+      "ky": "Үй тиричилиги"
+    },
+    "location": "home",
+    "level": "A2",
+    "word_ids": [
+      "plus-personal-routine-01",
+      "plus-personal-routine-02",
+      "plus-personal-routine-03",
+      "plus-personal-routine-04",
+      "plus-personal-routine-05",
+      "plus-personal-routine-06",
+      "plus-personal-routine-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «домашние дела». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Household chores. Read the examples and build the full reply.",
+      "ky": "«Үй тиричилиги» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Сабактан",
+      "кийин",
+      "идиш",
+      "жуудум."
+    ],
+    "sentence_translation": {
+      "ru": "После урока я помыл посуду.",
+      "en": "I washed the dishes after class.",
+      "ky": "Сабактан кийин эмне кылганыңызды айтыңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-phone-use",
+    "title": {
+      "ru": "Телефон и сообщения",
+      "en": "Phones and messages",
+      "ky": "Телефон жана билдирүүлөр"
+    },
+    "location": "home",
+    "level": "A2",
+    "word_ids": [
+      "plus-phone-use-01",
+      "plus-phone-use-02",
+      "plus-phone-use-03",
+      "plus-phone-use-04",
+      "plus-phone-use-05",
+      "plus-phone-use-06",
+      "plus-phone-use-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «телефон и сообщения». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Phones and messages. Read the examples and build the full reply.",
+      "ky": "«Телефон жана билдирүүлөр» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Мага",
+      "билдирүү",
+      "жөнөтүңүз."
+    ],
+    "sentence_translation": {
+      "ru": "Отправьте мне сообщение, пожалуйста.",
+      "en": "Please send me a message.",
+      "ky": "Билдирүү жөнөтүүнү сылык сураңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-digital-basics",
+    "title": {
+      "ru": "Компьютер в библиотеке",
+      "en": "Using the library computer",
+      "ky": "Китепканадагы компьютер"
+    },
+    "location": "library",
+    "level": "A2",
+    "word_ids": [
+      "plus-digital-basics-01",
+      "plus-digital-basics-02",
+      "plus-digital-basics-03",
+      "plus-digital-basics-04",
+      "plus-digital-basics-05",
+      "plus-digital-basics-06",
+      "plus-digital-basics-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «компьютер в библиотеке». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Using the library computer. Read the examples and build the full reply.",
+      "ky": "«Китепканадагы компьютер» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Файлды",
+      "компьютерге",
+      "сактадым."
+    ],
+    "sentence_translation": {
+      "ru": "Я сохранил файл на компьютере.",
+      "en": "I saved the file on the computer.",
+      "ky": "Файлды кайда сактаганыңызды айтыңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-seasons",
+    "title": {
+      "ru": "Сезоны и даты",
+      "en": "Seasons and dates",
+      "ky": "Мезгилдер жана даталар"
+    },
+    "location": "park",
+    "level": "A2",
+    "word_ids": [
+      "plus-seasons-01",
+      "plus-seasons-02",
+      "plus-seasons-03",
+      "plus-seasons-04",
+      "plus-seasons-05",
+      "plus-seasons-06",
+      "plus-seasons-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «сезоны и даты». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Seasons and dates. Read the examples and build the full reply.",
+      "ky": "«Мезгилдер жана даталар» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Жазында",
+      "бактар",
+      "гүлдөйт."
+    ],
+    "sentence_translation": {
+      "ru": "Весной деревья цветут.",
+      "en": "Trees blossom in spring.",
+      "ky": "Бактар кайсы мезгилде гүлдөй турганын айтыңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-relative-time",
+    "title": {
+      "ru": "До, после и вовремя",
+      "en": "Before, after and on time",
+      "ky": "Мурун, кийин жана өз убагында"
+    },
+    "location": "bank",
+    "level": "A2",
+    "word_ids": [
+      "plus-relative-time-01",
+      "plus-relative-time-02",
+      "plus-relative-time-03",
+      "plus-relative-time-04",
+      "plus-relative-time-05",
+      "plus-relative-time-06"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «до, после и вовремя». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Before, after and on time. Read the examples and build the full reply.",
+      "ky": "«Мурун, кийин жана өз убагында» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Ал",
+      "жумушка",
+      "өз",
+      "убагында",
+      "келди."
+    ],
+    "sentence_translation": {
+      "ru": "Он пришёл на работу вовремя.",
+      "en": "He arrived at work on time.",
+      "ky": "Ал жумушка кечикпей келгенин айтыңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-hospitality",
+    "title": {
+      "ru": "Как встречают гостей",
+      "en": "Welcoming guests",
+      "ky": "Конок тосуу"
+    },
+    "location": "home",
+    "level": "A2",
+    "word_ids": [
+      "plus-hospitality-01",
+      "plus-hospitality-02",
+      "plus-hospitality-03",
+      "plus-hospitality-04",
+      "plus-hospitality-05",
+      "plus-hospitality-06",
+      "plus-hospitality-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «как встречают гостей». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Welcoming guests. Read the examples and build the full reply.",
+      "ky": "«Конок тосуу» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Конокторду",
+      "төргө",
+      "өткөрдүк."
+    ],
+    "sentence_translation": {
+      "ru": "Мы проводили гостей на почётное место.",
+      "en": "We showed the guests to the places of honor.",
+      "ky": "Конокторду кайсы жерге өткөргөнүңөрдү айткыла."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-crafts",
+    "title": {
+      "ru": "Ремесло и орнамент",
+      "en": "Craft and ornament",
+      "ky": "Кол өнөр жана оймо"
+    },
+    "location": "library",
+    "level": "A2",
+    "word_ids": [
+      "plus-crafts-01",
+      "plus-crafts-02",
+      "plus-crafts-03",
+      "plus-crafts-04",
+      "plus-crafts-05",
+      "plus-crafts-06",
+      "plus-crafts-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «ремесло и орнамент». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Craft and ornament. Read the examples and build the full reply.",
+      "ky": "«Кол өнөр жана оймо» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Шырдак",
+      "кийизден",
+      "жасалат."
+    ],
+    "sentence_translation": {
+      "ru": "Шырдак делают из войлока.",
+      "en": "A shyrdak is made of felt.",
+      "ky": "Шырдак эмнеден жасаларын айтыңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-emotions-regular",
+    "title": {
+      "ru": "Эмоции и реакции",
+      "en": "Feelings and reactions",
+      "ky": "Сезимдер жана мамиле"
+    },
+    "location": "home",
+    "level": "A2",
+    "word_ids": [
+      "plus-emotions-regular-01",
+      "plus-emotions-regular-02",
+      "plus-emotions-regular-03",
+      "plus-emotions-regular-04",
+      "plus-emotions-regular-05",
+      "plus-emotions-regular-06",
+      "plus-emotions-regular-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «эмоции и реакции». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Feelings and reactions. Read the examples and build the full reply.",
+      "ky": "«Сезимдер жана мамиле» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Кабарыңды",
+      "укканда",
+      "сүйүндүм."
+    ],
+    "sentence_translation": {
+      "ru": "Я обрадовался, услышав твою новость.",
+      "en": "I was happy to hear your news.",
+      "ky": "Досуңуздун кабарына сүйүнгөнүңүздү айтыңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-plans-and-intentions",
+    "title": {
+      "ru": "Планы и договорённости",
+      "en": "Plans and arrangements",
+      "ky": "План жана макулдашуу"
+    },
+    "location": "school",
+    "level": "A2",
+    "word_ids": [
+      "plus-plans-and-intentions-01",
+      "plus-plans-and-intentions-02",
+      "plus-plans-and-intentions-03",
+      "plus-plans-and-intentions-04",
+      "plus-plans-and-intentions-05",
+      "plus-plans-and-intentions-06",
+      "plus-plans-and-intentions-07"
+    ],
+    "minutes": 6,
+    "note": {
+      "ru": "Тема «планы и договорённости». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Plans and arrangements. Read the examples and build the full reply.",
+      "ky": "«План жана макулдашуу» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Эртең",
+      "саат",
+      "төрттө",
+      "жолугалы."
+    ],
+    "sentence_translation": {
+      "ru": "Давай встретимся завтра в четыре.",
+      "en": "Let’s meet tomorrow at four.",
+      "ky": "Эртеңки жолугушууга убакыт сунуштаңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-opinion",
+    "title": {
+      "ru": "Как выразить своё мнение",
+      "en": "Expressing an opinion",
+      "ky": "Өз пикирин билдирүү"
+    },
+    "location": "library",
+    "level": "B1",
+    "word_ids": [
+      "plus-opinion-01",
+      "plus-opinion-02",
+      "plus-opinion-03",
+      "plus-opinion-04",
+      "plus-opinion-05",
+      "plus-opinion-06",
+      "plus-opinion-07"
+    ],
+    "minutes": 10,
+    "note": {
+      "ru": "«Менимче» вводит личную оценку. Перед причиной можно сказать «анткени».",
+      "en": "Менимче introduces a personal view. Use анткени to introduce a reason.",
+      "ky": "«Менимче» өз пикириңизди билдирет. Себепти «анткени» менен түшүндүрсөңүз болот."
+    },
+    "sentence": [
+      "Менимче,",
+      "китеп",
+      "кызыктуу",
+      "экен."
+    ],
+    "sentence_translation": {
+      "ru": "По-моему, книга интересная.",
+      "en": "I think the book is interesting.",
+      "ky": "Өз оюңузду «менимче» деп баштаңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ],
+    "reading": {
+      "text": "Айдана менен Темир бир эле аңгемени окушту. Айданага башкы каармандын акырында айылга кайтып келгени жакты. Темир болсо анын шаарда калып, жаңы иш баштаганын каалады. Экөө тең аңгеме кызыктуу болгонун айтышты. Китепканада алар эки башка аяк тууралуу сүйлөштү.",
+      "question": {
+        "ru": "В чём мнения друзей разошлись?",
+        "en": "What did the readers disagree about?",
+        "ky": "Эки окурмандын пикири эмнеден айырмаланды?"
+      },
+      "choices": [
+        "Каармандын акырында кайда болгону тууралуу.",
+        "Аңгеменин кызыктуу болгону тууралуу.",
+        "Китепкананын дареги тууралуу."
+      ],
+      "answer": 0,
+      "explanation": {
+        "ru": "Обоим рассказ понравился. Они разошлись во мнении о том, где должен остаться герой.",
+        "en": "Both enjoyed the story. They disagreed about where the character should end up.",
+        "ky": "Аңгеме экөөнө тең жакты. Алар каармандын кайда калышы керектиги боюнча макул болушкан жок."
+      }
+    }
+  },
+  {
+    "id": "plus-explaining",
+    "title": {
+      "ru": "Причина и следствие",
+      "en": "Cause and effect",
+      "ky": "Себеп жана натыйжа"
+    },
+    "location": "school",
+    "level": "B1",
+    "word_ids": [
+      "plus-explaining-01",
+      "plus-explaining-02",
+      "plus-explaining-03",
+      "plus-explaining-04",
+      "plus-explaining-05",
+      "plus-explaining-06",
+      "plus-explaining-07"
+    ],
+    "minutes": 8,
+    "note": {
+      "ru": "Суффиксы -гандыктан, -гендиктен, -кандыктан и -кендиктен связывают причину со следствием.",
+      "en": "The endings -гандыктан, -гендиктен, -кандыктан and -кендиктен link a reason to its result.",
+      "ky": "«-гандыктан», «-гендиктен», «-кандыктан», «-кендиктен» мүчөлөрү иштин себебин билдирет."
+    },
+    "sentence": [
+      "Автобус",
+      "кечиккендиктен,",
+      "сабакка",
+      "кечигип",
+      "келдим."
+    ],
+    "sentence_translation": {
+      "ru": "Из-за задержки автобуса я опоздал на урок.",
+      "en": "I was late for class because the bus was delayed.",
+      "ky": "Сабакка эмнеден улам кечиккениңизди түшүндүрүңүз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ],
+    "sentence_variants": [
+      "Автобус кечиккендиктен, сабакка кечигип келдим.",
+      "Сабакка автобус кечиккендиктен кечигип келдим."
+    ],
+    "grammar_exercise": {
+      "question": {
+        "ru": "Выберите фразу, в которой опоздание автобуса названо причиной.",
+        "en": "Choose the sentence in which the delayed bus explains the result.",
+        "ky": "Автобустун кечиккени себеп болгон сүйлөмдү тандаңыз."
+      },
+      "choices": [
+        "Автобус кечиккендиктен, сабакка кечигип келдим.",
+        "Автобус кечиксе, мен жөө барам.",
+        "Автобус кечиккенине карабастан, сабакка өз убагында келдим."
+      ],
+      "answer": 0,
+      "explanation": {
+        "ru": "«Кечиккендиктен» связывает задержку с фактическим опозданием на урок.",
+        "en": "Кечиккендиктен gives the reason for arriving late for class.",
+        "ky": "«Кечиккендиктен» сабакка эмне үчүн кеч барганын түшүндүрөт."
+      }
+    }
+  },
+  {
+    "id": "plus-comparing",
+    "title": {
+      "ru": "Сравниваем варианты",
+      "en": "Comparing options",
+      "ky": "Тандоолорду салыштыруу"
+    },
+    "location": "market",
+    "level": "B1",
+    "word_ids": [
+      "plus-comparing-01",
+      "plus-comparing-02",
+      "plus-comparing-03",
+      "plus-comparing-04",
+      "plus-comparing-05",
+      "plus-comparing-06",
+      "plus-comparing-07"
+    ],
+    "minutes": 10,
+    "note": {
+      "ru": "Форма «мурдагыдан» указывает, с чем сравнивают. «Кыскараак» обозначает меньшую длину.",
+      "en": "Мурдагыдан supplies the comparison, and кыскараак means “shorter”.",
+      "ky": "«Мурдагыдан» салыштырылган нерсени көрсөтөт. «Кыскараак» анын узун эмес экенин билдирет."
+    },
+    "sentence": [
+      "Бул",
+      "жол",
+      "мурдагыдан",
+      "кыскараак."
+    ],
+    "sentence_translation": {
+      "ru": "Этот путь короче прежнего.",
+      "en": "This route is shorter than the old one.",
+      "ky": "Эки жолду узундугу боюнча салыштырыңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ],
+    "sentence_variants": [
+      "Бул жол мурдагыдан кыскараак.",
+      "Мурдагыдан бул жол кыскараак."
+    ],
+    "reading": {
+      "text": "Мээрим базарга эки жол менен бара алат. Биринчи жол кыска, бирок анда тротуар тар жана машиналар көп жүрөт. Экинчи жол бир аз узунураак, бирок ал парк аркылуу өтөт. Мээрим инисин ээрчитип бара жаткандыктан, тротуары кең экинчи жолду тандады.",
+      "question": {
+        "ru": "Какой довод оказался решающим?",
+        "en": "What was the deciding factor?",
+        "ky": "Кайсы себеп чечүүчү болду?"
+      },
+      "choices": [
+        "Экинчи жолдо иниси менен басуу ыңгайлуу.",
+        "Биринчи жол андан кыска.",
+        "Экинчи жолдо машиналар көбүрөөк жүрөт."
+      ],
+      "answer": 0,
+      "explanation": {
+        "ru": "С ребёнком удобнее идти по широкому тротуару.",
+        "en": "A wide pavement made the second route easier with her brother.",
+        "ky": "Иниси менен кең тротуарда басуу ыңгайлуу болгондуктан, экинчи жолду тандады."
+      }
+    }
+  },
+  {
+    "id": "plus-despite",
+    "title": {
+      "ru": "Уступка и противопоставление",
+      "en": "Concession and contrast",
+      "ky": "Каршылыкты билдирүү"
+    },
+    "location": "library",
+    "level": "B1",
+    "word_ids": [
+      "plus-despite-01",
+      "plus-despite-02",
+      "plus-despite-03",
+      "plus-despite-04",
+      "plus-despite-05",
+      "plus-despite-06",
+      "plus-despite-07"
+    ],
+    "minutes": 8,
+    "note": {
+      "ru": "После «карабастан» результат противоречит ожиданию. «Жамгырга» стоит в дательном падеже.",
+      "en": "Карабастан introduces an outcome that runs against expectations. The preceding noun is dative.",
+      "ky": "«Карабастан» күтүлгөнгө каршы жыйынтыкты билдирет. «Жамгырга» барыш жөндөмөдө турат."
+    },
+    "sentence": [
+      "Жамгырга",
+      "карабастан",
+      "сейилге",
+      "чыктык."
+    ],
+    "sentence_translation": {
+      "ru": "Несмотря на дождь, мы пошли гулять.",
+      "en": "We went for a walk despite the rain.",
+      "ky": "Жамгыр сейилдөөгө тоскоол болбогонун айтыңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ],
+    "grammar_exercise": {
+      "question": {
+        "ru": "Где выражен неожиданный результат вопреки дождю?",
+        "en": "Which sentence expresses an unexpected result despite the rain?",
+        "ky": "Жамгырга карабай болгон ишти көрсөткөн сүйлөмдү тандаңыз."
+      },
+      "choices": [
+        "Жамгырга карабастан сейилге чыктык.",
+        "Жамгыр жаагандыктан сейилге чыккан жокпуз.",
+        "Эгер жамгыр жаабаса, сейилге чыгабыз."
+      ],
+      "answer": 0,
+      "explanation": {
+        "ru": "«Карабастан» показывает, что дождь не помешал прогулке.",
+        "en": "Карабастан shows that the rain did not stop the walk.",
+        "ky": "«Карабастан» жамгыр сейилге тоскоол болбогонун билдирет."
+      }
+    }
+  },
+  {
+    "id": "plus-organising",
+    "title": {
+      "ru": "Организуем встречу",
+      "en": "Organising a meeting",
+      "ky": "Жолугушуу уюштуруу"
+    },
+    "location": "school",
+    "level": "B1",
+    "word_ids": [
+      "plus-organising-01",
+      "plus-organising-02",
+      "plus-organising-03",
+      "plus-organising-04",
+      "plus-organising-05",
+      "plus-organising-06",
+      "plus-organising-07"
+    ],
+    "minutes": 10,
+    "note": {
+      "ru": "«Жума күнүнө» в этой фразе отвечает на вопрос «на какой день перенесли?».",
+      "en": "Жума күнүнө answers “what day was it moved to?”.",
+      "ky": "«Жума күнүнө» деген сөз айкашы «кайсы күнгө?» деген суроого жооп берет."
+    },
+    "sentence": [
+      "Жолугушууну",
+      "жума",
+      "күнүнө",
+      "жылдырдык."
+    ],
+    "sentence_translation": {
+      "ru": "Мы перенесли встречу на пятницу.",
+      "en": "We moved the meeting to Friday.",
+      "ky": "Жолугушуунун жаңы күнүн айтыңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ],
+    "reading": {
+      "text": "Китеп окуу ийриминин мүчөлөрү, көңүл буруңуздар! Бейшембиде чоң залда оңдоо иштери жүрөт. Ошондуктан жолугушуу жума күнүнө жылдырылды. Сааты өзгөргөн жок: саат төрттө баштайбыз. Бул жолу экинчи кабаттагы кичине бөлмөгө келиңиздер. Талкууга китептен бир үзүндү тандап келиңиздер.",
+      "question": {
+        "ru": "Что изменилось во встрече?",
+        "en": "What changed about the meeting?",
+        "ky": "Жолугушуунун эмнеси өзгөрдү?"
+      },
+      "choices": [
+        "Күнү менен бөлмөсү өзгөрдү.",
+        "Сааты гана өзгөрдү.",
+        "Жолугушуу болбой калды."
+      ],
+      "answer": 0,
+      "explanation": {
+        "ru": "Встреча состоится в пятницу, в маленькой комнате. Время осталось прежним.",
+        "en": "It will take place on Friday in the small room. The time stayed the same.",
+        "ky": "Жолугушуу жума күнү кичине бөлмөдө болот. Сааты өзгөргөн жок."
+      }
+    }
+  },
+  {
+    "id": "plus-career",
+    "title": {
+      "ru": "Будущая профессия",
+      "en": "A future career",
+      "ky": "Келечектеги кесип"
+    },
+    "location": "school",
+    "level": "B1",
+    "word_ids": [
+      "plus-career-01",
+      "plus-career-02",
+      "plus-career-03",
+      "plus-career-04",
+      "plus-career-05",
+      "plus-career-06",
+      "plus-career-07"
+    ],
+    "minutes": 10,
+    "note": {
+      "ru": "Тема «будущая профессия». Прочитайте примеры и соберите реплику целиком.",
+      "en": "A future career. Read the examples and build the full reply.",
+      "ky": "«Келечектеги кесип» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Мен",
+      "келечекте",
+      "багбан",
+      "болгум",
+      "келет."
+    ],
+    "sentence_translation": {
+      "ru": "В будущем я хочу стать садовником.",
+      "en": "I want to become a gardener in the future.",
+      "ky": "Келечекте кайсы кесипте иштегиңиз келерин айтыңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ],
+    "reading": {
+      "text": "Мээрим багбан болууну ойлонуп жүргөн. Ал жайында парктагы багбанга жардам берип, көчөттөрдү сугарды. Жумуш эрте башталгандыктан, кээде ага кыйын болду. Ошентсе да, ал өзү отургузган көчөттөрдүн өскөнүн көрүп сүйүндү. Күзүндө өсүмдүктөр тууралуу көбүрөөк билүү үчүн ийримге жазылды.",
+      "question": {
+        "ru": "Что сделала Мээрим после летнего опыта?",
+        "en": "What did Meerim do after the summer experience?",
+        "ky": "Мээрим жайкы тажрыйбадан кийин эмне кылды?"
+      },
+      "choices": [
+        "Өсүмдүктөр тууралуу ийримге жазылды.",
+        "Жайында паркка бир да жолу барган жок.",
+        "Көчөттөрдү башка паркка алып кетти."
+      ],
+      "answer": 0,
+      "explanation": {
+        "ru": "Она пошла в кружок, чтобы узнать больше о растениях.",
+        "en": "She joined a club to learn more about plants.",
+        "ky": "Өсүмдүктөр тууралуу көбүрөөк билүү үчүн ийримге жазылды."
+      }
+    }
+  },
+  {
+    "id": "plus-teamwork",
+    "title": {
+      "ru": "Работа в команде",
+      "en": "Teamwork",
+      "ky": "Команда менен иштөө"
+    },
+    "location": "bank",
+    "level": "B1",
+    "word_ids": [
+      "plus-teamwork-01",
+      "plus-teamwork-02",
+      "plus-teamwork-03",
+      "plus-teamwork-04",
+      "plus-teamwork-05",
+      "plus-teamwork-06",
+      "plus-teamwork-07"
+    ],
+    "minutes": 8,
+    "note": {
+      "ru": "Тема «работа в команде». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Teamwork. Read the examples and build the full reply.",
+      "ky": "«Команда менен иштөө» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Биз",
+      "бул",
+      "ишке",
+      "чогуу",
+      "жооп",
+      "беребиз."
+    ],
+    "sentence_translation": {
+      "ru": "Мы вместе отвечаем за эту работу.",
+      "en": "We’re responsible for this work together.",
+      "ky": "Бул ишке ким жооптуу экенин айткыла."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-community-park",
+    "title": {
+      "ru": "Чистый парк",
+      "en": "A clean park",
+      "ky": "Таза парк"
+    },
+    "location": "park",
+    "level": "B1",
+    "word_ids": [
+      "plus-community-park-01",
+      "plus-community-park-02",
+      "plus-community-park-03",
+      "plus-community-park-04",
+      "plus-community-park-05",
+      "plus-community-park-06",
+      "plus-community-park-07"
+    ],
+    "minutes": 10,
+    "note": {
+      "ru": "Отглагольная форма со словом «үчүн» выражает цель: «азайтуу үчүн».",
+      "en": "A verbal noun followed by үчүн gives the purpose: азайтуу үчүн.",
+      "ky": "«Азайтуу үчүн» деген сөз айкашы аракеттин максатын билдирет."
+    },
+    "sentence": [
+      "Таштандыларды",
+      "азайтуу",
+      "үчүн",
+      "бөтөлкөнү",
+      "кайра",
+      "колдонобуз."
+    ],
+    "sentence_translation": {
+      "ru": "Чтобы уменьшить количество мусора, мы используем бутылку повторно.",
+      "en": "We reuse the bottle to cut waste.",
+      "ky": "Бөтөлкөнү кайра колдонуу максатын айтыңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ],
+    "sentence_variants": [
+      "Таштандыларды азайтуу үчүн бөтөлкөнү кайра колдонобуз.",
+      "Бөтөлкөнү таштандыларды азайтуу үчүн кайра колдонобуз."
+    ],
+    "reading": {
+      "text": "Өткөн ишембиде окуучулар парктагы таштандыны чогултушту. Бирок эртеси отургучтардын жанында кайрадан кагаз менен желим бөтөлкөлөр жатты. Окуучулар кире беришке өзүнчө эки челек коюуну сунушташты. Багбан макул болду, бирок челектерди ким бошоторун алдын ала тактоону суранды.",
+      "question": {
+        "ru": "Почему ученики предложили поставить два контейнера?",
+        "en": "Why did the students propose two bins?",
+        "ky": "Окуучулар эмне үчүн эки челек сунушташты?"
+      },
+      "choices": [
+        "Таштанды кайра пайда болуп, аны бөлүп чогулткусу келишти.",
+        "Багбан эки отургучту алып кетти.",
+        "Балдар паркка кире албай калышты."
+      ],
+      "answer": 0,
+      "explanation": {
+        "ru": "На следующий день мусор появился снова, поэтому ребята предложили раздельный сбор.",
+        "en": "Litter reappeared, so the students proposed separate collection.",
+        "ky": "Эртеси таштанды кайра пайда болду. Аны өзүнчө чогултуу үчүн эки челек сунушташты."
+      }
+    },
+    "grammar_exercise": {
+      "question": {
+        "ru": "Какой вариант указывает на цель действия?",
+        "en": "Which version expresses the purpose of the action?",
+        "ky": "Кайсы сүйлөм аракеттин максатын көрсөтөт?"
+      },
+      "choices": [
+        "Таштандыларды азайтуу үчүн бөтөлкөнү кайра колдонобуз.",
+        "Бөтөлкөнү кайра колдондук, ошондуктан таштанды азайды.",
+        "Таштанды азайганына карабастан, бөтөлкө сатып алдык."
+      ],
+      "answer": 0,
+      "explanation": {
+        "ru": "Оборот «азайтуу үчүн» объясняет, для чего используют бутылку повторно.",
+        "en": "Азайтуу үчүн explains why the bottle is reused.",
+        "ky": "«Азайтуу үчүн» бөтөлкөнү эмне максатта кайра колдонорун көрсөтөт."
+      }
+    }
+  },
+  {
+    "id": "plus-environment",
+    "title": {
+      "ru": "Бережное отношение к природе",
+      "en": "Protecting nature",
+      "ky": "Табиятты коргоо"
+    },
+    "location": "park",
+    "level": "B1",
+    "word_ids": [
+      "plus-environment-01",
+      "plus-environment-02",
+      "plus-environment-03",
+      "plus-environment-04",
+      "plus-environment-05",
+      "plus-environment-06",
+      "plus-environment-07"
+    ],
+    "minutes": 8,
+    "note": {
+      "ru": "Тема «бережное отношение к природе». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Protecting nature. Read the examples and build the full reply.",
+      "ky": "«Табиятты коргоо» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Сууну",
+      "үнөмдөө",
+      "ар",
+      "бирибизге",
+      "байланыштуу."
+    ],
+    "sentence_translation": {
+      "ru": "Экономить воду касается каждого из нас.",
+      "en": "Saving water concerns every one of us.",
+      "ky": "Сууну үнөмдөө кимге тиешелүү экенин айтыңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-climate-and-change",
+    "title": {
+      "ru": "Наблюдения за погодой",
+      "en": "Observing weather changes",
+      "ky": "Аба ырайын байкоо"
+    },
+    "location": "park",
+    "level": "B1",
+    "word_ids": [
+      "plus-climate-and-change-01",
+      "plus-climate-and-change-02",
+      "plus-climate-and-change-03",
+      "plus-climate-and-change-04",
+      "plus-climate-and-change-05",
+      "plus-climate-and-change-06",
+      "plus-climate-and-change-07"
+    ],
+    "minutes": 8,
+    "note": {
+      "ru": "Тема «наблюдения за погодой». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Observing weather changes. Read the examples and build the full reply.",
+      "ky": "«Аба ырайын байкоо» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Быйыл",
+      "жаз",
+      "эрте",
+      "келди."
+    ],
+    "sentence_translation": {
+      "ru": "В этом году весна пришла рано.",
+      "en": "Spring came early this year.",
+      "ky": "Быйыл жаз кечикпей келгенин айтыңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-news",
+    "title": {
+      "ru": "Понимаем новость",
+      "en": "Understanding a news story",
+      "ky": "Жаңылыкты түшүнүү"
+    },
+    "location": "library",
+    "level": "B1",
+    "word_ids": [
+      "plus-news-01",
+      "plus-news-02",
+      "plus-news-03",
+      "plus-news-04",
+      "plus-news-05",
+      "plus-news-06",
+      "plus-news-07"
+    ],
+    "minutes": 8,
+    "note": {
+      "ru": "Тема «понимаем новость». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Understanding a news story. Read the examples and build the full reply.",
+      "ky": "«Жаңылыкты түшүнүү» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Бул",
+      "кабардын",
+      "булагын",
+      "текшерели."
+    ],
+    "sentence_translation": {
+      "ru": "Давайте проверим источник этой новости.",
+      "en": "Let’s check the source of this news.",
+      "ky": "Кабардын кайдан чыкканын текшерүүнү сунуштаңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-safe-internet",
+    "title": {
+      "ru": "Как проверять сообщения",
+      "en": "Checking online messages",
+      "ky": "Интернеттеги билдирүүнү текшерүү"
+    },
+    "location": "library",
+    "level": "B1",
+    "word_ids": [
+      "plus-safe-internet-01",
+      "plus-safe-internet-02",
+      "plus-safe-internet-03",
+      "plus-safe-internet-04",
+      "plus-safe-internet-05",
+      "plus-safe-internet-06",
+      "plus-safe-internet-07"
+    ],
+    "minutes": 10,
+    "note": {
+      "ru": "Тема «как проверять сообщения». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Checking online messages. Read the examples and build the full reply.",
+      "ky": "«Интернеттеги билдирүүнү текшерүү» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Шилтемени",
+      "ачардан",
+      "мурда",
+      "даректи",
+      "текшер."
+    ],
+    "sentence_translation": {
+      "ru": "Прежде чем открывать ссылку, проверь адрес.",
+      "en": "Check the address before opening the link.",
+      "ky": "Шилтемени ача электе эмне кылууну айтыңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ],
+    "reading": {
+      "text": "Элданага «Сыйлык утуп алдың!» деген билдирүү келди. Анда шилтемени ачып, телефон номерин жазуу сунушталган. Элдана билдирүүнү жөнөткөн даректи карады. Ал дарек мектептин сайтына окшош болгону менен, бир тамгасы башка экен. Элдана мектептин сайтына өзү кирип, сынак тууралуу жарыя тапкан жок.",
+      "question": {
+        "ru": "Что вызвало сомнение у Элданы?",
+        "en": "What made Eldana suspicious?",
+        "ky": "Элдана эмнеден шектенди?"
+      },
+      "choices": [
+        "Даректеги бир тамга башка экен.",
+        "Мектеп сыйлык тапшырган экен.",
+        "Шилтеме чындап мектептин сайтынан экен."
+      ],
+      "answer": 0,
+      "explanation": {
+        "ru": "Адрес выглядел знакомым, но отличался одной буквой.",
+        "en": "The address looked familiar but differed by one letter.",
+        "ky": "Дарек мектептин сайтына окшош, бирок бир тамгасы башка болгон."
+      }
+    }
+  },
+  {
+    "id": "plus-devices-and-fixes",
+    "title": {
+      "ru": "Проблема с устройством",
+      "en": "Troubleshooting a device",
+      "ky": "Түзмөктөгү көйгөй"
+    },
+    "location": "library",
+    "level": "B1",
+    "word_ids": [
+      "plus-devices-and-fixes-01",
+      "plus-devices-and-fixes-02",
+      "plus-devices-and-fixes-03",
+      "plus-devices-and-fixes-04",
+      "plus-devices-and-fixes-05",
+      "plus-devices-and-fixes-06",
+      "plus-devices-and-fixes-07"
+    ],
+    "minutes": 8,
+    "note": {
+      "ru": "Тема «проблема с устройством». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Troubleshooting a device. Read the examples and build the full reply.",
+      "ky": "«Түзмөктөгү көйгөй» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Файл",
+      "ачылбай",
+      "жатат."
+    ],
+    "sentence_translation": {
+      "ru": "Файл не открывается.",
+      "en": "The file won’t open.",
+      "ky": "Файлдагы көйгөйдү айтыңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-music-and-performance",
+    "title": {
+      "ru": "Музыка и выступление",
+      "en": "Music and performance",
+      "ky": "Музыка жана өнөр көрсөтүү"
+    },
+    "location": "cafe",
+    "level": "B1",
+    "word_ids": [
+      "plus-music-and-performance-01",
+      "plus-music-and-performance-02",
+      "plus-music-and-performance-03",
+      "plus-music-and-performance-04",
+      "plus-music-and-performance-05",
+      "plus-music-and-performance-06",
+      "plus-music-and-performance-07"
+    ],
+    "minutes": 10,
+    "note": {
+      "ru": "Тема «музыка и выступление». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Music and performance. Read the examples and build the full reply.",
+      "ky": "«Музыка жана өнөр көрсөтүү» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Комуздун",
+      "үнү",
+      "залга",
+      "жаңырды."
+    ],
+    "sentence_translation": {
+      "ru": "Звуки комуза разнеслись по залу.",
+      "en": "The sound of the komuz echoed through the hall.",
+      "ky": "Залда кандай үн жаңырганын айтыңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ],
+    "reading": {
+      "text": "Комузчу сахнага чыкканда зал тынчып калды. Ал биринчи күүгө чейин анын тарыхын кыскача айтып берди. Айнурага ушул түшүндүрмө жакты: күү эмне жөнүндө экенин билгенде аны кунт коюп укту. Досу болсо бир кечте көбүрөөк күү угууга убакыт калса жакшы болмок деп ойлоду.",
+      "question": {
+        "ru": "Почему Айнуре понравилось объяснение?",
+        "en": "Why did Ainura like the introduction?",
+        "ky": "Айнурага түшүндүрмө эмне үчүн жакты?"
+      },
+      "choices": [
+        "Ал күү тууралуу билип, кунт коюп укту.",
+        "Ал түшүндүрмөлөрдүн узак болушун каалады.",
+        "Ал сахнага өзү чыкты."
+      ],
+      "answer": 0,
+      "explanation": {
+        "ru": "Контекст помог ей внимательнее слушать пьесу.",
+        "en": "Knowing the background helped her listen more closely.",
+        "ky": "Күүнүн тарыхын билгенде, ал аны кунт коюп укту."
+      }
+    }
+  },
+  {
+    "id": "plus-stories-and-heritage",
+    "title": {
+      "ru": "Истории и наследие",
+      "en": "Stories and heritage",
+      "ky": "Аңгемелер жана мурас"
+    },
+    "location": "library",
+    "level": "B1",
+    "word_ids": [
+      "plus-stories-and-heritage-01",
+      "plus-stories-and-heritage-02",
+      "plus-stories-and-heritage-03",
+      "plus-stories-and-heritage-04",
+      "plus-stories-and-heritage-05",
+      "plus-stories-and-heritage-06",
+      "plus-stories-and-heritage-07"
+    ],
+    "minutes": 8,
+    "note": {
+      "ru": "Тема «истории и наследие». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Stories and heritage. Read the examples and build the full reply.",
+      "ky": "«Аңгемелер жана мурас» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Манасчы",
+      "эпостон",
+      "үзүндү",
+      "айтты."
+    ],
+    "sentence_translation": {
+      "ru": "Манасчы исполнил отрывок из эпоса.",
+      "en": "A Manas reciter performed an excerpt from the epic.",
+      "ky": "Манасчы эмне айтканын түшүндүрүңүз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-tradition-and-holiday",
+    "title": {
+      "ru": "Традиции и праздник",
+      "en": "A tradition and a celebration",
+      "ky": "Салт жана майрам"
+    },
+    "location": "home",
+    "level": "B1",
+    "word_ids": [
+      "plus-tradition-and-holiday-01",
+      "plus-tradition-and-holiday-02",
+      "plus-tradition-and-holiday-03",
+      "plus-tradition-and-holiday-04",
+      "plus-tradition-and-holiday-05",
+      "plus-tradition-and-holiday-06",
+      "plus-tradition-and-holiday-07"
+    ],
+    "minutes": 8,
+    "note": {
+      "ru": "Тема «традиции и праздник». Прочитайте примеры и соберите реплику целиком.",
+      "en": "A tradition and a celebration. Read the examples and build the full reply.",
+      "ky": "«Салт жана майрам» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Майрамга",
+      "арнап",
+      "сүмөлөк",
+      "жасашты."
+    ],
+    "sentence_translation": {
+      "ru": "К празднику приготовили сумолок.",
+      "en": "Sumolok was made for the celebration.",
+      "ky": "Майрамга кандай тамак жасалганын айтыңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-past-experience",
+    "title": {
+      "ru": "Рассказываем о поездке",
+      "en": "Recounting a trip",
+      "ky": "Сапар тууралуу айтып берүү"
+    },
+    "location": "hotel",
+    "level": "B1",
+    "word_ids": [
+      "plus-past-experience-01",
+      "plus-past-experience-02",
+      "plus-past-experience-03",
+      "plus-past-experience-04",
+      "plus-past-experience-05",
+      "plus-past-experience-06",
+      "plus-past-experience-07"
+    ],
+    "minutes": 10,
+    "note": {
+      "ru": "Конструкция «барган эмесмин» говорит об отсутствии прошлого опыта.",
+      "en": "Барган эмесмин expresses having had no prior experience of going somewhere.",
+      "ky": "«Барган эмесмин» мурда ал жакка барбаганыңызды билдирет."
+    },
+    "sentence": [
+      "Мурда",
+      "бул",
+      "шаарга",
+      "барган",
+      "эмесмин."
+    ],
+    "sentence_translation": {
+      "ru": "Раньше я в этом городе не бывал.",
+      "en": "I hadn’t been to this city before.",
+      "ky": "Бул шаарга биринчи жолу келгениңизди айтыңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ],
+    "reading": {
+      "text": "Буга чейин Улан бул шаарга келген эмес. Ал даректи кагазга жазып койгон, бирок кагазын автобуста унутуп калды. Улан мейманкананын жанындагы чоң паркты эстеди. Жергиликтүү бир киши парктын жолун көрсөтүп, ал мейманкананы оңой тапты.",
+      "question": {
+        "ru": "Что помогло Улану найти гостиницу?",
+        "en": "What helped Ulan find the hotel?",
+        "ky": "Улан мейманкананы кантип тапты?"
+      },
+      "choices": [
+        "Парктын жанында экенин эстеп, жол сурады.",
+        "Автобустан кагазын таап алды.",
+        "Даректи жатка айтып берди."
+      ],
+      "answer": 0,
+      "explanation": {
+        "ru": "Он запомнил ориентир и спросил у местного жителя.",
+        "en": "He remembered the landmark and asked a local for directions.",
+        "ky": "Ал паркты эстеп, жергиликтүү кишиден жол сурады."
+      }
+    }
+  },
+  {
+    "id": "plus-navigating-a-change",
+    "title": {
+      "ru": "Когда маршрут изменился",
+      "en": "When a route changes",
+      "ky": "Каттам өзгөргөндө"
+    },
+    "location": "bus",
+    "level": "B1",
+    "word_ids": [
+      "plus-navigating-a-change-01",
+      "plus-navigating-a-change-02",
+      "plus-navigating-a-change-03",
+      "plus-navigating-a-change-04",
+      "plus-navigating-a-change-05",
+      "plus-navigating-a-change-06",
+      "plus-navigating-a-change-07"
+    ],
+    "minutes": 8,
+    "note": {
+      "ru": "«Жабык болсо» выражает условие. Вторая часть сообщает, что сделает говорящий при таком условии.",
+      "en": "Жабык болсо states a condition. The second clause gives the action if that condition applies.",
+      "ky": "«Жабык болсо» шартты билдирет. Экинчи бөлүгү ошол шартта эмне кыларыңызды айтат."
+    },
+    "sentence": [
+      "Жол",
+      "жабык",
+      "болсо,",
+      "башка",
+      "каттамга",
+      "түшөбүз."
+    ],
+    "sentence_translation": {
+      "ru": "Если дорога закрыта, поедем другим маршрутом.",
+      "en": "If the road is closed, we’ll take another route.",
+      "ky": "Жол жабык болгондо кандай чечим кабыл аларыңарды айткыла."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ],
+    "grammar_exercise": {
+      "question": {
+        "ru": "В каком предложении смена маршрута зависит от условия?",
+        "en": "Which sentence makes the new route conditional?",
+        "ky": "Башка каттамга түшүүнүн шартын билдирген сүйлөмдү тандаңыз."
+      },
+      "choices": [
+        "Жол жабык болсо, башка каттамга түшөбүз.",
+        "Жол жабык болгондуктан башка каттамга түштүк.",
+        "Жол жабык экенин кечээ билдик."
+      ],
+      "answer": 0,
+      "explanation": {
+        "ru": "«Жабык болсо» вводит возможное условие. Второй вариант описывает уже произошедшее.",
+        "en": "Жабык болсо gives a possible condition. The second option describes something that already happened.",
+        "ky": "«Жабык болсо» шартты билдирет. Экинчи сүйлөм болгон окуяны айтат."
+      }
+    }
+  },
+  {
+    "id": "plus-resolving",
+    "title": {
+      "ru": "Обмен и решение проблемы",
+      "en": "Exchanges and resolving a problem",
+      "ky": "Алмаштыруу жана көйгөйдү чечүү"
+    },
+    "location": "market",
+    "level": "B1",
+    "word_ids": [
+      "plus-resolving-01",
+      "plus-resolving-02",
+      "plus-resolving-03",
+      "plus-resolving-04",
+      "plus-resolving-05",
+      "plus-resolving-06",
+      "plus-resolving-07"
+    ],
+    "minutes": 8,
+    "note": {
+      "ru": "Тема «обмен и решение проблемы». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Exchanges and resolving a problem. Read the examples and build the full reply.",
+      "ky": "«Алмаштыруу жана көйгөйдү чечүү» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Мүмкүн",
+      "болсо,",
+      "бул",
+      "көйнөктү",
+      "алмаштырып",
+      "бериңизчи."
+    ],
+    "sentence_translation": {
+      "ru": "Если возможно, обменяйте эту рубашку, пожалуйста.",
+      "en": "If possible, could you exchange this shirt?",
+      "ky": "Көйнөктү сылык түрдө алмаштырууну сураңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-accounts-and-payments",
+    "title": {
+      "ru": "Банковская операция",
+      "en": "At the bank",
+      "ky": "Банктагы иш"
+    },
+    "location": "bank",
+    "level": "B1",
+    "word_ids": [
+      "plus-accounts-and-payments-01",
+      "plus-accounts-and-payments-02",
+      "plus-accounts-and-payments-03",
+      "plus-accounts-and-payments-04",
+      "plus-accounts-and-payments-05",
+      "plus-accounts-and-payments-06",
+      "plus-accounts-and-payments-07"
+    ],
+    "minutes": 8,
+    "note": {
+      "ru": "Тема «банковская операция». Прочитайте примеры и соберите реплику целиком.",
+      "en": "At the bank. Read the examples and build the full reply.",
+      "ky": "«Банктагы иш» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Которуунун",
+      "суммасын",
+      "текшериңиз."
+    ],
+    "sentence_translation": {
+      "ru": "Проверьте сумму перевода.",
+      "en": "Check the amount of the transfer.",
+      "ky": "Которуудан мурда эмнени текшерүү керектигин айтыңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-city-access",
+    "title": {
+      "ru": "Доступный городской маршрут",
+      "en": "An accessible route",
+      "ky": "Жеткиликтүү шаардык багыт"
+    },
+    "location": "bus",
+    "level": "B1",
+    "word_ids": [
+      "plus-city-access-01",
+      "plus-city-access-02",
+      "plus-city-access-03",
+      "plus-city-access-04",
+      "plus-city-access-05",
+      "plus-city-access-06",
+      "plus-city-access-07"
+    ],
+    "minutes": 8,
+    "note": {
+      "ru": "Тема «доступный городской маршрут». Прочитайте примеры и соберите реплику целиком.",
+      "en": "An accessible route. Read the examples and build the full reply.",
+      "ky": "«Жеткиликтүү шаардык багыт» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Ыңгайлуу",
+      "өтмөк",
+      "ар",
+      "бир",
+      "адамга",
+      "керек."
+    ],
+    "sentence_translation": {
+      "ru": "Удобный переход нужен каждому.",
+      "en": "Everyone needs a convenient crossing.",
+      "ky": "Ыңгайлуу өтмөк кимге керек экенин айтыңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-discussion-structure",
+    "title": {
+      "ru": "Связный рассказ",
+      "en": "A connected account",
+      "ky": "Байланыштуу баян"
+    },
+    "location": "library",
+    "level": "B1",
+    "word_ids": [
+      "plus-discussion-structure-01",
+      "plus-discussion-structure-02",
+      "plus-discussion-structure-03",
+      "plus-discussion-structure-04",
+      "plus-discussion-structure-05",
+      "plus-discussion-structure-06",
+      "plus-discussion-structure-07"
+    ],
+    "minutes": 8,
+    "note": {
+      "ru": "Тема «связный рассказ». Прочитайте примеры и соберите реплику целиком.",
+      "en": "A connected account. Read the examples and build the full reply.",
+      "ky": "«Байланыштуу баян» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Мисалы,",
+      "китепти",
+      "эртең",
+      "кайтарса",
+      "болот."
+    ],
+    "sentence_translation": {
+      "ru": "Например, книгу можно вернуть завтра.",
+      "en": "For example, you can return the book tomorrow.",
+      "ky": "Китепти кайтарууга бир күндү мисал келтириңиз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-polite-nuance",
+    "title": {
+      "ru": "Вежливая просьба и условие",
+      "en": "Polite requests and conditions",
+      "ky": "Сылык өтүнүч жана шарт"
+    },
+    "location": "hotel",
+    "level": "B1",
+    "word_ids": [
+      "plus-polite-nuance-01",
+      "plus-polite-nuance-02",
+      "plus-polite-nuance-03",
+      "plus-polite-nuance-04",
+      "plus-polite-nuance-05",
+      "plus-polite-nuance-06",
+      "plus-polite-nuance-07"
+    ],
+    "minutes": 8,
+    "note": {
+      "ru": "«Мүмкүн болсо» смягчает просьбу, а «-ңызчы» делает обращение вежливым.",
+      "en": "Мүмкүн болсо softens the request. The ending -ңызчы marks a polite request.",
+      "ky": "«Мүмкүн болсо» өтүнүчтү жумшартат. «-ңызчы» мүчөсү сылык өтүнүчтү билдирет."
+    },
+    "sentence": [
+      "Эгер",
+      "мүмкүн",
+      "болсо,",
+      "терезени",
+      "ачыңызчы."
+    ],
+    "sentence_translation": {
+      "ru": "Если возможно, откройте окно, пожалуйста.",
+      "en": "Please open the window if possible.",
+      "ky": "Терезени ачууну сылык сураңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  },
+  {
+    "id": "plus-feelings-and-support",
+    "title": {
+      "ru": "Поддержать собеседника",
+      "en": "Supporting someone",
+      "ky": "Маектешке колдоо көрсөтүү"
+    },
+    "location": "home",
+    "level": "B1",
+    "word_ids": [
+      "plus-feelings-and-support-01",
+      "plus-feelings-and-support-02",
+      "plus-feelings-and-support-03",
+      "plus-feelings-and-support-04",
+      "plus-feelings-and-support-05",
+      "plus-feelings-and-support-06",
+      "plus-feelings-and-support-07"
+    ],
+    "minutes": 8,
+    "note": {
+      "ru": "Тема «поддержать собеседника». Прочитайте примеры и соберите реплику целиком.",
+      "en": "Supporting someone. Read the examples and build the full reply.",
+      "ky": "«Маектешке колдоо көрсөтүү» темасы. Мисалдарды окуп, сүйлөмдү түзүңүз."
+    },
+    "sentence": [
+      "Сага",
+      "жардам",
+      "керек",
+      "болсо,",
+      "айтып",
+      "кой."
+    ],
+    "sentence_translation": {
+      "ru": "Если тебе нужна помощь, скажи.",
+      "en": "Let me know if you need help.",
+      "ky": "Досуңузга жардам берүүгө даяр экениңизди айтыңыз."
+    },
+    "distractors": [
+      "тарак",
+      "сүрөт",
+      "учак"
+    ]
+  }
+]

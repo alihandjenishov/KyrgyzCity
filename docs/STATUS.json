@@ -1,0 +1,18 @@
+{
+  "version": "0.2.0",
+  "foundation": "original 0.1.0 frontend and 0.1.1 launcher backup",
+  "counts": {
+    "vocabulary": 719,
+    "new_vocabulary": 559,
+    "vocabulary_by_level": {"A1": 328, "A2": 223, "B1": 168},
+    "lessons": 98,
+    "locations": 10,
+    "dialogues": 38,
+    "quests": 12
+  },
+  "available_levels": ["A1", "A2", "B1"],
+  "locked_levels": ["B2", "C1", "C2"],
+  "teacher_reviewed_words": 0,
+  "recordings_provided": 0,
+  "published": false
+}

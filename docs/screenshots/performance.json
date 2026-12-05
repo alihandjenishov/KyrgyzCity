@@ -1,0 +1,14 @@
+[
+  {
+    "label": "before",
+    "timeToMarkersMs": 1986,
+    "fps": 6.8,
+    "frames": 29
+  },
+  {
+    "label": "after",
+    "timeToMarkersMs": 1605,
+    "fps": 6,
+    "frames": 26
+  }
+]
