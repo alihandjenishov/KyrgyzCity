@@ -38,7 +38,7 @@ def render(request, template='index.html', lang='ru', **extra):
         'alternates': {l: (origin + '/lessons/' + l + ('/' + request.url.path.split('/')[3] if len(request.url.path.split('/')) > 3 else '') if request.url.path.startswith('/lessons/') else origin + request.url.path + '?lang=' + l) for l in ['ru','en','ky']},
         'assets': asset_tags(), 'origin': origin, 'canonical': origin + request.url.path + ('?lang=' + lang if lang != 'ru' and not request.url.path.startswith('/lessons/') else '') if origin else None,
         'levels': LEVELS, 'locked_levels': LOCKED_LEVELS,
-        'authors': 'Создано учениками 10B класса Бишкекского кыргызско-турецкого лицея имени Чингиза Айтматова: Шабданов Эмир, Дженишов Алихан и Исламбеков Алишер',
+        'authors': 'Создано учениками 10Б класса Бишкекского лицея имени Ч. Айтматова: Шабданов Эмир, Дженишов Алихан и Исламбеков Алишер',
         **extra})
 
 @app.middleware('http')

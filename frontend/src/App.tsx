@@ -54,6 +54,14 @@ import { WordCard, LessonPlayer, DialoguePlayer, MiniMap } from "./components/Le
 import { Recorder } from "./audio/Recorder";
 import { interiorWordIds, movementKeys } from "./game/shared";
 import { canWalk, obstacles } from "./game/navigation";
+
+import cafeImg from "./images/cafe.png";
+import clinicImg from "./images/clinic.png";
+import homeImg from "./images/home.png";
+import libraryImg from "./images/library.png";
+import marketImg from "./images/market.png";
+import schoolImg from "./images/school.png";
+
 const CityScene = lazy(() => import("./game/CityScene"));
 type Page =
   | "home"
@@ -63,6 +71,7 @@ type Page =
   | "missions"
   | "practice"
   | "progress"
+  | "settings"
   | "about"
   | "privacy";
 type Window =
@@ -84,7 +93,17 @@ const nav = [
   ["missions", Flag],
   ["practice", Mic],
   ["progress", ChartNoAxesCombined],
+  ["settings", Settings],
+  ["about", HelpCircle],
 ] as const;
+const imagesMap: Record<string, string> = {
+  cafe: cafeImg,
+  clinic: clinicImg,
+  home: homeImg,
+  library: libraryImg,
+  market: marketImg,
+  school: schoolImg,
+};
 function currentPage(): Page {
   const hash = location.hash.slice(1);
   if (["dictionary", "missions", "practice", "progress"].includes(hash)) return hash as Page;
@@ -132,10 +151,7 @@ export default function App() {
   if (!data)
     return (
       <div className="loading-screen">
-        <div className="brand-symbol">
-          <Mountain />
-        </div>
-        <h1>Kyrgyz City</h1>
+        <h1 className="brand-text">Kyrgyz City</h1>
         <p>{t(error ? "loadError" : "loading", "ru")}</p>
         {error && (
           <button className="btn primary" onClick={() => location.reload()}>
@@ -499,14 +515,9 @@ function Application({ data }: { data: Catalogue }) {
               go("home");
             }}
           >
-            <span className="brand-symbol">
-              <Mountain size={25} />
-            </span>
-            <span>
-              Kyrgyz City
-            </span>
+            <span>Kyrgyz City</span>
           </a>
-          <nav>
+          <nav className="sidebar-whole">
             {nav.map(([id, Icon]) => (
               <button
                 key={id}
@@ -520,14 +531,6 @@ function Application({ data }: { data: Catalogue }) {
             ))}
           </nav>
           <div className="sidebar-bottom">
-            <button onClick={() => setWin({ type: "settings" })}>
-              <Settings size={18} />
-              {t("settings", L)}
-            </button>
-            <button onClick={() => go("about")}>
-              <HelpCircle size={18} />
-              {t("about", L)}
-            </button>
             <button className="privacy-link" onClick={() => go("privacy")}>
               {t("privacy", L)}
             </button>
@@ -550,8 +553,7 @@ function Application({ data }: { data: Catalogue }) {
             </div>
             <div className="topbar-right">
               <div className="xp-pill">
-                <Sparkles size={15} />
-                <strong>{p.xp}</strong> XP
+                <strong>{p.xp} XP</strong>
               </div>
               {languageSelect}
               <button
@@ -580,24 +582,6 @@ function Application({ data }: { data: Catalogue }) {
                     <button className="btn primary large" onClick={start}>
                       {t(p.started ? "continue" : "play", L)}
                     </button>
-                    <button className="text-button" onClick={() => setWin({ type: "help" })}>
-                      <span className="play-circle">▷</span>
-                      {t("how", L)}
-                    </button>
-                    <div className="hero-facts">
-                      <span>
-                        <Map size={16} />
-                        10 {t("allLocations", L).toLocaleLowerCase()}
-                      </span>
-                      <span>
-                        <BookOpen size={16} />
-                        {data.lessons.length} {t("lessons", L).toLocaleLowerCase()}
-                      </span>
-                      <span>
-                        <Star size={16} />
-                        719 {t("words", L)}
-                      </span>
-                    </div>
                   </div>
                 </section>
                 <section className="discovery">
@@ -612,7 +596,6 @@ function Application({ data }: { data: Catalogue }) {
                         setWin({ type: "map" });
                       }}
                     >
-                      {t("allLocations", L)}
                       <ArrowRight size={17} />
                     </button>
                   </div>
@@ -626,8 +609,10 @@ function Application({ data }: { data: Catalogue }) {
                           </span>
                           <h3>{loc.title[L]}</h3>
                           <span>
+                            {t("lessons", L)}
+                            {": "}
                             {data.lessons.filter((l) => l.location === loc.id).length}{" "}
-                            {t("lessons", L).toLocaleLowerCase()} <ChevronRight size={16} />
+                            <ChevronRight size={16} />
                           </span>
                         </div>
                       </button>
@@ -648,7 +633,6 @@ function Application({ data }: { data: Catalogue }) {
                   </span>
                   {indoor && (
                     <button className="btn secondary compact" onClick={leave}>
-                      <ArrowLeft size={16} />
                       {t("exit", L)}
                     </button>
                   )}
@@ -695,7 +679,6 @@ function Application({ data }: { data: Catalogue }) {
                     </div>
                     <button className="btn primary compact" onClick={() => enter(near)}>
                       {t("enter", L)}
-                      <ArrowRight size={16} />
                     </button>
                   </div>
                 )}
@@ -790,11 +773,7 @@ function Application({ data }: { data: Catalogue }) {
             )}
             {page === "lessons" && (
               <>
-                <PageHeading
-                  eyebrow=""
-                  title={t("lessons", L)}
-                  text=""
-                />
+                <PageHeading eyebrow="" title={t("lessons", L)} text="" />
                 <div className="filter-row">
                   {["all", ...levels].map((f) => (
                     <button
@@ -900,7 +879,7 @@ function Application({ data }: { data: Catalogue }) {
                   ))}
                 </div>
                 <div className="filter-row dictionary-selects">
-                  <label>
+                  <label className="selection-filter">
                     {t("level", L)}
                     <select
                       value={wordLevel}
@@ -915,7 +894,7 @@ function Application({ data }: { data: Catalogue }) {
                       ))}
                     </select>
                   </label>
-                  <label>
+                  <label className="selection-filter">
                     {t("topic", L)}
                     <select
                       value={wordTopic}
@@ -928,23 +907,6 @@ function Application({ data }: { data: Catalogue }) {
                       {topics.map((id) => (
                         <option value={id} key={id}>
                           {t("topic-" + id, L)}
-                        </option>
-                      ))}
-                    </select>
-                  </label>
-                  <label>
-                    {t("locationFilter", L)}
-                    <select
-                      value={wordPlace}
-                      onChange={(e) => {
-                        setWordPlace(e.target.value);
-                        setWordLimit(48);
-                      }}
-                    >
-                      <option value="">{t("all", L)}</option>
-                      {data.locations.map((place) => (
-                        <option value={place.id} key={place.id}>
-                          {place.title[L]}
                         </option>
                       ))}
                     </select>
@@ -1208,20 +1170,18 @@ function Application({ data }: { data: Catalogue }) {
             {(page === "about" || page === "privacy") && (
               <>
                 <PageHeading
-                  eyebrow="KYRGYZ CITY"
+                  eyebrow=""
                   title={t(page === "about" ? "aboutTitle" : "privacy", L)}
                   text={t(page === "about" ? "aboutText" : "recordPrivacy", L)}
                 />
                 <div className="about-panel">
                   {page === "about" ? (
                     <>
-                      <Mountain size={55} />
                       <p className="lead">{t("credits", L)}</p>
                       <div className="authors">
                         {["Шабданов Эмир", "Дженишов Алихан", "Исламбеков Алишер"].map(
                           (name, i) => (
-                            <div key={name}>
-                              <span>{String(i + 1).padStart(2, "0")}</span>
+                              <div key={name} className={`author${i + 1}`}>
                               <strong>{name}</strong>
                             </div>
                           ),
@@ -1254,10 +1214,7 @@ function Application({ data }: { data: Catalogue }) {
             )}
             {page !== "city" && (
               <footer className="page-footer">
-                <span>
-                  <Mountain size={16} />
-                  Kyrgyz City <span>© 2026</span>
-                </span>
+                <span>Kyrgyz City © 2026</span>
                 <button onClick={() => go("about")}>{t("about", L)}</button>
               </footer>
             )}
@@ -1532,27 +1489,10 @@ function PageHeading({ eyebrow, title, text }: { eyebrow: string; title: string;
     </div>
   );
 }
-function LocationArt({ kind, color }: { kind: string; color: string }) {
+function LocationArt({ kind }: { kind: string; color?: string }) {
   return (
-    <div
-      className={`location-art art-${kind}`}
-      style={{ "--building": color } as React.CSSProperties}
-    >
-      <div className="art-sun" />
-      <div className="art-tree left" />
-      <div className="art-building">
-        <div className="art-roof" />
-        <div className="art-windows">
-          {[0, 1, 2, 3, 4, 5].map((n) => (
-            <i key={n} />
-          ))}
-        </div>
-        <div className="art-door" />
-        {kind === "clinic" && <div className="art-cross">✚</div>}
-        {kind === "cafe" && <div className="art-awning" />}
-      </div>
-      <div className="art-tree right" />
-      <div className="art-ground" />
+    <div className="location-art">
+      <img src={imagesMap[kind]} alt={kind} className="location-art-img" />
     </div>
   );
 }

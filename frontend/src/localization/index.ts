@@ -21,7 +21,7 @@ const rows: Record<string, [string, string, string]> = {
   how: ["Как играть", "How to play", "Кантип ойнойбуз"],
   welcome: ["Кош келиңиз!", "Кош келиңиз!", "Кош келиңиз!"],
   explore: ["Исследуй и учись", "Explore & learn", "Кыдырып үйрөн"],
-  allLocations: ["Все локации", "All locations", "Бардык жайлар"],
+  allLocations: ["локаций", "locations", "жайлар"],
   currentMission: ["ТВОЯ МИССИЯ", "YOUR MISSION", "ТАПШЫРМАҢ"],
   level: ["Уровень", "Level", "Деңгээл"],
   words: ["слов", "words", "сөз"],
@@ -44,14 +44,14 @@ const rows: Record<string, [string, string, string]> = {
   learnWord: ["Запомнить слово", "Learn this word", "Сөздү үйрөнүү"],
   example: ["Пример", "Example", "Мисал"],
   noAudio: [
-    "Записи носителя пока нет.",
-    "A native-speaker recording is not available yet.",
-    "Эне тилинде сүйлөгөн адамдын жазуусу азырынча жок.",
+    "Записи пока нет.",
+    "A recording is not available yet.",
+    "Жазуусу азырынча жок.",
   ],
   noScore: [
-    "Автоматическая оценка произношения пока недоступна. Сравнивай запись самостоятельно.",
-    "Automatic pronunciation scoring is not available. Listen back and assess your own recording.",
-    "Айтылышты автоматтык баалоо азырынча жеткиликсиз. Жазууңду угуп өзүң салыштыр.",
+    "Автоматическая оценка произношения пока недоступна.",
+    "Automatic pronunciation scoring is not available yet.",
+    "Айтылышты автоматтык баалоо азырынча жеткиликсиз.",
   ],
   audio: ["Озвучка", "Listen", "Угуу"],
   record: ["Записать голос", "Record your voice", "Үнүңдү жаздыруу"],
@@ -189,14 +189,14 @@ const rows: Record<string, [string, string, string]> = {
     "Kyrgyz City — Кыргызстандагы күнүмдүк жашоо тууралуу акысыз билим берүү оюну. Каттоосуз жана жарнамасыз өзүңө ыңгайлуу темпте үйрөн.",
   ],
   credits: [
-    "Создано учениками 10B класса Бишкекского кыргызско-турецкого лицея имени Чингиза Айтматова: Шабданов Эмир, Дженишов Алихан и Исламбеков Алишер",
-    "Created by students of class 10B at the Chingiz Aitmatov Bishkek Kyrgyz-Turkish Lyceum: Shabdanov Emir, Dzhenishov Alikhan and Islambekov Alisher.",
-    "Чыңгыз Айтматов атындагы Бишкек кыргыз-түрк лицейинин 10B классынын окуучулары түздү: Шабданов Эмир, Дженишов Алихан жана Исламбеков Алишер.",
+    "Создано учениками 10Б класса Бишкекского лицея имени Ч. Айтматова:",
+    "Built by students of class 10B at the Chingiz Aitmatov Bishkek Kyrgyz-Turkish Lyceum:",
+    "Чыңгыз Айтматов атындагы Бишкек кыргыз-түрк лицейинин 10Б классынын окуучулары түздү:",
   ],
   editorial: [
-    "Учебные материалы — стартовая редакция. Проверка преподавателем — носителем языка ещё не проведена. Уровни A1–B1 обозначают сложность и не являются сертификацией.",
-    "Teaching materials are an initial edition and have not yet been reviewed by a native-speaking teacher. A1–B1 labels indicate difficulty, not certification.",
-    "Окуу материалдары — алгачкы редакция. Эне тилинде сүйлөгөн мугалимдин текшерүүсүнөн өтө элек. A1–B1 — татаалдык белгиси, сертификат эмес.",
+    "Проверка ещё не проведена. Уровни A1–B1 обозначают сложность и не являются сертификацией.",
+    "Materials have not yet been reviewed yet. A1–B1 labels indicate difficulty, not certification.",
+    "Текшерүү өтө элек. A1–B1 — татаалдык белгиси, сертификат эмес.",
   ],
   privacyText: [
     "Игра хранит имя персонажа, настройки и учебный прогресс в localStorage этого браузера. Регистрации, аналитики и рекламы нет. Микрофон включается только по нажатию кнопки. Записи временно хранятся в памяти браузера и удаляются при закрытии окна практики. Сервер не получает голос и не хранит прогресс. При публикации хостинг может вести технические журналы запросов.",
@@ -305,7 +305,7 @@ export function t(key: string, lang: Lang): string {
   return rows[key]?.[lang === "ru" ? 0 : lang === "en" ? 1 : 2] ?? key;
 }
 export const languageNames: Record<Lang, string> = {
-  ru: "Русский → Кыргызча",
-  en: "English → Kyrgyz",
-  ky: "Кыргызча · Сүйлөө",
+  ru: "Русский",
+  en: "English",
+  ky: "Кыргызча",
 };

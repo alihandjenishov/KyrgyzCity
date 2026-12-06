@@ -134,7 +134,6 @@ export function Recorder({ lang, text }: { lang: Lang; text: string }) {
           </button>
         </div>
       )}
-      <p className="notice">{t("noScore", lang)}</p>
     </div>
   );
 }
