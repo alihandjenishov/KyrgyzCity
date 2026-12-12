@@ -10,17 +10,17 @@
 {
   "id": "plus-market-measure-03",
   "ky": "Килограмм",
-  "translations": {"ru": "килограмм", "en": "kilogram", "ky": "Килограмм"},
+  "translations": { "ru": "килограмм", "en": "kilogram", "ky": "Килограмм" },
   "example": "Бир килограмм пияз алдым.",
   "category": "shopping",
   "level": "A2",
   "location": "market",
-  "context": {"ru": "Вес и количество", "en": "Weight and quantities", "ky": "Салмак жана сан"},
+  "context": { "ru": "Вес и количество", "en": "Weight and quantities", "ky": "Салмак жана сан" },
   "grammar": "Зат атооч.",
   "pos": "noun",
   "audio": null,
   "review_status": "draft",
-  "source": "Kyrgyz City Original Enhanced"
+  "source": "kyrgyzcity Original Enhanced"
 }
 ```
 
@@ -38,7 +38,7 @@
 {
   "id": "0",
   "text": "Эмне аласыз?",
-  "translation": {"ru": "Что возьмёте?", "en": "What would you like?", "ky": "Эмне аласыз?"},
+  "translation": { "ru": "Что возьмёте?", "en": "What would you like?", "ky": "Эмне аласыз?" },
   "input_mode": "word_bank",
   "expected_answer": "Алма сатып алгым келет.",
   "accepted_answers": ["Алма сатып алгым келет."],
@@ -49,7 +49,11 @@
   },
   "word_bank": ["Алма", "сатып", "алгым", "келет."],
   "distractors": ["китепте", "эртеңки"],
-  "explanation": {"ru": "«Алгым келет» выражает желание.", "en": "Алгым келет expresses a wish.", "ky": "«Алгым келет» каалоону билдирет."},
+  "explanation": {
+    "ru": "«Алгым келет» выражает желание.",
+    "en": "Алгым келет expresses a wish.",
+    "ky": "«Алгым келет» каалоону билдирет."
+  },
   "next": "1",
   "audio": null
 }

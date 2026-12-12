@@ -5,7 +5,7 @@ cd /d "%~dp0"
 set "PYTHONUTF8=1"
 set "PYTHONIOENCODING=utf-8"
 set "PYTHONUNBUFFERED=1"
-echo Kyrgyz City - starting the game
+echo kyrgyzcity - starting the game
 echo Please keep this window open.
 echo.
 if not exist main.py goto incomplete

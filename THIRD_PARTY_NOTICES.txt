@@ -1,4 +1,4 @@
-THIRD-PARTY NOTICES — Kyrgyz City
+THIRD-PARTY NOTICES — kyrgyzcity
 
 Frontend dependency licenses, copied from installed packages.
 

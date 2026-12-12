@@ -1,4 +1,4 @@
-﻿KYRGYZ CITY ORIGINAL ENHANCED — Windows x64
+﻿kyrgyzcity ORIGINAL ENHANCED — Windows x64
 
 1. Нажмите «Извлечь всё» у ZIP.
 2. Откройте распакованную папку Kyrgyz-City-Original-Enhanced.

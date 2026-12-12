@@ -1,40 +1,60 @@
-{% extends 'index.html' %}
-{% block lesson_content %}
+{% extends 'index.html' %} {% block lesson_content %}
 <main id="text-lessons">
   <header>
-    <a href="/?lang={{lang}}">Kyrgyz City</a> ·
-    <a href="/game?lang={{lang}}">{{ {'ru':'В город','en':'Explore the city','ky':'Шаарга баруу'}[lang] }}</a>
+    <a href="/?lang={{lang}}">kyrgyzcity</a> ·
+    <a href="/game?lang={{lang}}"
+      >{{ {'ru':'В город','en':'Explore the city','ky':'Шаарга баруу'}[lang] }}</a
+    >
   </header>
-  <h1>{{ {'ru':'Уроки кыргызского языка','en':'Kyrgyz language lessons','ky':'Кыргыз тили сабактары'}[lang] }}</h1>
-  {% if not selected %}
-  {% set pending = {'ru':'Будет доступно в следующем обновлении.','en':'Coming in a future update.','ky':'Кийинки жаңыртууда жеткиликтүү болот.'}[lang] %}
-  <nav aria-label="{{ {'ru':'Уровни','en':'Levels','ky':'Деңгээлдер'}[lang] }}">
+  
+  {% if not selected %} 
+  <nav aria-label="{{ {'ru':'Все','en':'All','ky':'Баары'}[lang] }}" classname="lesson-page-opacity">
     <a href="/lessons/{{lang}}?text=1">{{ {'ru':'Все','en':'All','ky':'Баары'}[lang] }}</a>
-    {% for id in levels %}
-    · <a href="/lessons/{{lang}}?text=1&amp;level={{id}}" {% if id == level %}aria-current="page"{% endif %}>{{id}}</a>
+    {% for id in levels %} ·
+    <a
+      href="/lessons/{{lang}}?text=1&amp;level={{id}}"
+      {% if id == level %}aria-current="page"{% endif %}
+    >{{id}}</a>
     {% endfor %}
     {% for id in locked_levels %} · <span title="{{pending}}">{{id}} 🔒</span>{% endfor %}
   </nav>
+
   <p>{{pending}}</p>
   {% else %}
-  <p><a href="/lessons/{{lang}}?text=1">{{ {'ru':'Все уроки','en':'All lessons','ky':'Бардык сабактар'}[lang] }}</a></p>
-  {% endif %}
-  {% for lesson in lessons %}
+  <p>
+    <a href="/lessons/{{lang}}?text=1"
+      >{{ {'ru':'Все уроки','en':'All lessons','ky':'Бардык сабактар'}[lang] }}</a
+    >
+  </p>
+  {% endif %} {% for lesson in lessons %}
   <article>
-    <h2><a href="/lessons/{{lang}}/{{lesson.id}}{{ '?text=1' if text_only else '' }}">{{lesson.title[lang]}}</a> · {{lesson.level}}</h2>
+    <h2>
+      <a href="/lessons/{{lang}}/{{lesson.id}}{{ '?text=1' if text_only else '' }}"
+        >{{lesson.title[lang]}}</a
+      >
+      · {{lesson.level}}
+    </h2>
     {% if selected %}
     <p>{{lesson.note[lang]}}</p>
-    <dl>{% for id in lesson.word_ids %}{% set word = words_by_id[id] %}
+    <dl>
+      {% for id in lesson.word_ids %}{% set word = words_by_id[id] %}
       <dt lang="ky"><strong>{{word.ky}}</strong></dt>
-      <dd>{{word.translations[lang]}}<br><span lang="ky">{{word.example}}</span></dd>
-    {% endfor %}</dl>
+      <dd>{{word.translations[lang]}}<br /><span lang="ky">{{word.example}}</span></dd>
+      {% endfor %}
+    </dl>
     {% if lesson.reading %}
     <p lang="ky">{{lesson.reading.text}}</p>
     <p>{{lesson.reading.question[lang]}}</p>
-    <details><summary>{{ {'ru':'Ответ','en':'Answer','ky':'Жооп'}[lang] }}</summary><p>{{lesson.reading.explanation[lang]}}</p></details>
+    <details>
+      <summary>{{ {'ru':'Ответ','en':'Answer','ky':'Жооп'}[lang] }}</summary>
+      <p>{{lesson.reading.explanation[lang]}}</p>
+    </details>
     {% endif %}
     <p>{{lesson.sentence_translation[lang]}}</p>
-    <details><summary>{{ {'ru':'Предложение','en':'Sentence','ky':'Сүйлөм'}[lang] }}</summary><p lang="ky">{{lesson.sentence|join(' ')}}</p></details>
+    <details>
+      <summary>{{ {'ru':'Предложение','en':'Sentence','ky':'Сүйлөм'}[lang] }}</summary>
+      <p lang="ky">{{lesson.sentence|join(' ')}}</p>
+    </details>
     {% endif %}
   </article>
   {% endfor %}

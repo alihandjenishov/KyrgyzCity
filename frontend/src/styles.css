@@ -1,3 +1,17 @@
+@font-face {
+  font-family: 'Oswald-SemiBold';
+  src: url('../fonts/Oswald/static/Oswald-SemiBold.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Oswald-Regular';
+  src: url('../fonts/Oswald/static/Oswald-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
 :root {
   font-family: Inter, "Segoe UI", Arial, sans-serif;
   color: #253c34;
@@ -65,6 +79,7 @@ p {
 h1,
 h2,
 h3 {
+  font-family: 'Oswald-SemiBold', Arial, sans-serif;
   font-weight: 650;
   letter-spacing: -0.035em;
 }
@@ -105,6 +120,9 @@ label {
 label + label {
   margin-top: 18px;
 }
+.lesson-page-opacity {
+  opacity: 0;
+}
 .app-shell {
   display: flex;
   min-height: 100vh;
@@ -125,6 +143,7 @@ label + label {
   gap: 10px;
   align-items: center;
   margin: 0 6px;
+  font-family: Oswald-Regular;
   font-size: 28px;
   font-weight: 760;
   letter-spacing: -1px;
@@ -249,13 +268,12 @@ label + label {
 }
 .topbar {
   height: 80px;
-  border-bottom: 1px solid var(--line);
   display: flex;
   align-items: center;
   justify-content: space-between;
   padding: 0 35px;
   gap: 15px;
-  background: #fafaf4;
+  background: #f7f7f0;
 }
 .breadcrumb {
   display: flex;
@@ -302,7 +320,6 @@ label + label {
   border-radius: 50%;
   color: #fff5df;
   font-size: 14px;
-  border: 3px solid #f0e6cf;
 }
 .main-content {
   padding: 0 35px;
@@ -313,34 +330,43 @@ label + label {
   position: relative;
   min-height: 560px;
   overflow: hidden;
-  margin: 0 -35px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  width: 92.5%;
+  margin: 0 auto;
   background: #e8ecdc;
+}
+.hero:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 9px 24px #314d3510;
 }
 .hero-scene {
   position: absolute;
-  inset: 0 -5% 0 20%;
-  height: 100%;
+  inset: 25% 0 0 0;
+  opacity: 90%;
 }
 .hero-gradient {
   position: absolute;
   inset: 0;
   pointer-events: none;
   background: linear-gradient(
-    90deg,
-    #edf0e2 0%,
-    #edf0e2f0 20%,
-    #edf0e2a6 40%,
-    #edf0e200 65%
+    175deg,
+    #234d40 35%,
+    #234d40F0 42.5%,
+    #234d40B0 50%,
+    #234d4040 60%,
+    #234d4000 85%
   );
 }
 .hero-copy {
   position: relative;
   z-index: 2;
-  max-width: 490px;
-  padding: 68px 0 45px 42px;
+  max-width: 690px;
+  padding: 68px 0 45px 30px;
   pointer-events: none;
 }
 .hero-copy button {
+  margin-top: 45%;
   pointer-events: auto;
 }
 .overline {
@@ -361,19 +387,22 @@ label + label {
   background: #8b9e72;
 }
 .hero h1 {
+  font-family: 'Oswald-Regular', Arial, sans-serif;
   font-size: clamp(32px, 3.4vw, 53px);
-  line-height: 1.15;
-  color: #234b3d;
+  font-size: 72px;
+  line-height: 0.9;
+  color: #ffffff;
   letter-spacing: -2.1px;
   font-weight: 650;
 }
 .hero h1 em {
+  font-family: 'Oswald-Regular', Arial, sans-serif;
   font-style: normal;
-  color: #7a8c65;
+  color: #ffffff;
 }
 .hero-copy > p {
   font-size: 13px;
-  color: #7c8976;
+  color: #e2e6e0;
   max-width: 330px;
   line-height: 1.85;
   margin: 23px 0 26px;
@@ -561,6 +590,8 @@ label + label {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 17px;
+  width: 92.5%;
+  margin: 0 auto;
 }
 .location-card {
   text-align: left;
@@ -877,10 +908,9 @@ label + label {
   align-items: center;
   gap: 20px;
   justify-content: space-between;
-  border-top: 1px solid var(--line);
   padding: 23px 0;
   font-size: 9px;
-  color: #97a08c;
+  color: #f7f7f0;
 }
 .page-footer > span:first-child {
   display: flex;
@@ -1442,6 +1472,9 @@ label + label {
   border: 1px solid var(--line);
   background: #fffdf6;
   border-radius: 13px;
+}
+.panel-button {
+  margin-top: 30px;
 }
 .sound-letters {
   display: flex;
@@ -2264,7 +2297,7 @@ label + label {
     padding: 0 25px;
   }
   .hero {
-    margin: 0 -25px;
+    margin: 0 auto;
   }
   .hero-copy {
     padding-left: 30px;
@@ -2402,6 +2435,7 @@ label + label {
     font-size: 40px;
   }
   .hero-copy {
+    padding-left: 30px;
     max-width: 385px;
   }
   .hero-scene {
@@ -2570,18 +2604,17 @@ label + label {
     padding: 0 19px;
   }
   .hero {
-    margin: 0 -19px;
-    min-height: 710px;
-    display: flex;
-    flex-direction: column;
+    margin: 0 auto;
+    min-height: 460px;
+    
   }
   .hero-copy {
-    padding: 32px 25px 0;
+    padding-left: 20px;
     max-width: 100%;
     pointer-events: none;
   }
   .hero h1 {
-    font-size: 37px;
+    font-size: 34px;
     letter-spacing: -1.6px;
   }
   .overline {
@@ -2611,19 +2644,7 @@ label + label {
   .hero-facts span {
     font-size: 8px;
   }
-  .hero-scene {
-    inset: 330px -12% -30px -12%;
-    height: auto;
-  }
-  .hero-gradient {
-    background: linear-gradient(
-      180deg,
-      #edf0e2 0%,
-      #edf0e2 43%,
-      #edf0e2bb 48%,
-      #edf0e200 62%
-    );
-  }
+  
   .hello-card {
     top: auto;
     bottom: 40px;
@@ -3109,8 +3130,11 @@ label + label {
   .topbar-right select {
     max-width: 125px;
   }
+  .hero {
+    margin: 0, auto;
+  }
   .hero h1 {
-    font-size: 33px;
+    font-size: 27px;
   }
   .hero-copy > .text-button {
     margin-left: 0;
@@ -3132,7 +3156,7 @@ label + label {
 .modal { overscroll-behavior: contain; }
 .word-bank .word-token { min-height: 42px; }
 .word-bank > .tiny, .dialogue-task { margin: 12px 0 6px; }
-.lesson-preview { display: grid; gap: 8px; }
+.lesson-preview { display: grid; gap: 14px; }
 .lesson-preview dt { font-weight: 700; }
 .lesson-preview dd { margin: 2px 0 0; }
 .sr-only { clip-path: inset(50%); height: 1px; width: 1px; overflow: hidden; position: absolute; }

@@ -9,8 +9,8 @@ const rows: Record<string, [string, string, string]> = {
   progress: ["Мой прогресс", "My progress", "Жетишкендигим"],
   settings: ["Настройки", "Settings", "Жөндөөлөр"],
   about: ["О проекте", "About", "Долбоор тууралуу"],
-  learn: ["Учи кыргызский.", "Learn Kyrgyz.", "Кыргызча үйрөн."],
-  live: ["Проживай истории.", "Live the stories.", "Окуяларга катыш."],
+  learn: ["учи кыргызский.", "learn kyrgyz.", "кыргызча үйрөн."],
+  live: ["проживай истории.", "live the stories.", "окуяларга катыш."],
   hero: [
     "Твой первый разговор начинается здесь. Исследуй город, знакомься с людьми и открывай язык в повседневной жизни.",
     "Your first conversation starts here. Explore the city, meet its people and discover a language through everyday life.",
@@ -117,9 +117,9 @@ const rows: Record<string, [string, string, string]> = {
     "Азырынча туура эмес. Мисалды окуп кайра аракет кыл.",
   ],
   lessonDone: [
-    "Сабак бүттү! Урок пройден.",
-    "Сабак бүттү! Lesson complete.",
-    "Сабак бүттү! Азаматсың.",
+    "Сабак бүттү!",
+    "Сабак бүттү!",
+    "Сабак бүттү!",
   ],
   repeatLesson: ["Пройти ещё раз", "Practice again", "Кайра өтүү"],
   dialogueDone: ["Разговор состоялся!", "Conversation complete!", "Маек аяктады!"],
@@ -184,9 +184,9 @@ const rows: Record<string, [string, string, string]> = {
     "Тил жанданган шаар",
   ],
   aboutText: [
-    "Kyrgyz City — бесплатная образовательная игра о повседневной жизни в Кыргызстане. Учись в своём темпе, без регистрации и рекламы.",
-    "Kyrgyz City is a free educational game about everyday life in Kyrgyzstan. Learn at your own pace, without registration or ads.",
-    "Kyrgyz City — Кыргызстандагы күнүмдүк жашоо тууралуу акысыз билим берүү оюну. Каттоосуз жана жарнамасыз өзүңө ыңгайлуу темпте үйрөн.",
+    "kyrgyzcity — бесплатная образовательная игра о повседневной жизни в Кыргызстане. Учись в своём темпе, без регистрации и рекламы.",
+    "kyrgyzcity is a free educational game about everyday life in Kyrgyzstan. Learn at your own pace, without registration or ads.",
+    "kyrgyzcity — Кыргызстандагы күнүмдүк жашоо тууралуу акысыз билим берүү оюну. Каттоосуз жана жарнамасыз өзүңө ыңгайлуу темпте үйрөн.",
   ],
   credits: [
     "Создано учениками 10Б класса Бишкекского лицея имени Ч. Айтматова:",
@@ -209,9 +209,9 @@ const rows: Record<string, [string, string, string]> = {
     "Оюн жүктөлгөн жок. FastAPI иштеп жатканын текшерип баракты жаңыла.",
   ],
   loading: [
-    "Готовим город к твоему приезду…",
-    "Getting the city ready for you…",
-    "Шаарды келишиңе даярдап жатабыз…",
+    "…",
+    "…",
+    "…",
   ],
   webglError: [
     "3D недоступно. Продолжи обучение в обычных уроках.",

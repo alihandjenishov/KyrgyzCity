@@ -159,8 +159,7 @@ export function LessonPlayer({
             <div key={word.id}>
               <dt lang="ky">{word.ky}</dt>
               <dd>
-                {lang !== "ky" && <span>{word.translations[lang]} · </span>}
-                <span lang="ky">{word.example}</span>
+                {lang !== "ky" && <span>{word.translations[lang]}</span>}
               </dd>
             </div>
           ))}
@@ -212,7 +211,6 @@ export function LessonPlayer({
           />
         </>
       )}
-      <p className="tiny muted">{t("noPunishment", lang)}</p>
     </>
   );
 }
@@ -360,7 +358,7 @@ function VocabularyExercise({
             }}
           />
           <div className="token-pool">
-            {["ө", "ү", "ң", "Ө", "Ү", "Ң"].map((char) => (
+            {["ө", "ү", "ң"].map((char) => (
               <button
                 key={char}
                 type="button"

@@ -30,7 +30,8 @@ def test_catalogue_loads_with_a_legacy_windows_default_encoding():
     with patch.object(Path, 'read_text', windows_default):
         content = load_catalogue()
     assert content['vocabulary'][0]['ky'] == 'Саламатсызбы!'
-    window = next(word for word in content['vocabulary'] if word['id'] == 'home-3')
+    window = next(
+        word for word in content['vocabulary'] if word['id'] == 'home-3')
     assert window['ky'] == 'Терезе'
     assert window['translations']['ru'] == 'Окно'
 
@@ -97,13 +98,15 @@ def test_browser_does_not_open_after_startup_is_cancelled():
     stopped = threading.Event()
     stopped.set()
     opened = []
-    open_when_ready(Server(), 'http://127.0.0.1:12345/', stopped, opener=opened.append)
+    open_when_ready(Server(), 'http://127.0.0.1:12345/',
+                    stopped, opener=opened.append)
     assert opened == []
 
 
 def test_real_launcher_serves_the_game_from_another_working_directory(tmp_path):
     process = subprocess.Popen(
-        [sys.executable, '-X', 'utf8', '-u', str(ROOT / 'scripts/launch.py'), '--port', '0', '--no-browser'],
+        [sys.executable, '-X', 'utf8', '-u',
+            str(ROOT / 'scripts/launch.py'), '--port', '0', '--no-browser'],
         cwd=tmp_path, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, encoding='utf-8')
     lines = queue.Queue()
     captured = []
@@ -138,8 +141,9 @@ def test_real_launcher_serves_the_game_from_another_working_directory(tmp_path):
         assert url is not None, ''.join(captured)
         with urllib.request.build_opener(urllib.request.ProxyHandler({})).open(url, timeout=3) as response:
             assert response.status == 200
-            assert 'Kyrgyz City' in response.read().decode('utf-8')
-        assert 'Kyrgyz City launcher' in (ROOT/'launch.log').read_text(encoding='utf-8')
+            assert 'kyrgyzcity' in response.read().decode('utf-8')
+        assert 'kyrgyzcity launcher' in (
+            ROOT/'launch.log').read_text(encoding='utf-8')
     finally:
         process.terminate()
         try:
@@ -154,10 +158,12 @@ def test_real_launcher_serves_the_game_from_another_working_directory(tmp_path):
 def test_startup_failure_is_saved_to_a_local_log(tmp_path):
     scripts = tmp_path/'scripts'
     scripts.mkdir()
-    (scripts/'launch.py').write_text((ROOT/'scripts/launch.py').read_text(encoding='utf-8'), encoding='utf-8')
+    (scripts/'launch.py').write_text((ROOT /
+                                      'scripts/launch.py').read_text(encoding='utf-8'), encoding='utf-8')
     (tmp_path/'main.py').write_text("raise RuntimeError('startup diagnostic example')\n", encoding='utf-8')
     result = subprocess.run([sys.executable, str(scripts/'launch.py'), '--no-browser'],
                             cwd=tmp_path, capture_output=True, text=True, encoding='utf-8', timeout=10)
     assert result.returncode == 1
-    assert 'startup diagnostic example' in (tmp_path/'launch.log').read_text(encoding='utf-8')
+    assert 'startup diagnostic example' in (
+        tmp_path/'launch.log').read_text(encoding='utf-8')
     assert 'launch.log' in result.stdout

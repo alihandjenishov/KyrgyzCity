@@ -11,5 +11,5 @@ fi
 if [ ! -f static/app/.vite/manifest.json ]; then
   (cd frontend && npm ci && npm run build)
 fi
-printf '\nKyrgyz City: http://127.0.0.1:8000\nStop: Ctrl+C\n\n'
+printf '\nkyrgyzcity: http://127.0.0.1:8000\nStop: Ctrl+C\n\n'
 exec .venv/bin/python -m uvicorn main:app --host 127.0.0.1 --port 8000

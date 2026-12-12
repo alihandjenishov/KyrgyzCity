@@ -91,10 +91,9 @@ const nav = [
   ["lessons", BookOpen],
   ["dictionary", Bookmark],
   ["missions", Flag],
-  ["practice", Mic],
   ["progress", ChartNoAxesCombined],
-  ["settings", Settings],
-  ["about", HelpCircle],
+  ["about", Check]
+  //["settings", Settings],
 ] as const;
 const imagesMap: Record<string, string> = {
   cafe: cafeImg,
@@ -151,7 +150,7 @@ export default function App() {
   if (!data)
     return (
       <div className="loading-screen">
-        <h1 className="brand-text">Kyrgyz City</h1>
+        <h1 className="brand-text">kyrgyzcity</h1>
         <p>{t(error ? "loadError" : "loading", "ru")}</p>
         {error && (
           <button className="btn primary" onClick={() => location.reload()}>
@@ -209,7 +208,7 @@ function Application({ data }: { data: Catalogue }) {
   }, [toast]);
   useEffect(() => {
     document.documentElement.lang = L;
-    document.title = `Kyrgyz City — ${t(page === "home" ? "learn" : page, L)}`;
+    document.title = `kyrgyzcity — ${t(page === "home" ? "learn" : page, L)}`;
   }, [page, L]);
   useEffect(() => {
     const timer = setTimeout(() => {
@@ -515,7 +514,7 @@ function Application({ data }: { data: Catalogue }) {
               go("home");
             }}
           >
-            <span>Kyrgyz City</span>
+            <span>kyrgyzcity</span>
           </a>
           <nav className="sidebar-whole">
             {nav.map(([id, Icon]) => (
@@ -547,7 +546,7 @@ function Application({ data }: { data: Catalogue }) {
               {mobileMenu ? <X /> : <Menu />}
             </button>
             <div className="breadcrumb">
-              <span>Kyrgyz City</span>
+              <span>kyrgyzcity</span>
               <ChevronRight size={13} />
               <strong>{t(page === "home" ? "welcome" : page, L)}</strong>
             </div>
@@ -627,7 +626,7 @@ function Application({ data }: { data: Catalogue }) {
                 <div className="game-top-left">
                   <span className="weather-chip">
                     <Sun size={17} />
-                    {indoor ? indoor.title[L] : "Kyrgyz City"}
+                    {indoor ? indoor.title[L] : "kyrgyzcity"}
                     <span>·</span>
                     {indoor ? indoor.ky : "22°"}
                   </span>
@@ -952,27 +951,7 @@ function Application({ data }: { data: Catalogue }) {
                   </button>
                 )}
 
-                {due.length > 0 && (
-                  <button
-                    className="btn primary floating-review"
-                    onClick={() => {
-                      const word = due[0];
-                      const source = data.lessons.find((l) => l.word_ids.includes(word.id));
-                      if (!source) return;
-                      setWin({
-                        type: "lesson",
-                        lesson: {
-                          ...source,
-                          id: source.id,
-                          word_ids: [word.id, ...source.word_ids.filter((id) => id !== word.id)],
-                        },
-                      });
-                    }}
-                  >
-                    {t("review", L)} · {due.length}
-                    <ArrowRight size={17} />
-                  </button>
-                )}
+                
               </>
             )}
             {page === "missions" && (
@@ -1076,7 +1055,7 @@ function Application({ data }: { data: Catalogue }) {
             )}
             {page === "progress" && (
               <>
-                <PageHeading eyebrow={p.name} title={t("progress", L)} text={t("localSave", L)} />
+                <PageHeading eyebrow="" title={t("progress", L)} text={t("localSave", L)} />
                 <div className="stats-grid">
                   {[
                     [p.xp, "XP"],
@@ -1099,18 +1078,7 @@ function Application({ data }: { data: Catalogue }) {
                       <i style={{ width: `${((p.xp % 150) / 150) * 100}%` }} />
                     </div>
                     <p className="muted">{p.xp % 150} / 150 XP</p>
-                    <div className="curriculum-progress" aria-label={t("lessons", L)}>
-                      {levels.map((level) => {
-                        const lessons = data.lessons.filter((lesson) => lesson.level === level);
-                        return (
-                          <span key={level}>
-                            {level} ·{" "}
-                            {lessons.filter((lesson) => p.lessons.includes(lesson.id)).length}/
-                            {lessons.length}
-                          </span>
-                        );
-                      })}
-                    </div>
+                    
                     <h3>{t("achievements", L)}</h3>
                     {[
                       ["aFirst", p.learned.length >= 1],
@@ -1129,20 +1097,7 @@ function Application({ data }: { data: Catalogue }) {
                     ))}
                   </section>
                   <section className="panel">
-                    <h3>
-                      {t("due", L)} · {due.length}
-                    </h3>
-                    <p className="muted">{t("noPunishment", L)}</p>
-                    <button
-                      className="btn secondary"
-                      onClick={() => {
-                        go("dictionary");
-                        setFilter("due");
-                      }}
-                    >
-                      {t("review", L)}
-                      <ArrowRight size={16} />
-                    </button>
+                    
                     <h3>{t("recent", L)}</h3>
                     {p.activity.length ? (
                       p.activity.map((a, i) => {
@@ -1163,6 +1118,18 @@ function Application({ data }: { data: Catalogue }) {
                     ) : (
                       <p className="muted">{t("noActivity", L)}</p>
                     )}
+                    <div className="panel-button">
+                      <button
+                        className="btn primary"
+                        onClick={() => {
+                          go("dictionary");
+                          setFilter("due");
+                        }}
+                      >
+                        {t("review", L)}
+                        <ArrowRight size={16} />
+                      </button>
+                    </div>
                   </section>
                 </div>
               </>
@@ -1214,7 +1181,7 @@ function Application({ data }: { data: Catalogue }) {
             )}
             {page !== "city" && (
               <footer className="page-footer">
-                <span>Kyrgyz City © 2026</span>
+                <span>kyrgyzcity</span>
                 <button onClick={() => go("about")}>{t("about", L)}</button>
               </footer>
             )}
